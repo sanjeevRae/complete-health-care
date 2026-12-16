@@ -672,7 +672,7 @@ export default function Page() {
                 clear follow-up care
               </p>
             </div>
-            <a className="ButtonPrimary BlockTextTrail_button" href="/memberships/">
+            <a className="ButtonPrimary BlockTextTrail_button" href="/about_us/">
               <div className="ButtonPrimary_wrapper">
                 <div className="ButtonPrimary_label">
                   <span>

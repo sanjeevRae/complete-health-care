@@ -67,7 +67,7 @@ export default function Page() {
                 Guided physiotherapy helps with decompression exercises, core stabilisation and manual therapy, so you recover actively instead of relying on rest alone.
               </p>
             </div>
-            <a className="ButtonPrimary BlockMediaCard_button" href="/bathhouse/">
+            <a className="ButtonPrimary BlockMediaCard_button" href="/physiotherapy/">
               <div className="ButtonPrimary_wrapper">
                 <div className="ButtonPrimary_label">
                   <span>
@@ -213,7 +213,7 @@ export default function Page() {
                   After orthopedic surgery such as knee replacement or ligament reconstruction, guided rehabilitation restores function, strength and range of motion step by step.
                 </p>
               </div>
-              <a className="ButtonPrimary TextMedia_button" href="/treatments-rituals/">
+              <a className="ButtonPrimary TextMedia_button" href="/treatments/">
                 <div className="ButtonPrimary_wrapper">
                   <div className="ButtonPrimary_label">
                     <span>

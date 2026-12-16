@@ -88,7 +88,7 @@ export default function Page() {
                     Discover a complete array of wellbeing experiences, from relaxing Hammam and Finnish saunas to invigorating vitality and cold plunge pools.
                   </p>
                 </div>
-                <a className="ButtonPrimary BlockServices_button" href="/bathhouse/">
+                <a className="ButtonPrimary BlockServices_button" href="/physiotherapy/">
                   <div className="ButtonPrimary_wrapper">
                     <div className="ButtonPrimary_label">
                       <span>
@@ -110,7 +110,7 @@ export default function Page() {
                     Atera’s bathing journeys and signature rituals are powered by Elemis and Comfort Zone, balancing science-backed formulations with integrity. Choose a tailored bathing experience, facial, body treatment or massage from our exclusive spa menu. It’s time for a brighter you.
                   </p>
                 </div>
-                <a className="ButtonPrimary BlockServices_button" href="/treatments-rituals/">
+                <a className="ButtonPrimary BlockServices_button" href="/treatments/">
                   <div className="ButtonPrimary_wrapper">
                     <div className="ButtonPrimary_label">
                       <span>
@@ -132,7 +132,7 @@ export default function Page() {
                     Precision diagnostics from Technogym’s state-of-the-art gym equipment will help you create an individual fitness programme and track your progress. Challenge yourself with expert-led classes or find time to realign in Glasgow’s latest reformer Pilates studio.
                   </p>
                 </div>
-                <a className="ButtonPrimary BlockServices_button" href="/fitness/">
+                <a className="ButtonPrimary BlockServices_button" href="/home_treatement/">
                   <div className="ButtonPrimary_wrapper">
                     <div className="ButtonPrimary_label">
                       <span>
@@ -161,7 +161,7 @@ export default function Page() {
                   Clinic-based care or home treatment, with hands-on assessment, clear follow-up and practical next steps. Same-day appointments, open daily 8 AM to 7 PM in Kathmandu-16, Bypass.
                 </p>
               </div>
-              <a className="ButtonPrimary TextCenter_button" href="/memberships/">
+              <a className="ButtonPrimary TextCenter_button" href="/about_us/">
                 <div className="ButtonPrimary_wrapper">
                   <div className="ButtonPrimary_label">
                     <span>
@@ -252,7 +252,7 @@ export default function Page() {
                 Same-day appointments available
               </p>
             </div>
-            <a className="ButtonPrimary BlockMediaCard_button" href="/atera-cafe/">
+            <a className="ButtonPrimary BlockMediaCard_button" href="/contact/">
               <div className="ButtonPrimary_wrapper">
                 <div className="ButtonPrimary_label">
                   <span>

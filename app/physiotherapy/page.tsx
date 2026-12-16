@@ -387,7 +387,7 @@ export default function Page() {
                 Every plan starts with a hands-on assessment of how you move, where it hurts and what your day demands. Treatment combines manual therapy, guided exercise and clear follow-up, so you always know the next step in your recovery.
               </p>
             </div>
-            <a className="ButtonPrimary BlockMediaCard_button" href="/treatments-rituals/">
+            <a className="ButtonPrimary BlockMediaCard_button" href="/treatments/">
               <div className="ButtonPrimary_wrapper">
                 <div className="ButtonPrimary_label">
                   <span>
@@ -503,7 +503,7 @@ export default function Page() {
                 Clear follow-up care
               </p>
             </div>
-            <a className="ButtonPrimary BlockTextTrail_button" href="/memberships/">
+            <a className="ButtonPrimary BlockTextTrail_button" href="/about_us/">
               <div className="ButtonPrimary_wrapper">
                 <div className="ButtonPrimary_label">
                   <span>

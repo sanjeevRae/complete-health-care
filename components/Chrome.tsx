@@ -53,32 +53,32 @@ export default function ChromeTop() {
                   </a>
                 </li>
                 <li className="Navigation_item">
-                  <a className="Navigation_link" href="/bathhouse/">
+                  <a className="Navigation_link" href="/physiotherapy/">
                     Physiotherapy
                   </a>
                 </li>
                 <li className="Navigation_item">
-                  <a className="Navigation_link" href="/fitness/">
+                  <a className="Navigation_link" href="/home_treatement/">
                     Home Treatment
                   </a>
                 </li>
                 <li className="Navigation_item">
-                  <a className="Navigation_link" href="/treatments-rituals/">
+                  <a className="Navigation_link" href="/treatments/">
                     Treatments
                   </a>
                 </li>
                 <li className="Navigation_item">
-                  <a className="Navigation_link" href="/spa-days/">
+                  <a className="Navigation_link" href="/conditions/">
                     Conditions
                   </a>
                 </li>
                 <li className="Navigation_item">
-                  <a className="Navigation_link" href="/memberships/">
+                  <a className="Navigation_link" href="/about_us/">
                     About Us
                   </a>
                 </li>
                 <li className="Navigation_item">
-                  <a className="Navigation_link" href="/atera-cafe/">
+                  <a className="Navigation_link" href="/contact/">
                     Contact
                   </a>
                 </li>
