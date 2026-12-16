@@ -210,10 +210,36 @@ export default function Animations() {
       if (imgEl) tl.fromTo(imgEl, { scale: 1.12 }, { scale: 1, ease: 'none' }, 0);
       if (head) tl.to(head, { opacity: 0, y: -40, ease: 'power1.in', duration: 0.35 }, 0);
       if (text) {
-        gsap.fromTo(text, { opacity: 0, y: 70 }, {
-          opacity: 1, y: 0, ease: 'none',
-          scrollTrigger: { trigger: welcome, start: '52% top', end: '72% top', scrub: 0.6 },
-        });
+        // Word-by-word blur reveal, like the original: words sharpen
+        // in reading order, hold, then the whole line blurs away.
+        if (!text.dataset.split) {
+          text.dataset.split = '1';
+          const words = (text.textContent || '').trim().split(/\s+/);
+          text.textContent = '';
+          const wrap = document.createElement('span');
+          wrap.className = 'BlockWelcome_words';
+          words.forEach((word, i) => {
+            const span = document.createElement('span');
+            span.className = 'BlockWelcome_word';
+            span.textContent = word;
+            wrap.appendChild(span);
+            if (i < words.length - 1) wrap.appendChild(document.createTextNode(' '));
+          });
+          text.appendChild(wrap);
+        }
+        const wordEls = text.querySelectorAll('.BlockWelcome_word');
+        gsap.fromTo(wordEls,
+          { opacity: 0, y: 26, filter: 'blur(12px)' },
+          {
+            opacity: 1, y: 0, filter: 'blur(0px)', ease: 'power1.out', stagger: 0.035,
+            scrollTrigger: { trigger: welcome, start: '48% top', end: '70% top', scrub: 0.6 },
+          });
+        gsap.fromTo(text,
+          { opacity: 1, y: 0, filter: 'blur(0px)' },
+          {
+            opacity: 0, y: -46, filter: 'blur(10px)', ease: 'power1.in',
+            scrollTrigger: { trigger: welcome, start: '84% top', end: '97% top', scrub: 0.6 },
+          });
       }
     }
 
