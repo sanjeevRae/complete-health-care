@@ -205,7 +205,7 @@ export default function Animations() {
       const tl = gsap.timeline({
         scrollTrigger: { trigger: welcome, start: 'top top', end: '+=200%', scrub: reduced ? false : 0.6 },
       });
-      if (img) tl.fromTo(img, { clipPath: 'inset(0% 0% 0% 0%)' }, { clipPath: 'inset(49.7% 49.7% 49.7% 49.7%)', ease: 'power1.inOut' }, 0);
+      if (img) tl.fromTo(img, { clipPath: 'inset(0% 0% 0% 0%)' }, { clipPath: 'inset(50% 50% 50% 50%)', ease: 'power1.inOut' }, 0);
       const imgEl = img?.querySelector('img');
       if (imgEl) tl.fromTo(imgEl, { scale: 1.12 }, { scale: 1, ease: 'none' }, 0);
       if (head) tl.to(head, { opacity: 0, y: -40, ease: 'power1.in', duration: 0.35 }, 0);
