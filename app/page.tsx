@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "atera | Luxury Spa & Bathhouse in Glasgow City Centre",
-  description: "Discover atera, a luxury spa and bathhouse in Glasgow, offering thermal experiences, restorative treatments and rituals, plus fitness and wellness. Book now",
+  title: "Complete Healthcare | Physiotherapy & Rehabilitation in Kathmandu",
+  description: "Complete Healthcare and Rehabilitation Center in Kathmandu-16, Bypass. Physiotherapy, pain relief, home treatment, acupuncture, cupping, OPD consultation and lab support. Book an appointment.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
         <section className="BlockWelcome" data-layout-theme="light">
           <div className="BlockWelcome_media BlockWelcome_media-foreground">
             <figure className="BlockWelcome_image">
-              <img className="Image" src="/images/Atera_web-12.webp" sizes="max(100vw, 156.1vh)" loading="eager" decoding="async" fetchPriority="high" width={2000} height={1281} draggable={false} alt="Atera Spa" />
+              <img className="Image" src="/images/Atera_web-12.webp" sizes="max(100vw, 156.1vh)" loading="eager" decoding="async" fetchPriority="high" width={2000} height={1281} draggable={false} alt="Complete Healthcare" />
             </figure>
             <div className="BlockWelcome_head">
               <h1 className="BlockWelcome_title">
@@ -20,7 +20,7 @@ export default function Page() {
                   <use href="#s-logo" />
                 </svg>
                 <span>
-                  Atera Spa
+                  Complete Healthcare
                 </span>
               </h1>
               <button className="ButtonMenu" id="button-menu" aria-expanded="false" aria-controls="menu">
@@ -43,16 +43,9 @@ export default function Page() {
               </button>
               <ul className="HeaderCta">
                 <li className="HeaderCta_item">
-                  <a className="HeaderCta_button" href="https://atera.giftpro.co.uk/" target="_blank" rel="noreferrer noopener">
+                  <a className="HeaderCta_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
                     <span>
-                      Gift voucher
-                    </span>
-                  </a>
-                </li>
-                <li className="HeaderCta_item">
-                  <a className="HeaderCta_button" href="https://aterabathhouseandspa.try.be" target="_blank" rel="noreferrer noopener">
-                    <span>
-                      Book now
+                      Book appointment
                     </span>
                   </a>
                 </li>
@@ -61,7 +54,7 @@ export default function Page() {
           </div>
           <div className="BlockWelcome_wrapper">
             <p className="BlockWelcome_text">
-              A holistic bathhouse and spa hidden in the heart of Glasgow. Atera - from ‘terra’, meaning land or earth - is rooted in Mediterranean wellness customs and a deep connection to ancient elements and natural rhythms.
+              A trusted physiotherapy and rehabilitation clinic in the heart of Kathmandu. Complete Healthcare - from ‘complete’, meaning whole or total - is rooted in hands-on healing customs and a deep connection to movement, recovery and wellbeing.
             </p>
           </div>
         </section>
@@ -153,21 +146,21 @@ export default function Page() {
           <div className="TextCenter TextCenter-dark">
             <div className="TextCenter_wrapper TextCenter_wrapper-large TextCenter_wrapper-spacing-small">
               <p className="TextCenter_text TextCenter_text-surtitle">
-                Join Atera
+                Complete Healthcare
               </p>
               <h2 className="TextCenter_text TextCenter_text-title">
-                Become a member
+                Care that moves you forward
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  Two memberships; two different levels of benefits. From regular discounts and access to priority booking to bespoke monthly treatments and seasonal wellness events, find your perfect balance.
+                  Clinic-based care or home treatment, with hands-on assessment, clear follow-up and practical next steps. Same-day appointments, open daily 8 AM to 7 PM in Kathmandu-16, Bypass.
                 </p>
               </div>
               <a className="ButtonPrimary TextCenter_button" href="/memberships/">
                 <div className="ButtonPrimary_wrapper">
                   <div className="ButtonPrimary_label">
                     <span>
-                      See memberships
+                      About us
                     </span>
                   </div>
                   <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -178,25 +171,25 @@ export default function Page() {
           <div className="DualCards">
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/Atera_web-18.webp" sizes="(min-width: 768px) 50vw, 145.4vw" loading="lazy" decoding="async" width={1679} height={2000} draggable={false} alt="Atera Spa" />
+                <img className="Image" src="/images/Atera_web-18.webp" sizes="(min-width: 768px) 50vw, 145.4vw" loading="lazy" decoding="async" width={1679} height={2000} draggable={false} alt="Complete Healthcare" />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
-                  <img className="Image" src="/images/Atera_web-50.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1568} height={2000} draggable={false} alt="Atera Spa" />
+                  <img className="Image" src="/images/Atera_web-50.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1568} height={2000} draggable={false} alt="Complete Healthcare" />
                 </figure>
                 <h3 className="DualCards_title">
-                  Element membership
+                  Care at the clinic
                 </h3>
                 <div className="DualCards_description">
                   <p>
-                    Element membership gives you seven-day-a-week access to the fitness studio, hydropool, sauna and steam room, with no time restrictions and discounts on treatments and classes.
+                    Physiotherapy, massage and steam therapy, cupping, dry needling and acupuncture, with OPD consultation and lab support under one roof.
                   </p>
                 </div>
-                <a className="ButtonPrimary DualCards_button" href="https://aterabathhouseandspa.try.be/memberships/a285ee6b-ebc6-42e0-bdd2-d0ae997849d2" target="_blank" rel="noreferrer noopener">
+                <a className="ButtonPrimary DualCards_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
                   <div className="ButtonPrimary_wrapper">
                     <div className="ButtonPrimary_label">
                       <span>
-                        Apply now
+                        Book appointment
                       </span>
                     </div>
                     <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -206,25 +199,25 @@ export default function Page() {
             </article>
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/Atera_web-58.webp" sizes="(min-width: 768px) 50vw, 138.7vw" loading="lazy" decoding="async" width={1602} height={2000} draggable={false} alt="Atera Spa" />
+                <img className="Image" src="/images/Atera_web-58.webp" sizes="(min-width: 768px) 50vw, 138.7vw" loading="lazy" decoding="async" width={1602} height={2000} draggable={false} alt="Complete Healthcare" />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
-                  <img className="Image" src="/images/Atera_web-26.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1746} height={2000} draggable={false} alt="Atera Spa" />
+                  <img className="Image" src="/images/Atera_web-26.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1746} height={2000} draggable={false} alt="Complete Healthcare" />
                 </figure>
                 <h3 className="DualCards_title">
-                  Celeste Membership
+                  Care at your home
                 </h3>
                 <div className="DualCards_description">
                   <p>
-                    Celeste membership adds contrast therapy and six Hammam or Sauna & Plunge experiences per month to your weekly rhythm, alongside full fitness and bathhouse access, discounts on treatments and classes and one guest pass per month.
+                    Home treatment for elderly patients, stroke survivors and post-surgery recovery, with guided exercises, fall-risk assessment and family education.
                   </p>
                 </div>
-                <a className="ButtonPrimary DualCards_button" href="https://aterabathhouseandspa.try.be/memberships/a285f914-f254-49fd-a270-d5593c64d199" target="_blank" rel="noreferrer noopener">
+                <a className="ButtonPrimary DualCards_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20ask%20about%20home%20treatment." target="_blank" rel="noreferrer noopener">
                   <div className="ButtonPrimary_wrapper">
                     <div className="ButtonPrimary_label">
                       <span>
-                        Apply now
+                        Book appointment
                       </span>
                     </div>
                     <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -237,21 +230,21 @@ export default function Page() {
         <section className="BlockMediaCard" data-layout-theme="light" data-background="--color-white">
           <div className="BlockMediaCard_wrapper">
             <figure className="BlockMediaCard_media">
-              <img className="Image" src="/images/Atera_web-8.webp" sizes="(min-width: 768px) 29.3vw, 74.4vw" loading="lazy" decoding="async" width={1422} height={2000} draggable={false} alt="Discover Atera Caf\u00e9" />
+              <img className="Image" src="/images/Atera_web-8.webp" sizes="(min-width: 768px) 29.3vw, 74.4vw" loading="lazy" decoding="async" width={1422} height={2000} draggable={false} alt="Visit Complete Healthcare" />
             </figure>
             <h2 className="BlockMediaCard_text BlockMediaCard_text-title">
-              Discover Atera Café
+              Visit Complete Healthcare
             </h2>
             <div className="BlockMediaCard_text BlockMediaCard_text-description">
               <p>
-                Take time to nourish body and mind at Atera Café. Inspired by the Mediterranean’s seasonal ‘land to table’ ethos, enjoy delicious light lunches, naturally-sweet treats and a carefully-curated wine list. Radiance begins within.
+                Find us at Kathmandu-16, Bypass. Call or WhatsApp +977-9849762189, or email completehealthcare20@gmail.com to request your visit.
               </p>
             </div>
             <div className="BlockMediaCard_text BlockMediaCard_text-more-description">
               <p>
-                Open 9 am - 7 pm daily
+                Open 8 am - 7 pm daily
                 <br />
-                No reservations needed
+                Same-day appointments available
               </p>
             </div>
             <a className="ButtonPrimary BlockMediaCard_button" href="/atera-cafe/">

@@ -4,9 +4,9 @@ import Animations from '../components/Animations';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'atera | Luxury Spa & Bathhouse in Glasgow City Centre',
+  title: 'Complete Healthcare | Physiotherapy & Rehabilitation in Kathmandu',
   description:
-    'Discover atera, a luxury spa and bathhouse in Glasgow, offering thermal experiences, restorative treatments and rituals, plus fitness and wellness. Book now',
+    'Complete Healthcare and Rehabilitation Center in Kathmandu-16, Bypass. Physiotherapy, pain relief, home treatment, acupuncture, cupping, OPD consultation and lab support.',
   icons: {
     icon: [
       { url: '/favicon-96x96.png', sizes: '96x96', type: 'image/png' },
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-GB">
+    <html lang="en">
       <body>
         <div className="App">
           <ChromeTop />

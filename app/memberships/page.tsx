@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Spa & Wellness Membership in Glasgow City Centre | atera",
-  description: "Become an atera member and enjoy exclusive access to our bathhouse, fitness facilities and wellness experiences, plus year-round member benefits. Join now.",
+  title: "About Us | Complete Healthcare and Rehabilitation Center, Kathmandu",
+  description: "Complete Healthcare and Rehabilitation Center Pvt. Ltd. is a physiotherapy and rehabilitation clinic in Kathmandu-16, Bypass, led by Sudeep Dhital with hands-on assessment and clear follow-up care.",
 };
 
 export default function Page() {
@@ -13,11 +13,11 @@ export default function Page() {
           <div className="BlockHero_wrapper">
             <div className="BlockHero_content">
               <h1 className="BlockHero_title">
-                Join Atera’s private memberships
+                About Complete Healthcare
               </h1>
             </div>
             <figure className="BlockHero_background" style={{"--media-opacity":"0.9"} as React.CSSProperties}>
-              <img className="Image" src="/images/Atera_web-13.webp" sizes="max(100vw, 149.4vh)" loading="eager" decoding="async" fetchPriority="high" width={2000} height={1339} draggable={false} alt="Join Atera\u2019s private memberships" />
+              <img className="Image" src="/images/Atera_web-13.webp" sizes="max(100vw, 149.4vh)" loading="eager" decoding="async" fetchPriority="high" width={2000} height={1339} draggable={false} alt="Complete Healthcare and Rehabilitation Center in Kathmandu" />
             </figure>
           </div>
         </section>
@@ -25,14 +25,14 @@ export default function Page() {
           <div className="TextCenter TextCenter-dark">
             <div className="TextCenter_wrapper TextCenter_wrapper-large TextCenter_wrapper-spacing-small">
               <p className="TextCenter_text TextCenter_text-surtitle">
-                Memberships
+                About Us
               </p>
               <h2 className="TextCenter_text TextCenter_text-title">
-                Become a member
+                Guiding recovery through focused, hands-on care
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  Elevate your wellbeing with an Atera wellness membership. Discover personalised fitness programmes, rejuvenating spa treatments and exclusive access to events. Join Glasgow’s most discerning wellness community today.
+                  Complete Healthcare and Rehabilitation Center Pvt. Ltd. is a physiotherapy and rehabilitation clinic in Kathmandu-16, Bypass. Lead clinician Sudeep Dhital supports patients with practical physiotherapy, rehabilitation guidance, OPD consultation, home treatment planning and follow-up care.
                 </p>
               </div>
             </div>
@@ -40,36 +40,36 @@ export default function Page() {
           <div className="DualCards">
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/Atera_web-52.webp" sizes="(min-width: 768px) 50vw, 136.4vw" loading="lazy" decoding="async" width={1575} height={2000} draggable={false} alt="Atera Spa" />
+                <img className="Image" src="/images/Atera_web-52.webp" sizes="(min-width: 768px) 50vw, 136.4vw" loading="lazy" decoding="async" width={1575} height={2000} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
-                  <img className="Image" src="/images/Atera_web-55.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1585} height={2000} draggable={false} alt="Atera Spa" />
+                  <img className="Image" src="/images/Atera_web-55.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1585} height={2000} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
                 </figure>
                 <h3 className="DualCards_title">
-                  Fitness access
+                  Clinic-based care
                 </h3>
                 <div className="DualCards_description">
                   <p>
-                    Make movement part of your everyday rhythm. Your membership gives you full access to Atera's three-zone fitness studio, from high-intensity training to reformer Pilates and mindful movement.
+                    Visit our Kathmandu clinic for hands-on physiotherapy, massage and steam therapy, acupuncture, cupping and dry needling, OPD consultation and lab support, open daily from 8 AM to 7 PM.
                   </p>
                 </div>
               </div>
             </article>
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/Atera_web-20.webp" sizes="(min-width: 768px) 50vw, 147.3vw" loading="lazy" decoding="async" width={1702} height={2000} draggable={false} alt="Atera Spa" />
+                <img className="Image" src="/images/Atera_web-20.webp" sizes="(min-width: 768px) 50vw, 147.3vw" loading="lazy" decoding="async" width={1702} height={2000} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
-                  <img className="Image" src="/images/Atera_web-32.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1578} height={2000} draggable={false} alt="Atera Spa" />
+                  <img className="Image" src="/images/Atera_web-32.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1578} height={2000} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
                 </figure>
                 <h3 className="DualCards_title">
-                  Bathhouse & Spa access
+                  Home treatment
                 </h3>
                 <div className="DualCards_description">
                   <p>
-                    Bring the bathhouse into your weekly routine. Warm water, heat and cold immersion, rooted in the unhurried traditions of Mediterranean bathing.
+                    Therapy care arranged at home for elderly patients, stroke survivors and people recovering from surgery who find travel difficult, with guidance for family members too.
                   </p>
                 </div>
               </div>
@@ -81,18 +81,18 @@ export default function Page() {
             <div className="Accordions_wrapper">
               <div className="AccordionList">
                 <h2 className="AccordionList_title">
-                  Memberships options
+                  Care shaped around your journey
                 </h2>
                 <div className="AccordionList_description">
                   <p>
-                    It’s powerful to be part of something. Make wellness your ritual and become an Atera member today. Choose from three different memberships for a range of discounts, invitations to exclusive events and treatments.
+                    We bring physiotherapy, wellness therapy, OPD consultation, home treatment and lab support together, so patients can move from pain to practical care without confusion. Every plan is guided with hands-on assessment and clear follow-up.
                   </p>
                 </div>
-                <a className="ButtonPrimary AccordionList_button" href="https://aterabathhouseandspa.try.be/memberships" target="_blank" rel="noreferrer noopener">
+                <a className="ButtonPrimary AccordionList_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noreferrer noopener">
                   <div className="ButtonPrimary_wrapper">
                     <div className="ButtonPrimary_label">
                       <span>
-                        Join now
+                        Book appointment
                       </span>
                     </div>
                     <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -105,7 +105,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-1881910187" aria-controls="accordion-section-1881910187" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Element
+                              Our Approach
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -116,20 +116,20 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-1881910187" aria-labelledby="accordion-1881910187" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p dir="ltr">
-                            Element membership gives you seven-day-a-week access to the fitness studio, hydropool, sauna and steam room, with no time restrictions. Train when you want, unwind when you need to.
+                            Every plan starts with a hands-on assessment by Sudeep Dhital. We listen first, check movement and pain, then build practical treatment that fits everyday life for Nepali patients and families.
                           </p>
                           <ul dir="ltr">
                             <li>
-                              Full fitness access
+                              Hands-on assessment first
                             </li>
                             <li>
-                              Access to hydropool, sauna and steam room
+                              Clear treatment plan and next steps
                             </li>
                             <li>
-                              20% off spa treatments
+                              Home exercise guidance
                             </li>
                             <li>
-                              50% off fitness classes
+                              Regular follow-up care
                             </li>
                           </ul>
                         </div>
@@ -148,7 +148,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-426999763" aria-controls="accordion-section-426999763" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Celeste
+                              Why Choose Us
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -159,26 +159,26 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-426999763" aria-labelledby="accordion-426999763" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p dir="ltr">
-                            Celeste membership adds contrast therapy and six Hammam or Sauna & Plunge experiences per month to your weekly rhythm, alongside full fitness and bathhouse access.
+                            Clinic and home care under one roof, with same-day appointments and honest guidance at every step of your recovery.
                           </p>
                           <ul dir="ltr">
                             <li>
-                              Full fitness access
+                              Hands-on physiotherapy
                             </li>
                             <li>
-                              Access to hydropool, sauna, steam room and contrast therapy
+                              Home treatment available
                             </li>
                             <li>
-                              Six Hammam or Sauna & Plunge experiences per month
+                              OPD consultation and lab support
                             </li>
                             <li>
-                              20% off spa treatments
+                              Acupuncture and cupping
                             </li>
                             <li>
-                              50% off fitness classes
+                              Massage and steam therapy
                             </li>
                             <li>
-                              One guest pass per month
+                              Open daily, 8 AM to 7 PM
                             </li>
                           </ul>
                         </div>
@@ -197,7 +197,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-40360070" aria-controls="accordion-section-40360070" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Founders Circle
+                              Services at a Glance
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -208,32 +208,32 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-40360070" aria-labelledby="accordion-40360070" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p dir="ltr">
-                            For those who make exceptional wellbeing part of everyday life. Founders Circle offers unlimited access to everything Atera has to offer, with monthly treatments, early access to events and the space to go further.
+                            Eight services working together, chosen and combined around your condition, your goals and your recovery.
                           </p>
                           <ul dir="ltr">
                             <li>
-                              Full fitness access
+                              Physiotherapy and rehabilitation
                             </li>
                             <li>
-                              Access to hydropool, sauna, steam room and contrast therapy
+                              Home treatment available
                             </li>
                             <li>
-                              Six Hammam or Sauna & Plunge experiences per month
+                              OPD consultation and lab support
                             </li>
                             <li>
-                              One complimentary 50-minute treatment per month
+                              Cupping, dry needling and acupuncture
                             </li>
                             <li>
-                              20% off additional spa treatments
+                              Home treatment visits
                             </li>
                             <li>
-                              50% off fitness classes
+                              OPD consultation
                             </li>
                             <li>
-                              Two guest passes per month
+                              Lab support
                             </li>
                             <li>
-                              Early access to events
+                              Same-day appointments
                             </li>
                           </ul>
                         </div>
@@ -252,17 +252,17 @@ export default function Page() {
                 <ul className="AccordionCarousel_list">
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-53.webp" sizes="(min-width: 768px) max(50vw, 80.6vh), max(100vw, 80.6vh)" loading="lazy" decoding="async" width={1612} height={2000} draggable={false} alt="Element" />
+                      <img className="Image" src="/images/Atera_web-53.webp" sizes="(min-width: 768px) max(50vw, 80.6vh), max(100vw, 80.6vh)" loading="lazy" decoding="async" width={1612} height={2000} draggable={false} alt="Our Approach" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-22.webp" sizes="(min-width: 768px) max(50vw, 84.4vh), max(100vw, 84.4vh)" loading="lazy" decoding="async" width={1688} height={2000} draggable={false} alt="Celeste" />
+                      <img className="Image" src="/images/Atera_web-22.webp" sizes="(min-width: 768px) max(50vw, 84.4vh), max(100vw, 84.4vh)" loading="lazy" decoding="async" width={1688} height={2000} draggable={false} alt="Why Choose Us" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-44.webp" sizes="(min-width: 768px) max(50vw, 89vh), max(100vw, 89vh)" loading="lazy" decoding="async" width={1780} height={2000} draggable={false} alt="Founders Circle" />
+                      <img className="Image" src="/images/Atera_web-44.webp" sizes="(min-width: 768px) max(50vw, 89vh), max(100vw, 89vh)" loading="lazy" decoding="async" width={1780} height={2000} draggable={false} alt="Services at a Glance" />
                     </figure>
                   </li>
                 </ul>
@@ -270,7 +270,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="0" aria-disabled="true">
                       <span className="AccordionCarousel_buttonLabel">
-                        Element
+                        Our Approach
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -281,7 +281,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="1" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Celeste
+                        Why Choose Us
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -292,7 +292,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="2" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Founders Circle
+                        Services at a Glance
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -309,21 +309,21 @@ export default function Page() {
           <div className="TextCenter TextCenter-dark">
             <div className="TextCenter_wrapper TextCenter_wrapper-small TextCenter_wrapper-spacing-none">
               <p className="TextCenter_text TextCenter_text-surtitle">
-                Application
+                First Visit
               </p>
               <h2 className="TextCenter_text TextCenter_text-title">
-                How to become a member?
+                Your first visit
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  Designed for those who value exceptional wellness experiences, an Atera membership is an opportunity to join an exclusive community dedicated to living well every day.
+                  Starting care is simple. Book a visit, meet Sudeep Dhital for a hands-on assessment, and leave with a clear recovery plan and practical next steps.
                 </p>
               </div>
-              <a className="ButtonPrimary TextCenter_button" href="https://aterabathhouseandspa.try.be/memberships" target="_blank" rel="noreferrer noopener">
+              <a className="ButtonPrimary TextCenter_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noreferrer noopener">
                 <div className="ButtonPrimary_wrapper">
                   <div className="ButtonPrimary_label">
                     <span>
-                      Apply today
+                      Book appointment
                     </span>
                   </div>
                   <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -337,10 +337,10 @@ export default function Page() {
                 01
               </div>
               <h3 className="BlockTextList_text BlockTextList_text-title">
-                Apply online
+                Book your visit
               </h3>
               <p className="BlockTextList_text BlockTextList_text-description">
-                Choose your membership tier and complete your application through our booking platform. Membership is capped, so we recommend applying early to secure your place.
+                Call or message us on WhatsApp at +977-9849762189, or send the appointment request form below. Same-day appointments are available, and the clinic confirms your visit time.
               </p>
             </li>
             <li className="BlockTextList_item">
@@ -348,10 +348,10 @@ export default function Page() {
                 02
               </div>
               <h3 className="BlockTextList_text BlockTextList_text-title">
-                Meet the team
+                Assessment with Sudeep Dhital
               </h3>
               <p className="BlockTextList_text BlockTextList_text-description">
-                Before you begin, we take the time to understand you. Your lifestyle, your wellness goals, what you're looking to change and how Atera can best support you on that journey.
+                We take time to understand your pain, movement and daily routine. A hands-on assessment checks strength, mobility and the root cause, so treatment is right for you.
               </p>
             </li>
             <li className="BlockTextList_item">
@@ -359,10 +359,10 @@ export default function Page() {
                 03
               </div>
               <h3 className="BlockTextList_text BlockTextList_text-title">
-                Start your journey
+                Your recovery plan
               </h3>
               <p className="BlockTextList_text BlockTextList_text-description">
-                Begin with a comprehensive diagnostic assessment and a 60-minute consultation with your coach, where we'll build a personalised programme around how you want to feel.
+                You leave with a clear plan: treatment at the clinic or at home, home exercises, and follow-up visits to track progress and adjust care as you recover.
               </p>
             </li>
           </ul>
@@ -370,11 +370,11 @@ export default function Page() {
         <section className="BlockContact" data-layout-theme="light" data-background="--color-white">
           <div className="BlockContact_wrapper">
             <figure className="BlockContact_media">
-              <img className="Image" src="/images/Atera_web-29.webp" sizes="(min-width: 768px) max(50vw, 80vh), 138.5vw" loading="lazy" decoding="async" width={1600} height={2000} draggable={false} alt="Atera Spa" />
+              <img className="Image" src="/images/Atera_web-29.webp" sizes="(min-width: 768px) max(50vw, 80vh), 138.5vw" loading="lazy" decoding="async" width={1600} height={2000} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
             </figure>
             <div className="BlockContact_content">
               <h2 className="BlockContact_title">
-                Questions about membership?
+                Request an appointment
               </h2>
               <div className="BlockContact_form">
                 <div className="ContactForm">
@@ -466,7 +466,7 @@ export default function Page() {
                                   <label>
                                     <input type="checkbox" name="bookboost_optin" defaultValue="1" id="contact-form-bookboost" aria-invalid="false" />
                                     <span className="wpcf7-list-item-label">
-                                      I accept to receive email communications, news and special offers from Atera.
+                                      I accept to receive email communications, news and clinic updates from Complete Healthcare.
                                     </span>
                                   </label>
                                 </span>
@@ -491,7 +491,7 @@ export default function Page() {
         <section className="BlockFaq" data-layout-theme="dark" data-background="--color-black">
           <div className="BlockFaq_wrapper">
             <h2 className="BlockFaq_title">
-              Membership FAQ
+              About the clinic
             </h2>
             <ul className="FaqList">
               <li className="FaqList_item">
@@ -500,7 +500,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1067428316" aria-controls="faq-section-1067428316" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What membership options are available at Atera?
+                          What services does Complete Healthcare offer?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -511,22 +511,22 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1067428316" aria-labelledby="faq-1067428316" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Atera offers three membership tiers:
+                        We offer eight services that work together around your recovery:
                       </p>
                       <ul>
                         <li>
                           <p dir="ltr">
-                            Element gives you seven-day-a-week access to fitness, the hydropool, sauna and steam room, with 20% off spa treatments and 50% off fitness classes.
+                            Physiotherapy, massage therapy and steam therapy for pain relief, movement recovery, strengthening and mobility support.
                           </p>
                         </li>
                         <li>
                           <p dir="ltr">
-                            Celeste includes everything in Element, plus contrast therapy, six Hammam or Sauna & Plunge experiences per month and one guest pass per month.
+                            Cupping and dry needling, and acupuncture, for muscle tension, trigger points and therapeutic pain relief.
                           </p>
                         </li>
                         <li>
                           <p dir="ltr">
-                            Founders Circle includes everything in Celeste, plus one complimentary 50-minute treatment per month, two guest passes per month and early access to events.
+                            Home treatment, OPD consultation and lab support, so care continues beyond the clinic when you need it.
                           </p>
                         </li>
                       </ul>
@@ -546,7 +546,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-633323354" aria-controls="faq-section-633323354" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What is the difference between Element and Celeste membership?
+                          Who will treat me at the clinic?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -557,7 +557,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-633323354" aria-labelledby="faq-633323354" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Both tiers include access to fitness, the hydropool, sauna and steam room, and 20% off spa treatments. Celeste adds contrast therapy and six Hammam or Sauna & Plunge experiences per month, as well as one guest pass per month.
+                        Lead clinician Sudeep Dhital guides your care with hands-on assessment, practical physiotherapy and rehabilitation guidance, and clear follow-up at every step.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -575,7 +575,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-732882009" aria-controls="faq-section-732882009" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Is Atera membership capped?
+                          Where is the clinic and when is it open?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -586,7 +586,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-732882009" aria-labelledby="faq-732882009" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. Membership numbers are deliberately capped to ensure the space remains calm, considered and never overcrowded.
+                        We are at Kathmandu-16, Bypass, Kathmandu, Nepal, open daily from 8 AM to 7 PM. Same-day appointments are available; call or WhatsApp +977-9849762189.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -604,7 +604,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1788942325" aria-controls="faq-section-1788942325" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Can I bring guests as an Atera member?
+                          Do you offer treatment at home?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -628,7 +628,7 @@ export default function Page() {
                                             <div>
                                               <div>
                                                 <p dir="ltr">
-                                                  Yes. Celeste members receive one guest pass per month and Founders Circle members receive two. Element membership does not include guest passes.
+                                                  Yes. Home treatment is arranged for elderly patients, stroke survivors and people recovering from surgery, including home safety advice and guidance for family members.
                                                 </p>
                                               </div>
                                             </div>
@@ -659,7 +659,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-945595393" aria-controls="faq-section-945595393" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          How do I apply for an Atera membership?
+                          How do I book an appointment?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -670,13 +670,13 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-945595393" aria-labelledby="faq-945595393" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Memberships can be applied for directly through our
-                        <a href="https://aterabathhouseandspa.try.be/" target="_blank" rel="noopener">
-                          booking platform
+                        Book directly through our
+                        <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">
+                          WhatsApp
                         </a>
                         . Any questions, reach us at
-                        <a href="mailto:contact@atera.spa">
-                          contact@atera.spa
+                        <a href="mailto:completehealthcare20@gmail.com">
+                          completehealthcare20@gmail.com
                         </a>
                         .
                       </p>
@@ -696,7 +696,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-578368043" aria-controls="faq-section-578368043" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Can I use Atera treatments and Atera Café as a member?
+                          What conditions do you treat?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -720,7 +720,7 @@ export default function Page() {
                                             <div>
                                               <div>
                                                 <p dir="ltr">
-                                                  Yes. All members receive 20% off spa treatments. Atera Café is open to all members and day visitors. Additional treatments and experiences can be booked separately.
+                                                  We help with back pain and sciatica, neck pain, headaches and migraines, knee pain, feet and ankle pain, sports injuries, mobility problems and post-surgical recovery.
                                                 </p>
                                               </div>
                                             </div>
@@ -751,7 +751,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1101563402" aria-controls="faq-section-1101563402" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Can I upgrade my membership?
+                          How can I contact Complete Healthcare?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -775,11 +775,11 @@ export default function Page() {
                                             <div>
                                               <div>
                                                 <p dir="ltr">
-                                                  Yes. You can move between membership tiers at any time. Contact the team at
-                                                  <a href="mailto:contact@atera.spa">
-                                                    contact@atera.spa
+                                                  Call or WhatsApp us at +977-9849762189, or email the team at
+                                                  <a href="mailto:completehealthcare20@gmail.com">
+                                                    completehealthcare20@gmail.com
                                                   </a>
-                                                  to discuss your options.
+                                                  and we will help you plan your visit.
                                                 </p>
                                               </div>
                                             </div>

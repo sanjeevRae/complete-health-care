@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Luxury Bathhouse & Thermal Spa in Glasgow | atera",
-  description: "Uncover atera, a luxury bathhouse in Glasgow. Journey through thermal pools, saunas & immersive thermal experiences designed to relax & restore. View now",
+  title: "Physiotherapy in Kathmandu | Complete Healthcare",
+  description: "Physiotherapy and rehabilitation care in Kathmandu-16, Bypass. Hands-on treatment for back pain, neck pain, sports injuries and post-surgical recovery, with home treatment available. Open daily 8 AM to 7 PM.",
 };
 
 export default function Page() {
@@ -13,11 +13,11 @@ export default function Page() {
           <div className="BlockHero_wrapper">
             <div className="BlockHero_content">
               <h1 className="BlockHero_title">
-                Below the city streets, time flows at a different pace
+                Move better, live stronger, recover with care
               </h1>
             </div>
             <figure className="BlockHero_background" style={{"--media-opacity":"0.9"} as React.CSSProperties}>
-              <img className="Image" src="/images/Atera_web-45.webp" sizes="max(100vw, 138.4vh)" loading="eager" decoding="async" fetchPriority="high" width={2000} height={1445} draggable={false} alt="Below the city streets, time flows at a different pace" />
+              <img className="Image" src="/images/Atera_web-45.webp" sizes="max(100vw, 138.4vh)" loading="eager" decoding="async" fetchPriority="high" width={2000} height={1445} draggable={false} alt="Move better, live stronger, recover with care" />
             </figure>
           </div>
         </section>
@@ -25,17 +25,17 @@ export default function Page() {
           <div className="BlockTextSteps_wrapper">
             <article className="BlockTextSteps_item">
               <p className="BlockTextSteps_text BlockTextSteps_text-description">
-                From an ordinary street-level doorway, follow the glow to a subterranean sanctuary.
+                From pain and stiffness to strength and movement, guided step by step.
               </p>
             </article>
             <article className="BlockTextSteps_item">
               <p className="BlockTextSteps_text BlockTextSteps_text-description">
-                Unearth Atera’s buried treasure: a suite of immersion areas, expansive thermal ritual spaces and seven specialist treatment rooms delivering innovative formulations for face and body.
+                Complete Healthcare and Rehabilitation Center brings physiotherapy, massage therapy, acupuncture, cupping and dry needling, OPD consultation and lab support together in Kathmandu-16, Bypass.
               </p>
               <p className="BlockTextSteps_text BlockTextSteps_text-more-description">
-                Monday to Friday: 7 am - 9 pm
+                Open daily: 8 am - 7 pm
                 <br />
-                Saturday & Sunday: 8 am - 8 pm
+                Same-day appointments available
               </p>
             </article>
             <div className="BlockTextSteps_item" aria-hidden="true"></div>
@@ -44,7 +44,7 @@ export default function Page() {
         <section className="BlockMedia" data-layout-theme="dark">
           <div className="BlockMedia_wrapper">
             <figure className="BlockMedia_media">
-              <img className="Image" src="/images/Atera_web-19.webp" sizes="max(100vw, 146.5vh)" loading="lazy" decoding="async" width={2000} height={1365} draggable={false} alt="Atera Spa" />
+              <img className="Image" src="/images/Atera_web-19.webp" sizes="max(100vw, 146.5vh)" loading="lazy" decoding="async" width={2000} height={1365} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
             </figure>
           </div>
         </section>
@@ -52,14 +52,14 @@ export default function Page() {
           <div className="TextCenter TextCenter-dark">
             <div className="TextCenter_wrapper TextCenter_wrapper-large TextCenter_wrapper-spacing-small">
               <p className="TextCenter_text TextCenter_text-surtitle">
-                Bathhouse facilities
+                Physiotherapy treatments
               </p>
               <h2 className="TextCenter_text TextCenter_text-title">
-                Journey through Atera’s thermal offering
+                Care for pain, injury and recovery
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  Find your light and elevate your wellbeing with specially-selected scents, ambient soundscapes and carefully-choreographed lighting inspired by the Mediterranean sun.
+                  Hands-on assessment and a clear recovery plan from Sudeep Dhital, with treatment options that fit everyday Nepali patients and families.
                 </p>
               </div>
             </div>
@@ -74,7 +74,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-334290918" aria-controls="accordion-section-334290918" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              12m Hydrotherapy vitality pool
+                              Back pain & sciatica
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -85,7 +85,7 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-334290918" aria-labelledby="accordion-334290918" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            Our 12m vitality pool is the largest of its kind in Scotland, replicating the effects of a massage with powerful hydrotherapy jets and consistent 37 degree waters. Feel yourself transported to distant shores, aided by ambient lighting mirroring the sun’s daily journey.
+                            Lower back pain, sciatica, nerve irritation and stiffness are assessed hands-on, then treated with manual therapy, decompression and core strengthening exercises that support the spine and ease pressure on the nerve.
                             <span className="Apple-converted-space"></span>
                           </p>
                         </div>
@@ -104,7 +104,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-1701773847" aria-controls="accordion-section-1701773847" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Ceremonial sauna
+                              Neck pain & headaches
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -115,7 +115,7 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-1701773847" aria-labelledby="accordion-1701773847" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            Complete with relaxing soundscapes and unique Mediterranean-inspired aromatherapy blends, Atera’s ceremonial sauna will soothe the body and calm the mind. With space for up to 20 guests, there’s plenty of space to awaken your natural flow. 80–95°C; dry heat.
+                            Neck stiffness, shoulder pain, postural strain, tension headaches and migraines are treated with manual therapy, mobility work and posture correction, so daily work and travel stop reloading the same painful areas.
                           </p>
                         </div>
                         <div className="AccordionItem_content-placeholder" aria-hidden="true">
@@ -133,7 +133,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-229461652" aria-controls="accordion-section-229461652" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Steam room
+                              Sports injuries
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -144,7 +144,7 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-229461652" aria-labelledby="accordion-229461652" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            The healing properties of steam have been known for centuries, providing respiratory relief, lowering cortisol levels and hydrating parched skin. Infused with carefully-selected botanics and herbs to help relaxation and reflection. 45–50°C.
+                            Sprains, strains and sports injuries are assessed early, before altered movement turns a minor injury into a chronic problem. Treatment rebuilds strength, balance and confidence for a safe return to activity.
                             <span className="Apple-converted-space"></span>
                           </p>
                         </div>
@@ -163,7 +163,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-1791589958" aria-controls="accordion-section-1791589958" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Finnish sauna
+                              Knee, feet & ankle pain
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -174,13 +174,13 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-1791589958" aria-labelledby="accordion-1791589958" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            Allow your thoughts to turn inwards and surrender to the quiet sanctuary of the Finnish sauna. More intimate than its ceremonial counterpart, this is the perfect space for quiet reflection and to find your inner calm. 70–80°C; dry heat.
+                            Knee pain, leg weakness, foot pain and ankle strain are treated with strengthening, movement rehabilitation and balance support, helping you walk, climb stairs and stand with less pain.
                             <em>
                               <span className="Apple-converted-space"></span>
                             </em>
                           </p>
                           <p>
-                            (Supplement required)
+                            (Home visits available)
                           </p>
                         </div>
                         <div className="AccordionItem_content-placeholder" aria-hidden="true">
@@ -198,7 +198,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-511774664" aria-controls="accordion-section-511774664" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Hammam
+                              Post-surgical recovery
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -209,12 +209,12 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-511774664" aria-labelledby="accordion-511774664" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            Indulge in the centuries-old ritual of the hammam. Embrace the warm air followed by a mineral-rich salt scrub to exfoliate and restore natural radiance. Then apply detoxifying Rhassoul clays in the mud room before concluding with a sauna and invigorating cold plunge. 40–50°C.
+                            After surgery such as ligament reconstruction or joint replacement, guided rehabilitation restores range of motion, muscle strength and safe daily movement, at the clinic or at home when travel is difficult.
                           </p>
                           <p>
                             <em>
                               <span className="Apple-converted-space">
-                                (Supplement required)
+                                (Home visits available)
                               </span>
                             </em>
                           </p>
@@ -234,7 +234,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-146164566" aria-controls="accordion-section-146164566" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Revitalising plunge pools
+                              Frozen shoulder & stiffness
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -245,12 +245,12 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-146164566" aria-labelledby="accordion-146164566" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            Time to return to your senses? A cold dip sharpens the mind as well as delivering physical benefits including vascular stimulation and countering inflammation. Take the plunge and experience a profound sense of renewal. 8–10°C.
+                            Frozen shoulder, joint stiffness and stubborn muscle tension respond to manual therapy, cupping and dry needling for trigger points, plus a home exercise plan that keeps progress going between visits.
                           </p>
                           <p>
                             <em>
                               <span className="Apple-converted-space">
-                                (Supplement required)
+                                (Home visits available)
                               </span>
                             </em>
                           </p>
@@ -270,32 +270,32 @@ export default function Page() {
                 <ul className="AccordionCarousel_list">
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-27.webp" sizes="(min-width: 768px) max(50vw, 84.4vh), max(100vw, 84.4vh)" loading="lazy" decoding="async" width={1687} height={2000} draggable={false} alt="12m Hydrotherapy vitality pool" />
+                      <img className="Image" src="/images/Atera_web-27.webp" sizes="(min-width: 768px) max(50vw, 84.4vh), max(100vw, 84.4vh)" loading="lazy" decoding="async" width={1687} height={2000} draggable={false} alt="Back pain & sciatica" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-32.webp" sizes="(min-width: 768px) max(50vw, 78.9vh), max(100vw, 78.9vh)" loading="lazy" decoding="async" width={1578} height={2000} draggable={false} alt="Ceremonial sauna" />
+                      <img className="Image" src="/images/Atera_web-32.webp" sizes="(min-width: 768px) max(50vw, 78.9vh), max(100vw, 78.9vh)" loading="lazy" decoding="async" width={1578} height={2000} draggable={false} alt="Neck pain & headaches" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-65.webp" sizes="(min-width: 768px) max(50vw, 93vh), max(100vw, 93vh)" loading="lazy" decoding="async" width={1859} height={2000} draggable={false} alt="Steam room" />
+                      <img className="Image" src="/images/Atera_web-65.webp" sizes="(min-width: 768px) max(50vw, 93vh), max(100vw, 93vh)" loading="lazy" decoding="async" width={1859} height={2000} draggable={false} alt="Sports injuries" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-56.webp" sizes="(min-width: 768px) max(50vw, 133.3vh), max(100vw, 133.3vh)" loading="lazy" decoding="async" width={2000} height={1500} draggable={false} alt="Finnish sauna" />
+                      <img className="Image" src="/images/Atera_web-56.webp" sizes="(min-width: 768px) max(50vw, 133.3vh), max(100vw, 133.3vh)" loading="lazy" decoding="async" width={2000} height={1500} draggable={false} alt="Knee, feet & ankle pain" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-40.webp" sizes="(min-width: 768px) max(50vw, 75vh), max(100vw, 75vh)" loading="lazy" decoding="async" width={1500} height={2000} draggable={false} alt="Hammam" />
+                      <img className="Image" src="/images/Atera_web-40.webp" sizes="(min-width: 768px) max(50vw, 75vh), max(100vw, 75vh)" loading="lazy" decoding="async" width={1500} height={2000} draggable={false} alt="Post-surgical recovery" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-26.webp" sizes="(min-width: 768px) max(50vw, 87.3vh), max(100vw, 87.3vh)" loading="lazy" decoding="async" width={1746} height={2000} draggable={false} alt="Revitalising plunge pools" />
+                      <img className="Image" src="/images/Atera_web-26.webp" sizes="(min-width: 768px) max(50vw, 87.3vh), max(100vw, 87.3vh)" loading="lazy" decoding="async" width={1746} height={2000} draggable={false} alt="Frozen shoulder & stiffness" />
                     </figure>
                   </li>
                 </ul>
@@ -303,7 +303,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="0" aria-disabled="true">
                       <span className="AccordionCarousel_buttonLabel">
-                        12m Hydrotherapy vitality pool
+                        Back pain & sciatica
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -314,7 +314,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="1" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Ceremonial sauna
+                        Neck pain & headaches
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -325,7 +325,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="2" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Steam room
+                        Sports injuries
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -336,7 +336,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="3" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Finnish sauna
+                        Knee, feet & ankle pain
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -347,7 +347,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="4" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Hammam
+                        Post-surgical recovery
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -358,7 +358,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="5" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Revitalising plunge pools
+                        Frozen shoulder & stiffness
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -374,24 +374,24 @@ export default function Page() {
         <section className="BlockMediaCard" data-layout-theme="light" data-background="--color-white">
           <div className="BlockMediaCard_wrapper">
             <figure className="BlockMediaCard_media">
-              <img className="Image" src="/images/Atera_web-44.webp" sizes="(min-width: 768px) 30.9vw, 91.3vw" loading="lazy" decoding="async" width={1780} height={2000} draggable={false} alt="Atera Signature Ritual" />
+              <img className="Image" src="/images/Atera_web-44.webp" sizes="(min-width: 768px) 30.9vw, 91.3vw" loading="lazy" decoding="async" width={1780} height={2000} draggable={false} alt="Hands-on recovery, guided by Sudeep Dhital" />
             </figure>
             <p className="BlockMediaCard_text BlockMediaCard_text-surtitle">
-              Treatments & rituals
+              Physiotherapy care
             </p>
             <h2 className="BlockMediaCard_text BlockMediaCard_text-title">
-              Atera Signature Ritual
+              Hands-on recovery, guided by Sudeep Dhital
             </h2>
             <div className="BlockMediaCard_text BlockMediaCard_text-description">
               <p>
-                A deeply calming, full-sensory experience beginning with a Tranquillity Ritual, followed by a personalised facial & signature back massage using our Tranquillity Aromatherapy Oil with warm Himalayan salt stones. Leaves skin radiant, body restored and a profound sense of calm & wellbeing.
+                Every plan starts with a hands-on assessment of how you move, where it hurts and what your day demands. Treatment combines manual therapy, guided exercise and clear follow-up, so you always know the next step in your recovery.
               </p>
             </div>
             <a className="ButtonPrimary BlockMediaCard_button" href="/treatments-rituals/">
               <div className="ButtonPrimary_wrapper">
                 <div className="ButtonPrimary_label">
                   <span>
-                    Explore rituals
+                    Explore treatments
                   </span>
                 </div>
                 <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -402,7 +402,7 @@ export default function Page() {
         <section className="BlockMedia" data-layout-theme="dark">
           <div className="BlockMedia_wrapper">
             <figure className="BlockMedia_media">
-              <img className="Image" src="/images/Atera_web-66.webp" sizes="max(100vw, 126.9vh)" loading="lazy" decoding="async" width={2000} height={1576} draggable={false} alt="Atera Spa" />
+              <img className="Image" src="/images/Atera_web-66.webp" sizes="max(100vw, 126.9vh)" loading="lazy" decoding="async" width={2000} height={1576} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
             </figure>
           </div>
         </section>
@@ -410,14 +410,14 @@ export default function Page() {
           <div className="TextCenter TextCenter-dark">
             <div className="TextCenter_wrapper TextCenter_wrapper-large TextCenter_wrapper-spacing-small">
               <p className="TextCenter_text TextCenter_text-surtitle">
-                Discover our partners
+                More ways we help
               </p>
               <h2 className="TextCenter_text TextCenter_text-title">
-                Skincare Partners
+                Therapies that support recovery
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  Our trusted skincare partners understand the power of ancient botanics and the latest science. Unwind with a bespoke bathing journey, deep tissue massage, rejuvenating facials and more.
+                  Alongside physiotherapy, the clinic offers massage therapy, steam therapy, acupuncture, cupping and dry needling, OPD consultation and lab support, so care stays joined up in one place.
                 </p>
               </div>
             </div>
@@ -425,25 +425,25 @@ export default function Page() {
           <div className="DualCards">
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/Atera_web-59.webp" sizes="(min-width: 768px) 74.1vw, 230.7vw" loading="lazy" decoding="async" width={2000} height={1500} draggable={false} alt="Atera Spa" />
+                <img className="Image" src="/images/Atera_web-59.webp" sizes="(min-width: 768px) 74.1vw, 230.7vw" loading="lazy" decoding="async" width={2000} height={1500} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
-                  <img className="Image" src="/images/Atera_web-36.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1530} height={2000} draggable={false} alt="Atera Spa" />
+                  <img className="Image" src="/images/Atera_web-36.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1530} height={2000} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
                 </figure>
                 <h3 className="DualCards_title">
-                  Elemis
+                  Massage Therapy
                 </h3>
                 <div className="DualCards_description">
                   <p>
-                    Elemis is a British skincare brand inspired by the transformative power of nature and the latest biotechnology. Through touch, texture and scent, Elemis products and rituals deliver a holistic sense of wellbeing as well as visible, clinically-proven results.
+                    Hands-on muscle relief and relaxation therapy for stiffness, strain and stress. Massage supports your physiotherapy plan by easing tight muscles so movement work can progress.
                   </p>
                 </div>
-                <a className="ButtonPrimary DualCards_button" href="https://elemis.com/uk" target="_blank" rel="noreferrer noopener">
+                <a className="ButtonPrimary DualCards_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
                   <div className="ButtonPrimary_wrapper">
                     <div className="ButtonPrimary_label">
                       <span>
-                        Learn more
+                        Book appointment
                       </span>
                     </div>
                     <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -453,25 +453,25 @@ export default function Page() {
             </article>
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/Atera_web-63.webp" sizes="(min-width: 768px) 50vw, 144.4vw" loading="lazy" decoding="async" width={1667} height={2000} draggable={false} alt="Atera Spa" />
+                <img className="Image" src="/images/Atera_web-63.webp" sizes="(min-width: 768px) 50vw, 144.4vw" loading="lazy" decoding="async" width={1667} height={2000} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
-                  <img className="Image" src="/images/Atera_web-28.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1589} height={2000} draggable={false} alt="Atera Spa" />
+                  <img className="Image" src="/images/Atera_web-28.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1589} height={2000} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
                 </figure>
                 <h3 className="DualCards_title">
-                  Comfort Zone
+                  Cupping & Dry Needling
                 </h3>
                 <div className="DualCards_description">
                   <p>
-                    Comfort Zone combines botanics with advanced skincare science to awaken your radiance. Through high-performance ingredients, Comfort Zone formulations and treatments support resilient, balanced, younger-looking skin.
+                    Focused treatment for muscle tension and trigger points. Dry needling releases tight knots, while cupping increases blood flow and helps tissue recover, relieving stubborn neck, shoulder and back tension.
                   </p>
                 </div>
-                <a className="ButtonPrimary DualCards_button" href="https://uk.comfortzoneskin.com" target="_blank" rel="noreferrer noopener">
+                <a className="ButtonPrimary DualCards_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
                   <div className="ButtonPrimary_wrapper">
                     <div className="ButtonPrimary_label">
                       <span>
-                        Learn more
+                        Book appointment
                       </span>
                     </div>
                     <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -484,30 +484,30 @@ export default function Page() {
         <section className="BlockTextTrail" data-layout-theme="dark" data-background="--color-brown">
           <div className="BlockTextTrail_wrapper">
             <p className="BlockTextTrail_text BlockTextTrail_text-surtitle">
-              memberships
+              Home treatment
             </p>
             <h2 className="BlockTextTrail_text BlockTextTrail_text-title">
-              Become a member
+              Care that comes to your home
             </h2>
             <div className="BlockTextTrail_text BlockTextTrail_text-description">
               <p>
-                Unlock a world of member benefits and discover a sanctuary where wellness is a way of life. Atera membership is your key to feeling balanced, revitalised and glowing every day.
+                For elderly patients, stroke survivors and anyone recovering from major surgery, our therapist visits you at home with guided exercises, fall-risk assessment and support for your family.
               </p>
             </div>
             <div className="BlockTextTrail_text BlockTextTrail_text-more-description">
               <p>
-                Full diagnostic onboarding
+                Same-day appointments
                 <br />
-                Expert coaching
+                Home treatment available
                 <br />
-                Priority booking
+                Clear follow-up care
               </p>
             </div>
             <a className="ButtonPrimary BlockTextTrail_button" href="/memberships/">
               <div className="ButtonPrimary_wrapper">
                 <div className="ButtonPrimary_label">
                   <span>
-                    Learn more
+                    See home care
                   </span>
                 </div>
                 <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -518,7 +518,7 @@ export default function Page() {
         <section className="BlockFaq" data-layout-theme="dark" data-background="--color-black">
           <div className="BlockFaq_wrapper">
             <h2 className="BlockFaq_title">
-              Bathhouse FAQ
+              Physiotherapy FAQ
             </h2>
             <ul className="FaqList">
               <li className="FaqList_item">
@@ -527,7 +527,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1441782130" aria-controls="faq-section-1441782130" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What is included in bathhouse access?
+                          What happens at my first physiotherapy visit?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -538,7 +538,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1441782130" aria-labelledby="faq-1441782130" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Bathhouse access includes the 12m x 8m hydrotherapy pool, ceremonial sauna, Finnish sauna, steam room, cold plunge pool, hot and cold experience showers and the poolside relaxation areas. Hammam and Rhassoul sessions are booked separately unless included in your chosen package.
+                        Your first visit includes an OPD consultation and hands-on assessment of your pain, joint mobility, muscle strength and movement patterns. Sudeep Dhital then explains the likely cause and agrees a clear recovery plan with you.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -556,7 +556,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1962625810" aria-controls="faq-section-1962625810" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What is the recommended order for using the bathhouse facilities?
+                          Which conditions do you treat?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -580,7 +580,7 @@ export default function Page() {
                                             <div>
                                               <div>
                                                 <p dir="ltr">
-                                                  For the most beneficial experience, begin with heat in the steam room or Finnish sauna, move to the hydrotherapy pool, then take a cold plunge. Rest and hydrate between rounds before repeating the cycle. The Atera team is on hand to guide you through the journey.
+                                                  We help with back pain and sciatica, neck pain, headaches and migraines, knee, feet and ankle pain, sports injuries, frozen shoulder, and recovery after surgery or stroke. If you are unsure, message us on WhatsApp and ask.
                                                 </p>
                                               </div>
                                             </div>
@@ -622,7 +622,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1704790152" aria-labelledby="faq-1704790152" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. We recommend booking ahead, particularly for evenings and weekends. Bathhouse sessions, treatments and guided experiences can all be reserved online.
+                        Same-day appointments are available, and the clinic is open daily from 8 AM to 7 PM. Booking ahead by phone or WhatsApp on +977-9849762189 helps us keep your preferred time.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -640,7 +640,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1473313910" aria-controls="faq-section-1473313910" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What should I bring?
+                          What should I bring to my appointment?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -651,7 +651,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1473313910" aria-labelledby="faq-1473313910" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Please bring swimwear. Robes, towels, slippers and spa amenities are provided. We recommend leaving jewellery and valuables at home.
+                        Wear comfortable clothing you can move in, and bring any recent reports, scans or lab results you have. If you take regular medication, bring the list so your plan fits your full health picture.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -669,7 +669,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1088519303" aria-controls="faq-section-1088519303" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Can children use the bathhouse?
+                          Do you offer treatment at home?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -680,7 +680,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1088519303" aria-labelledby="faq-1088519303" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Guests aged 14 to 16 may use the spa facilities with a waiver signed by a parent or guardian, during designated time slots between 9-11am and 4-6pm. The bathhouse is otherwise an adult space.
+                        Yes. Home treatment is arranged for patients who find travel difficult, including elderly patients, stroke survivors and people recovering from major surgery. Visits include guided exercises and advice for family members.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -698,7 +698,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1551019726" aria-controls="faq-section-1551019726" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What is an Aufguss ceremony?
+                          What is cupping and dry needling?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -709,7 +709,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1551019726" aria-labelledby="faq-1551019726" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Aufguss is a guided sauna ritual in which a trained sauna master circulates steam infused with essential oils through the ceremonial sauna, building heat and intensity gradually. Two rituals are offered at Atera: The Discovery, an introductory experience, and a second more intensive ceremony. Sessions are scheduled throughout the week.
+                        Dry needling uses fine, sterile needles in tight muscle trigger points to release knots and improve blood flow. Cupping uses suction to lift tissue and support healing. Both are used for stubborn muscle tension when massage alone is not enough.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -727,7 +727,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1832766360" aria-controls="faq-section-1832766360" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What is the hammam and Rhassoul experience?
+                          Where is the clinic and how do I reach you?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -738,7 +738,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1832766360" aria-labelledby="faq-1832766360" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        The hammam uses gentle steam to prepare the skin, followed by traditional kessa exfoliation. The Rhassoul is a dedicated ritual space where mineral-rich Moroccan clay is applied to detoxify and nourish. Both can be booked as part of a guided thermal journey or as a standalone self-guided experience.
+                        Complete Healthcare and Rehabilitation Center Pvt. Ltd. is at Kathmandu-16, Bypass, Kathmandu, Nepal. Call or WhatsApp +977-9849762189, or email completehealthcare20@gmail.com. We are open daily, 8 AM to 7 PM.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">

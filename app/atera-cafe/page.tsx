@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Nourishing Food & Drinks in Glasgow | atera Caf\u00e9",
-  description: "Take time to nourish body and mind at atera caf\u00e9, with seasonal menus, naturally sweet treats and carefully crafted drinks. View menu.",
+  title: "Contact Complete Healthcare | Physiotherapy Clinic in Kathmandu",
+  description: "Contact Complete Healthcare and Rehabilitation Center in Kathmandu-16, Bypass. Call or WhatsApp +977-9849762189, open daily 8 AM to 7 PM, same-day appointments.",
 };
 
 export default function Page() {
@@ -13,11 +13,11 @@ export default function Page() {
           <div className="BlockHero_wrapper">
             <div className="BlockHero_content">
               <h1 className="BlockHero_title">
-                Mediterranean food from dawn to dusk
+                Visit Complete Healthcare in Kathmandu
               </h1>
             </div>
             <figure className="BlockHero_background" style={{"--media-opacity":"0.9"} as React.CSSProperties}>
-              <img className="Image" src="/images/Atera_web-7.webp" sizes="max(100vw, 140vh)" loading="eager" decoding="async" fetchPriority="high" width={2000} height={1429} draggable={false} alt="Mediterranean food from dawn to dusk" />
+              <img className="Image" src="/images/Atera_web-7.webp" sizes="max(100vw, 140vh)" loading="eager" decoding="async" fetchPriority="high" width={2000} height={1429} draggable={false} alt="Visit Complete Healthcare in Kathmandu" />
             </figure>
           </div>
         </section>
@@ -25,18 +25,18 @@ export default function Page() {
           <div className="TextCenter TextCenter-light">
             <div className="TextCenter_wrapper TextCenter_wrapper-small TextCenter_wrapper-spacing-large">
               <h2 className="TextCenter_text TextCenter_text-title">
-                Atera Café
+                Contact Complete Healthcare
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  Our plant-forward nutritional menus balance simplicity, honesty and indulgence. Inspired by Mediterranean wellness and created from seasonal Scottish ingredients, we serve fresh salads and sharing platters alongside irresistible sweet treats, Italian coffee and carefully-selected wines.
+                  Complete Healthcare and Rehabilitation Center Pvt. Ltd. is a physiotherapy and rehabilitation clinic in Kathmandu-16, Bypass, led by Sudeep Dhital. Visit us for physiotherapy, massage therapy, steam therapy, home treatment, cupping and dry needling, acupuncture, OPD consultation and lab support.
                 </p>
               </div>
               <div className="TextCenter_text TextCenter_text-more-description">
                 <p>
-                  Open 9 AM - 7 PM daily
+                  Open daily 8 AM - 7 PM
                   <br />
-                  No reservations required
+                  Same-day appointments available
                 </p>
               </div>
             </div>
@@ -53,7 +53,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-1618830283" aria-controls="accordion-section-1618830283" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Food philosophy
+                              Visit Us
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -64,7 +64,7 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-1618830283" aria-labelledby="accordion-1618830283" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            Wellness shouldn’t feel like deprivation. You can eat well and with pleasure and still support your health goals. Atera Café caters for every dietary preference from plant-based to high-protein and performance nutrition, with a wide range of delicious and satisfying food and drink options.
+                            You are welcome at our clinic in Kathmandu-16, Bypass, Kathmandu, Nepal. Complete Healthcare and Rehabilitation Center Pvt. Ltd. offers hands-on physiotherapy and rehabilitation care led by Sudeep Dhital, with clear assessment, treatment planning and follow-up for every patient.
                           </p>
                         </div>
                         <div className="AccordionItem_content-placeholder" aria-hidden="true">
@@ -82,7 +82,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-1949645373" aria-controls="accordion-section-1949645373" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Atera’s ingredients
+                              Opening Hours
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -93,23 +93,23 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-1949645373" aria-labelledby="accordion-1949645373" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            Enjoy a cuisine that feels both international and local thanks to a blend of Mediterranean cooking traditions and high-quality Scottish ingredients.
+                            We are open every day of the week, with same-day appointments available.
                           </p>
                           <ul>
                             <li>
-                              Scottish salmon and seafood
+                              Open daily: 8 AM - 7 PM
                             </li>
                             <li>
-                              Heritage vegetables and greens
+                              Same-day appointments available
                             </li>
                             <li>
-                              Artisan cheeses
+                              Clinic care and home treatment
                             </li>
                             <li>
-                              Local dairy and plant-based alternatives
+                              OPD consultation and lab support
                             </li>
                             <li>
-                              Seasonal fruits and berries
+                              Call +977-9849762189 to book
                             </li>
                           </ul>
                         </div>
@@ -128,7 +128,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-1480552488" aria-controls="accordion-section-1480552488" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              An evolving food offer
+                              Location & Directions
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -140,34 +140,34 @@ export default function Page() {
                         <div className="AccordionItem_content-wrapper">
                           <p>
                             <em>
-                              Dawn
+                              Find the clinic
                             </em>
                           </p>
                           <ul>
                             <li>
-                              Light Mediterranean pastries and bakes (e.g. olive oil citrus loaf, pistachio and orange cake, almond biscotti)
+                              Complete Healthcare and Rehabilitation Center Pvt. Ltd.
                             </li>
                             <li>
-                              Mediterranean Yogurt Bowl (greek yogurt / toasted granola / figs / honey / pistachio)
+                              Kathmandu-16, Bypass, Kathmandu, Nepal
                             </li>
                             <li>
-                              Fresh fruit and superfood platters
+                              Open daily 8 AM - 7 PM
                             </li>
                           </ul>
                           <p>
                             <em>
-                              Noon and Dusk
+                              Get directions
                             </em>
                           </p>
                           <ul>
                             <li>
-                              Mediterranean Sharing Plates (e.g. Scottish cheeses, Mediterranean antipasti and courgetti salad)
+                              See the clinic on Google Maps: https://maps.app.goo.gl/iALWfJoM2KaxyRMJ9
                             </li>
                             <li>
-                              Light bar bites (e.g. grille peppers and smoked almonds; Kalamata olives; Mozzarella pearls, grilled courgettes and walnuts
+                              Call us on +977-9849762189 if you need help finding us
                             </li>
                             <li>
-                              Plant-forward goodness bowls packed with healthy fats with optional protein add-ons
+                              Home treatment is also available if travelling to the clinic is difficult
                               <span className="Apple-converted-space"></span>
                             </li>
                           </ul>
@@ -187,7 +187,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-789147070" aria-controls="accordion-section-789147070" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Sustainability and Respect for Nature
+                              Call, WhatsApp & Book an Appointment
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -198,30 +198,27 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-789147070" aria-labelledby="accordion-789147070" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            Wellbeing isn’t just about the individual – it’s also about respecting our environment. Atera strives to cultivate a sense of corporate and collective environmental responsibility through:
+                            The fastest way to reach us is by phone or WhatsApp. Message us to book an appointment, ask about home treatment, or discuss your symptoms with our team.
                           </p>
                           <ul>
                             <li>
-                              Seasonal menus
+                              Call: +977-9849762189
                             </li>
                             <li>
-                              Local sourcing
+                              WhatsApp: +977-9849762189
                               <span className="Apple-converted-space"></span>
                             </li>
                             <li>
-                              Reduced food waste
+                              Email: completehealthcare20@gmail.com
                             </li>
                             <li>
-                              Plant-forward dishes
+                              Open daily: 8 AM - 7 PM
                             </li>
                             <li>
-                              Sustainable seafood sourcing
+                              Same-day appointments available
                             </li>
                             <li>
-                              <span className="Apple-converted-space">
-                                F
-                              </span>
-                              iltered, locally sourced water
+Book on WhatsApp: +977-9849762189
                             </li>
                           </ul>
                         </div>
@@ -240,22 +237,22 @@ export default function Page() {
                 <ul className="AccordionCarousel_list">
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-10.webp" sizes="(min-width: 768px) max(50vw, 79.7vh), max(100vw, 79.7vh)" loading="lazy" decoding="async" width={1594} height={2000} draggable={false} alt="Food philosophy" />
+                      <img className="Image" src="/images/Atera_web-10.webp" sizes="(min-width: 768px) max(50vw, 79.7vh), max(100vw, 79.7vh)" loading="lazy" decoding="async" width={1594} height={2000} draggable={false} alt="Visit Us" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-9.webp" sizes="(min-width: 768px) max(50vw, 77.1vh), max(100vw, 77.1vh)" loading="lazy" decoding="async" width={1541} height={2000} draggable={false} alt="Atera\u2019s ingredients" />
+                      <img className="Image" src="/images/Atera_web-9.webp" sizes="(min-width: 768px) max(50vw, 77.1vh), max(100vw, 77.1vh)" loading="lazy" decoding="async" width={1541} height={2000} draggable={false} alt="Opening Hours" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-8.webp" sizes="(min-width: 768px) max(50vw, 71.1vh), max(100vw, 71.1vh)" loading="lazy" decoding="async" width={1422} height={2000} draggable={false} alt="An evolving food offer" />
+                      <img className="Image" src="/images/Atera_web-8.webp" sizes="(min-width: 768px) max(50vw, 71.1vh), max(100vw, 71.1vh)" loading="lazy" decoding="async" width={1422} height={2000} draggable={false} alt="Location & Directions" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-16.webp" sizes="(min-width: 768px) max(50vw, 79.9vh), max(100vw, 79.9vh)" loading="lazy" decoding="async" width={1598} height={2000} draggable={false} alt="Sustainability and Respect for Nature" />
+                      <img className="Image" src="/images/Atera_web-16.webp" sizes="(min-width: 768px) max(50vw, 79.9vh), max(100vw, 79.9vh)" loading="lazy" decoding="async" width={1598} height={2000} draggable={false} alt="Call, WhatsApp & Book an Appointment" />
                     </figure>
                   </li>
                 </ul>
@@ -263,7 +260,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="0" aria-disabled="true">
                       <span className="AccordionCarousel_buttonLabel">
-                        Food philosophy
+                        Visit Us
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -274,7 +271,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="1" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Atera’s ingredients
+                        Opening Hours
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -285,7 +282,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="2" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        An evolving food offer
+                        Location & Directions
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -296,7 +293,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="3" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Sustainability and Respect for Nature
+                        Call, WhatsApp & Book an Appointment
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
