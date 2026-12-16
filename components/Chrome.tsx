@@ -7,9 +7,8 @@ export default function ChromeTop() {
       <header className="Header">
         <div className="Header_wrapper">
           <a className="HeaderLogo" href="/">
-            <svg viewBox="0 0 99 36">
-              <use href="#s-logo" />
-            </svg>
+            <img className="LogoImg LogoImg-color" src="/logo.png" alt="" width={512} height={512} />
+            <img className="LogoImg LogoImg-white" src="/logo-white.png" alt="" width={512} height={512} />
             <span>
               Complete Healthcare
             </span>
@@ -180,7 +179,7 @@ export function ChromeBottom() {
                     <br />
                     Same-day appointments available
                     <br />
-                    Contact: 9 AM - 7 PM
+                    Home treatment available
                   </p>
                 </div>
               </div>

@@ -67,6 +67,12 @@ button:focus,input:focus,textarea:focus{outline:0}
 .Header_wrapper[data-color="white"]{color:var(--color-white)}
 .Header_wrapper[data-color="black"]{color:var(--color-black)}
 .HeaderLogo{grid-column:1/4;max-width:69rem;margin-top:-3rem;pointer-events:auto}
+.LogoImg{height:52rem;width:auto;display:block}
+.HeaderLogo .LogoImg-white{display:none}
+.Header_wrapper[data-color="white"] .HeaderLogo .LogoImg-white{display:block}
+.Header_wrapper[data-color="white"] .HeaderLogo .LogoImg-color{display:none}
+.BlockWelcome_title .LogoImg{height:64rem;margin:0 auto}
+@media(min-width:768px){.LogoImg{height:68rem}.BlockWelcome_title .LogoImg{height:84rem}}
 .HeaderLogo span,.BlockWelcome_title span,.FooterSocial_link span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .Header .ButtonMenu{grid-column:4/-1;justify-self:end;pointer-events:auto}
 .HeaderCta{display:none}
