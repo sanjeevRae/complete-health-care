@@ -568,12 +568,12 @@ export default function Animations() {
           uniforms: {
             uTexture: { value: texture },
             uTime: { value: 0 },
-            uStrength: { value: 1.35 },
-            uSpeed: { value: 1.0 },
-            uDistortionHeight: { value: 0.25 },
+            uStrength: { value: reduced ? 0 : 1 },
+            uSpeed: { value: 0.8 },
+            uDistortionHeight: { value: 0.20 },
             uFrequency: { value: 1.0 },
-            uDisplaceX: { value: 1.0 },
-            uDisplaceY: { value: 1.0 },
+            uDisplaceX: { value: 0.073 },
+            uDisplaceY: { value: 0.034 },
             uAspect: { value: 1 },
             uColor: { value: new THREE.Color(0x6b5f4f) },
             uOpacity: { value: 0.85 },
@@ -609,51 +609,34 @@ export default function Animations() {
               return mix(mix(hash(i), hash(i + vec2(1.0, 0.0)), u.x),
                          mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), u.x), u.y);
             }
-            float fbm(vec2 p) {
-              float v = 0.0;
-              float a = 0.5;
-              for (int i = 0; i < 4; i++) {
-                v += a * noise(p);
-                p = p * 2.03 + vec2(17.3, 9.1);
-                a *= 0.5;
-              }
-              return v;
-            }
 
             void main() {
-              // Fit the square logo into the wide canvas, centred,
-              // with transparent room below for the melt.
-              vec2 uv = vUv;
-              float logoH = 0.92;
-              float logoW = logoH / uAspect;
-              vec2 logoUv = vec2(
-                (uv.x - 0.5) / logoW + 0.5,
-                (uv.y - 0.5) / logoH + 0.5
-              );
-              float t = uTime * uSpeed;
-              // Only the bottom region distorts; top stays stationary.
-              float mask = 1.0 - smoothstep(0.02, uDistortionHeight, logoUv.y);
-              mask = pow(mask, 1.35);
+              // Keep the full PNG visible even on narrow screens.
+              float aspect = 508.0 / 512.0;
+              float h = 0.92 * min(1.0, uAspect / aspect);
+              vec2 size = vec2(h * aspect / uAspect, h);
+              vec2 sampleUv = (vUv - 0.5) / size + 0.5;
 
-              float waveX = sin(logoUv.x * 45.0 * uFrequency + logoUv.y * 65.0 + t * 1.5) * 0.025
-                          + sin(logoUv.y * 110.0 * uFrequency - t * 2.1) * 0.018;
-              float waveY = sin(logoUv.x * 38.0 * uFrequency + t * 1.3) * 0.04
-                          + sin(logoUv.x * 95.0 * uFrequency - logoUv.y * 55.0 - t) * 0.025;
+              // Visible rows of logo-white.png are 43..483 (UV origin at bottom).
+              float y = (sampleUv.y * 512.0 - 28.0) / 441.0;
+              if (y < uDistortionHeight && uStrength > 0.0) {
+                float mask = 1.0 - smoothstep(0.0, uDistortionHeight, y);
+                float t = uTime * uSpeed;
 
-              float n1 = fbm(vec2(logoUv.x * 9.0 * uFrequency + t * 0.35, logoUv.y * 7.0 - t * 0.55));
-              float n2 = fbm(vec2(logoUv.x * 22.0 * uFrequency - t * 0.7, logoUv.y * 16.0 + t * 0.4));
-              float n3 = fbm(vec2(logoUv.x * 48.0 * uFrequency + t * 1.1, logoUv.y * 30.0 - t * 0.9));
+                // Long, thin ripples slide past one another along the base.
+                vec2 p = vec2(sampleUv.x * 6.0, y * 22.0) * uFrequency;
+                float drift = noise(p * 0.55 + vec2(t * 0.48, -t * 0.32));
+                p.y += drift * 0.65;
+                float flow = noise(p + vec2(-t * 0.72, t * 0.58));
+                float ripple = noise(p * 1.55 + vec2(t * 0.65, -t * 0.4));
+                float sweep = sin(p.y * 2.4 + drift * 4.0 + t * 1.6);
+                float dx = 0.52 * sweep + 0.8 * (flow - 0.5) + 0.28 * (ripple - 0.5);
 
-              vec2 disp = vec2(
-                waveX + (n1 - 0.5) * 0.09 + (n2 - 0.5) * 0.045 + (n3 - 0.5) * 0.02,
-                waveY + (n2 - 0.5) * 0.11 + (n1 - 0.5) * 0.06 + (n3 - 0.5) * 0.03
-              );
-              // Melt downward: bottom edge stretches down unevenly.
-              disp.y -= mask * (0.03 + 0.10 * n1 + 0.05 * n2);
-
-              vec2 sampleUv = logoUv;
-              sampleUv.x += disp.x * mask * uStrength * uDisplaceX;
-              sampleUv.y += disp.y * mask * uStrength * uDisplaceY;
+                // Sampling higher draws the strokes down. Fold the texture
+                // near the waterline to form thin pools and separate drops.
+                float dy = 0.85 + 1.25 * (flow - 0.5) + 1.0 * (ripple - 0.5);
+                sampleUv += mask * uStrength * vec2(dx * uDisplaceX, dy * uDisplaceY);
+              }
 
               if (sampleUv.x < 0.0 || sampleUv.x > 1.0 || sampleUv.y < 0.0 || sampleUv.y > 1.0) {
                 gl_FragColor = vec4(0.0);
