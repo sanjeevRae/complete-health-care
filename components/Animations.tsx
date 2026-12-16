@@ -210,34 +210,54 @@ export default function Animations() {
       if (imgEl) tl.fromTo(imgEl, { scale: 1.12 }, { scale: 1, ease: 'none' }, 0);
       if (head) tl.to(head, { opacity: 0, y: -40, ease: 'power1.in', duration: 0.35 }, 0);
       if (text) {
-        // Word-by-word blur reveal, like the original: words sharpen
-        // in reading order, hold, then the whole line blurs away.
+        // Line-by-line blur: lines sharpen in one after another,
+        // hold, then blur away top line first, in place.
         if (!text.dataset.split) {
           text.dataset.split = '1';
           const words = (text.textContent || '').trim().split(/\s+/);
           text.textContent = '';
           const wrap = document.createElement('span');
           wrap.className = 'BlockWelcome_words';
+          const wordEls: HTMLSpanElement[] = [];
           words.forEach((word, i) => {
             const span = document.createElement('span');
             span.className = 'BlockWelcome_word';
             span.textContent = word;
             wrap.appendChild(span);
+            wordEls.push(span);
             if (i < words.length - 1) wrap.appendChild(document.createTextNode(' '));
           });
           text.appendChild(wrap);
+          // Group words into visual lines by their laid-out position.
+          const lines: HTMLSpanElement[][] = [];
+          let lastTop: number | null = null;
+          wordEls.forEach((el) => {
+            const top = el.offsetTop;
+            if (lastTop === null || Math.abs(top - lastTop) > 4) {
+              lines.push([]);
+              lastTop = top;
+            }
+            lines[lines.length - 1].push(el);
+          });
+          wrap.textContent = '';
+          lines.forEach((lineWords) => {
+            const line = document.createElement('span');
+            line.className = 'BlockWelcome_line';
+            line.textContent = lineWords.map((el) => el.textContent).join(' ');
+            wrap.appendChild(line);
+          });
         }
-        const wordEls = text.querySelectorAll('.BlockWelcome_word');
-        gsap.fromTo(wordEls,
-          { opacity: 0, y: 26, filter: 'blur(12px)' },
+        const lineEls = text.querySelectorAll('.BlockWelcome_line');
+        gsap.fromTo(lineEls,
+          { opacity: 0, y: 24, filter: 'blur(12px)' },
           {
-            opacity: 1, y: 0, filter: 'blur(0px)', ease: 'power1.out', stagger: 0.035,
+            opacity: 1, y: 0, filter: 'blur(0px)', ease: 'power1.out', stagger: 0.18,
             scrollTrigger: { trigger: welcome, start: '44% top', end: '64% top', scrub: 0.6 },
           });
-        gsap.fromTo(text,
-          { opacity: 1, y: 0, filter: 'blur(0px)' },
+        gsap.fromTo(lineEls,
+          { opacity: 1, filter: 'blur(0px)' },
           {
-            opacity: 0, y: 0, filter: 'blur(12px)', ease: 'power1.inOut',
+            opacity: 0, filter: 'blur(12px)', ease: 'power1.inOut', stagger: 0.18, immediateRender: false,
             scrollTrigger: { trigger: welcome, start: '70% top', end: '79% top', scrub: 0.6 },
           });
       }
