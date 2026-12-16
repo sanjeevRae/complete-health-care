@@ -16,9 +16,7 @@ export default function Page() {
             </figure>
             <div className="BlockWelcome_head">
               <h1 className="BlockWelcome_title">
-                <svg viewBox="0 0 99 35">
-                  <use href="#s-logo" />
-                </svg>
+                <img className="LogoImg LogoImg-white" src="/logo-white.png" alt="" width={512} height={512} />
                 <span>
                   Complete Healthcare
                 </span>

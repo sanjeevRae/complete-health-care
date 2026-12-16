@@ -465,6 +465,8 @@ export default function Animations() {
       }
       ctx.restore();
     };
+    const footerLogo = new Image();
+    footerLogo.src = '/logo-white.png';
     let raf = 0;
     const canvases = q<HTMLCanvasElement>('.FooterTop_canvas, .FooterBottom_canvas, .FooterBottom_logo canvas');
     const paint = (t: number) => {
@@ -481,14 +483,13 @@ export default function Animations() {
         if (canvas.classList.contains('FooterTop_canvas')) {
           drawDapple(ctx, w, h, t, true);
         } else {
-          const size = h * 0.92;
-          ctx.font = `500 ${size}px "HW Atlantic", serif`;
-          ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-          const g = ctx.createLinearGradient(0, 0, 0, h);
-          g.addColorStop(0, 'rgba(250,175,60,0.20)');
-          g.addColorStop(1, 'rgba(255,250,240,0.07)');
-          ctx.fillStyle = g;
-          ctx.fillText('atera', w / 2, h / 2 + size * 0.04);
+          if (footerLogo.complete && footerLogo.naturalWidth) {
+            const lh = h * 0.96;
+            const lw = lh * (footerLogo.naturalWidth / footerLogo.naturalHeight);
+            ctx.globalAlpha = 0.92;
+            ctx.drawImage(footerLogo, (w - lw) / 2, (h - lh) / 2, lw, lh);
+            ctx.globalAlpha = 1;
+          }
           drawDapple(ctx, w, h, t, false);
         }
       });
