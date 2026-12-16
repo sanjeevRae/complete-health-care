@@ -539,9 +539,9 @@ export default function Animations() {
       let disposed = false;
       const fallback = () => {
         const img = document.createElement('img');
-        img.src = '/logo-white.png';
+        img.src = '/footer-wordmark.png';
         img.alt = '';
-        img.style.cssText = 'display:block;height:100%;width:auto;margin:0 auto;opacity:0.14';
+        img.style.cssText = 'display:block;width:100%;height:100%;object-fit:contain;opacity:0.5';
         footerCanvas.replaceWith(img);
       };
       import('three').then(async (THREE) => {
@@ -556,7 +556,7 @@ export default function Animations() {
         const camera = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
         let texture: InstanceType<typeof THREE.Texture>;
         try {
-          texture = await new THREE.TextureLoader().loadAsync('/logo-white.png');
+          texture = await new THREE.TextureLoader().loadAsync('/footer-wordmark.png');
         } catch { fallback(); return; }
         if (disposed) return;
         texture.colorSpace = THREE.SRGBColorSpace;
@@ -612,13 +612,13 @@ export default function Animations() {
 
             void main() {
               // Keep the full PNG visible even on narrow screens.
-              float aspect = 508.0 / 512.0;
+              float aspect = 1600.0 / 539.0;
               float h = 0.92 * min(1.0, uAspect / aspect);
               vec2 size = vec2(h * aspect / uAspect, h);
               vec2 sampleUv = (vUv - 0.5) / size + 0.5;
 
-              // Visible rows of logo-white.png are 43..483 (UV origin at bottom).
-              float y = (sampleUv.y * 512.0 - 28.0) / 441.0;
+              // Wordmark PNG is trimmed to its visible bounds.
+              float y = sampleUv.y;
               if (y < uDistortionHeight && uStrength > 0.0) {
                 float mask = 1.0 - smoothstep(0.0, uDistortionHeight, y);
                 float t = uTime * uSpeed;
