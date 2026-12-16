@@ -491,53 +491,6 @@ export default function Animations() {
       });
     });
 
-    /* ---------- Footer canvases ---------- */
-    const drawDapple = (ctx: CanvasRenderingContext2D, w: number, h: number, t: number, base: boolean) => {
-      if (base) {
-        const g = ctx.createLinearGradient(0, 0, w, h);
-        g.addColorStop(0, '#c47a12'); g.addColorStop(0.45, '#e79a1e'); g.addColorStop(1, '#b96a00');
-        ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
-      }
-      ctx.save();
-      ctx.globalCompositeOperation = base ? 'source-over' : 'source-atop';
-      for (let i = 0; i < 70; i++) {
-        const seed = i * 137.5;
-        const x = ((seed * 7.13) % w) + Math.sin(t / 2600 + i) * 26;
-        const y = ((seed * 3.71) % h) + Math.cos(t / 3200 + i * 1.7) * 16;
-        const rx = 90 + ((seed * 11) % 240);
-        const ry = rx * 0.34;
-        const grad = ctx.createRadialGradient(x, y, 0, x, y, rx);
-        const light = i % 3 !== 0;
-        grad.addColorStop(0, light ? 'rgba(255,220,150,0.34)' : 'rgba(146,79,0,0.26)');
-        grad.addColorStop(1, 'rgba(255,214,130,0)');
-        ctx.fillStyle = grad;
-        ctx.beginPath();
-        ctx.ellipse(x, y, rx, ry, -0.6, 0, Math.PI * 2);
-        ctx.fill();
-      }
-      ctx.restore();
-    };
-    let raf = 0;
-    const canvases = q<HTMLCanvasElement>('.FooterTop_canvas');
-    const paint = (t: number) => {
-      canvases.forEach((canvas) => {
-        const rect = canvas.getBoundingClientRect();
-        if (rect.bottom < -100 || rect.top > window.innerHeight + 100) return;
-        const dpr = Math.min(window.devicePixelRatio || 1, 2);
-        const w = Math.max(2, Math.round(rect.width * dpr));
-        const h = Math.max(2, Math.round(rect.height * dpr));
-        if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
-        const ctx = canvas.getContext('2d');
-        if (!ctx) return;
-        ctx.clearRect(0, 0, w, h);
-        drawDapple(ctx, w, h, t, true);
-      });
-      raf = requestAnimationFrame(paint);
-    };
-    if (canvases.length && !reduced) raf = requestAnimationFrame(paint);
-    else if (canvases.length) paint(0);
-    cleanups.push(() => cancelAnimationFrame(raf));
-
     // Only the base of the second line of the footer wordmark ripples.
     const wordmarkUrl = '/footer-wordmark.png';
     const footerCanvas = one<HTMLCanvasElement>('canvas.FooterBottom_canvas');

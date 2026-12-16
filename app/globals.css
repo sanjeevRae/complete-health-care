@@ -480,8 +480,8 @@ section[data-background="--color-brown"]{background:var(--color-brown);color:var
 .BlockTextCenter{background:var(--color-white)}
 /* Footer */
 .Footer{background:var(--color-black);color:var(--color-white);position:relative}
-.FooterTop{position:relative;background:var(--color-black);overflow:hidden}
-.FooterTop_canvas{position:absolute;left:0;top:0;width:100%;height:100%}
+.FooterTop{position:relative;background:#a8702d url('/footer-light.webp') center/cover no-repeat;overflow:hidden}
+.FooterTop_canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .FooterTop_wrapper{position:relative;display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--grid-gutter);row-gap:20rem;align-content:center;min-height:675rem;width:calc(100% - var(--grid-margin)*2);margin:0 auto;padding:240rem 0}
 .FooterTop_title{grid-column:1/-1;font-family:var(--font-secondary);font-size:min(24rem,3.6vw);font-weight:500;line-height:1.4;text-align:center}
 .FooterTop_button{grid-column:1/-1;justify-self:center;width:fit-content}
