@@ -532,11 +532,13 @@ export default function Animations() {
           if (footerLogo.complete && footerLogo.naturalWidth) {
             const lh = h * 0.96;
             const lw = lh * (footerLogo.naturalWidth / footerLogo.naturalHeight);
-            ctx.globalAlpha = 0.92;
+            // Faint brown-grey watermark, like the reference wordmark.
+            ctx.globalAlpha = 0.14;
+            ctx.filter = 'sepia(0.45) brightness(0.85)';
             ctx.drawImage(footerLogo, (w - lw) / 2, (h - lh) / 2, lw, lh);
+            ctx.filter = 'none';
             ctx.globalAlpha = 1;
           }
-          drawDapple(ctx, w, h, t, false);
         }
       });
       raf = requestAnimationFrame(paint);
