@@ -17,7 +17,7 @@ export default function Page() {
               </h1>
             </div>
             <figure className="BlockHero_background" style={{"--media-opacity":"0.9"} as React.CSSProperties}>
-              <img className="Image" src="/images/Atera_web-7.webp" sizes="max(100vw, 140vh)" loading="eager" decoding="async" fetchPriority="high" width={2000} height={1429} draggable={false} alt="Visit Complete Healthcare in Kathmandu" />
+              <img className="Image" src="/images/reception.webp" loading="eager" decoding="async" fetchPriority="high" width={1173} height={665} draggable={false} alt="A member of the clinic team welcomes a visitor at reception" />
             </figure>
           </div>
         </section>
@@ -237,22 +237,22 @@ Book on WhatsApp: +977-9849762189
                 <ul className="AccordionCarousel_list">
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-10.webp" sizes="(min-width: 768px) max(50vw, 79.7vh), max(100vw, 79.7vh)" loading="lazy" decoding="async" width={1594} height={2000} draggable={false} alt="Visit Us" />
+                      <img className="Image" src="/images/treatment-room.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="Treatment table, exercise balls and resistance bands in a physiotherapy room" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-9.webp" sizes="(min-width: 768px) max(50vw, 77.1vh), max(100vw, 77.1vh)" loading="lazy" decoding="async" width={1541} height={2000} draggable={false} alt="Opening Hours" />
+                      <img className="Image" src="/images/clinic-hours.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A clock beside the entrance to a physiotherapy room" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-8.webp" sizes="(min-width: 768px) max(50vw, 71.1vh), max(100vw, 71.1vh)" loading="lazy" decoding="async" width={1422} height={2000} draggable={false} alt="Location & Directions" />
+                      <img className="Image" src="/images/kathmandu.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A tree-lined street in Kathmandu with green hills beyond the rooftops" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-16.webp" sizes="(min-width: 768px) max(50vw, 79.9vh), max(100vw, 79.9vh)" loading="lazy" decoding="async" width={1598} height={2000} draggable={false} alt="Call, WhatsApp & Book an Appointment" />
+                      <img className="Image" src="/images/phone-booking.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A receptionist takes a call at the appointment desk" />
                     </figure>
                   </li>
                 </ul>

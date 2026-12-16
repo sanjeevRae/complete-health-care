@@ -17,7 +17,7 @@ export default function Page() {
               </h1>
             </div>
             <figure className="BlockHero_background" style={{"--media-opacity":"0.9"} as React.CSSProperties}>
-              <img className="Image" src="/images/Atera_web-45.webp" sizes="max(100vw, 138.4vh)" loading="eager" decoding="async" fetchPriority="high" width={2000} height={1445} draggable={false} alt="Move better, live stronger, recover with care" />
+              <img className="Image" src="/images/resistance-training.webp" loading="eager" decoding="async" fetchPriority="high" width={1173} height={665} draggable={false} alt="A patient practices a resistance band exercise with a physiotherapist" />
             </figure>
           </div>
         </section>
@@ -44,7 +44,7 @@ export default function Page() {
         <section className="BlockMedia" data-layout-theme="dark">
           <div className="BlockMedia_wrapper">
             <figure className="BlockMedia_media">
-              <img className="Image" src="/images/Atera_web-19.webp" sizes="max(100vw, 146.5vh)" loading="lazy" decoding="async" width={2000} height={1365} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
+              <img className="Image" src="/images/rehab-studio.webp" loading="lazy" decoding="async" width={1173} height={665} draggable={false} alt="A rehabilitation room with walking rails, exercise bands and a treatment table" />
             </figure>
           </div>
         </section>
@@ -270,32 +270,32 @@ export default function Page() {
                 <ul className="AccordionCarousel_list">
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-27.webp" sizes="(min-width: 768px) max(50vw, 84.4vh), max(100vw, 84.4vh)" loading="lazy" decoding="async" width={1687} height={2000} draggable={false} alt="Back pain & sciatica" />
+                      <img className="Image" src="/images/lower-back-pain.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A man holds his lower back near the waist" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-32.webp" sizes="(min-width: 768px) max(50vw, 78.9vh), max(100vw, 78.9vh)" loading="lazy" decoding="async" width={1578} height={2000} draggable={false} alt="Neck pain & headaches" />
+                      <img className="Image" src="/images/neck-pain.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A woman at a computer holds the back of her neck" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-65.webp" sizes="(min-width: 768px) max(50vw, 93vh), max(100vw, 93vh)" loading="lazy" decoding="async" width={1859} height={2000} draggable={false} alt="Sports injuries" />
+                      <img className="Image" src="/images/sports-injury.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A runner pauses on the track to check his knee" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-56.webp" sizes="(min-width: 768px) max(50vw, 133.3vh), max(100vw, 133.3vh)" loading="lazy" decoding="async" width={2000} height={1500} draggable={false} alt="Knee, feet & ankle pain" />
+                      <img className="Image" src="/images/ankle-exam.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A therapist supports the heel while examining an ankle" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-40.webp" sizes="(min-width: 768px) max(50vw, 75vh), max(100vw, 75vh)" loading="lazy" decoding="async" width={1500} height={2000} draggable={false} alt="Post-surgical recovery" />
+                      <img className="Image" src="/images/parallel-bars.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="An older man practices walking between parallel bars with a therapist beside him" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-26.webp" sizes="(min-width: 768px) max(50vw, 87.3vh), max(100vw, 87.3vh)" loading="lazy" decoding="async" width={1746} height={2000} draggable={false} alt="Frozen shoulder & stiffness" />
+                      <img className="Image" src="/images/shoulder-mobility.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A woman reaches up along wooden wall bars to stretch her shoulder" />
                     </figure>
                   </li>
                 </ul>
@@ -374,7 +374,7 @@ export default function Page() {
         <section className="BlockMediaCard" data-layout-theme="light" data-background="--color-white">
           <div className="BlockMediaCard_wrapper">
             <figure className="BlockMediaCard_media">
-              <img className="Image" src="/images/Atera_web-44.webp" sizes="(min-width: 768px) 30.9vw, 91.3vw" loading="lazy" decoding="async" width={1780} height={2000} draggable={false} alt="Hands-on recovery, guided by Sudeep Dhital" />
+              <img className="Image" src="/images/knee-check.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A physiotherapist examines a seated patient’s knee" />
             </figure>
             <p className="BlockMediaCard_text BlockMediaCard_text-surtitle">
               Physiotherapy care
@@ -402,7 +402,7 @@ export default function Page() {
         <section className="BlockMedia" data-layout-theme="dark">
           <div className="BlockMedia_wrapper">
             <figure className="BlockMedia_media">
-              <img className="Image" src="/images/Atera_web-66.webp" sizes="max(100vw, 126.9vh)" loading="lazy" decoding="async" width={2000} height={1576} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
+              <img className="Image" src="/images/walking-practice.webp" loading="lazy" decoding="async" width={1173} height={665} draggable={false} alt="A therapist guides a man as he walks between parallel bars" />
             </figure>
           </div>
         </section>
@@ -425,11 +425,11 @@ export default function Page() {
           <div className="DualCards">
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/Atera_web-59.webp" sizes="(min-width: 768px) 74.1vw, 230.7vw" loading="lazy" decoding="async" width={2000} height={1500} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
+                <img className="Image" src="/images/calf-massage.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A physiotherapist massages a patient’s calf on a treatment table" />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
-                  <img className="Image" src="/images/Atera_web-36.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1530} height={2000} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
+                  <img className="Image" src="/images/treatment-room.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="" />
                 </figure>
                 <h3 className="DualCards_title">
                   Massage Therapy
@@ -453,11 +453,11 @@ export default function Page() {
             </article>
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/Atera_web-63.webp" sizes="(min-width: 768px) 50vw, 144.4vw" loading="lazy" decoding="async" width={1667} height={2000} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
+                <img className="Image" src="/images/cupping.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="Glass cupping vessels and individually packaged needles on a treatment tray" />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
-                  <img className="Image" src="/images/Atera_web-28.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1589} height={2000} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
+                  <img className="Image" src="/images/acupuncture.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="" />
                 </figure>
                 <h3 className="DualCards_title">
                   Cupping & Dry Needling

@@ -11,9 +11,10 @@ export default function Page() {
       <div className="PageHome">
         <section className="BlockWelcome" data-layout-theme="light">
           <div className="BlockWelcome_media BlockWelcome_media-foreground">
-            <figure className="BlockWelcome_image">
-              <img className="Image" src="/images/Atera_web-12.webp" sizes="max(100vw, 156.1vh)" loading="eager" decoding="async" fetchPriority="high" width={2000} height={1281} draggable={false} alt="Complete Healthcare" />
-            </figure>
+            <picture className="BlockWelcome_image">
+              <source media="(orientation: portrait)" srcSet="/images/guided-shoulder-exercise-portrait.webp" width={941} height={1672} />
+              <img className="Image" src="/images/guided-shoulder-exercise.webp" loading="eager" decoding="async" fetchPriority="high" width={1536} height={1024} draggable={false} alt="A physiotherapist supports a seated woman as she raises her arm" />
+            </picture>
             <div className="BlockWelcome_head">
               <h1 className="BlockWelcome_title">
                 <img className="LogoImg LogoImg-white" src="/logo-white.png" alt="" width={512} height={512} />
@@ -176,11 +177,11 @@ export default function Page() {
           <div className="DualCards">
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/Atera_web-18.webp" sizes="(min-width: 768px) 50vw, 145.4vw" loading="lazy" decoding="async" width={1679} height={2000} draggable={false} alt="Complete Healthcare" />
+                <img className="Image" src="/images/treatment-room.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="Treatment table, exercise balls and resistance bands in a physiotherapy room" />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
-                  <img className="Image" src="/images/Atera_web-50.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1568} height={2000} draggable={false} alt="Complete Healthcare" />
+                  <img className="Image" src="/images/knee-check.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="" />
                 </figure>
                 <h3 className="DualCards_title">
                   Care at the clinic
@@ -204,11 +205,11 @@ export default function Page() {
             </article>
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/Atera_web-58.webp" sizes="(min-width: 768px) 50vw, 138.7vw" loading="lazy" decoding="async" width={1602} height={2000} draggable={false} alt="Complete Healthcare" />
+                <img className="Image" src="/images/home-assessment.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A physiotherapist speaks with an older woman in her living room" />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
-                  <img className="Image" src="/images/Atera_web-26.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1746} height={2000} draggable={false} alt="Complete Healthcare" />
+                  <img className="Image" src="/images/hand-exercise.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="" />
                 </figure>
                 <h3 className="DualCards_title">
                   Care at your home
@@ -235,7 +236,7 @@ export default function Page() {
         <section className="BlockMediaCard" data-layout-theme="light" data-background="--color-white">
           <div className="BlockMediaCard_wrapper">
             <figure className="BlockMediaCard_media">
-              <img className="Image" src="/images/Atera_web-8.webp" sizes="(min-width: 768px) 29.3vw, 74.4vw" loading="lazy" decoding="async" width={1422} height={2000} draggable={false} alt="Visit Complete Healthcare" />
+              <img className="Image" src="/images/phone-booking.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A receptionist takes a call at the appointment desk" />
             </figure>
             <h2 className="BlockMediaCard_text BlockMediaCard_text-title">
               Visit Complete Healthcare

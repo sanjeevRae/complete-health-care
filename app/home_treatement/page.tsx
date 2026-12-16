@@ -17,7 +17,7 @@ export default function Page() {
               </h1>
             </div>
             <figure className="BlockHero_background" style={{"--media-opacity":"0.9"} as React.CSSProperties}>
-              <img className="Image" src="/images/Atera_web-3.webp" sizes="max(100vw, 140vh)" loading="eager" decoding="async" fetchPriority="high" width={2000} height={1429} draggable={false} alt="Home Treatment" />
+              <img className="Image" src="/images/home-therapy.webp" loading="eager" decoding="async" fetchPriority="high" width={1173} height={665} draggable={false} alt="A physiotherapist guides an older woman through an arm exercise in her living room" />
             </figure>
           </div>
         </section>
@@ -262,17 +262,17 @@ export default function Page() {
                 <ul className="AccordionCarousel_list">
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-4.webp" sizes="(min-width: 768px) max(50vw, 81.8vh), max(100vw, 81.8vh)" loading="lazy" decoding="async" width={1635} height={2000} draggable={false} alt="Area 1: Home Assessment & Safety" />
+                      <img className="Image" src="/images/stair-practice.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A therapist supports an older woman as she practices climbing stairs at home" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-48.webp" sizes="(min-width: 768px) max(50vw, 84.8vh), max(100vw, 84.8vh)" loading="lazy" decoding="async" width={1695} height={2000} draggable={false} alt="Area 2: Movement & Rehabilitation" />
+                      <img className="Image" src="/images/seated-exercise.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="An older man practices a seated leg exercise with a resistance band at home" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-53.webp" sizes="(min-width: 768px) max(50vw, 80.6vh), max(100vw, 80.6vh)" loading="lazy" decoding="async" width={1612} height={2000} draggable={false} alt="Area 3: Daily Living & Family Support" />
+                      <img className="Image" src="/images/assisted-walking.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A family member supports an older woman as she walks at home" />
                     </figure>
                   </li>
                 </ul>
@@ -375,7 +375,7 @@ export default function Page() {
               </a>
             </div>
             <figure className="TextMedia_media">
-              <img className="Image" src="/images/Atera_web-52.webp" sizes="(min-width: 768px) max(50vw, 78.8vh), 136.4vw" loading="lazy" decoding="async" width={1575} height={2000} draggable={false} alt="Assessment and Personalised Home Care Plan" />
+              <img className="Image" src="/images/care-plan.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A physiotherapist takes notes while discussing a home care plan with an older couple" />
             </figure>
           </article>
           <article className="TextMedia TextMedia-row">
@@ -421,7 +421,7 @@ export default function Page() {
               </a>
             </div>
             <figure className="TextMedia_media">
-              <img className="Image" src="/images/Atera_web-51.webp" sizes="(min-width: 768px) max(50vw, 75vh), 129.8vw" loading="lazy" decoding="async" width={1500} height={2000} draggable={false} alt="Sudeep Dhital’s care philosophy" />
+              <img className="Image" src="/images/supportive-care.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A therapist gently holds an older patient’s hand" />
             </figure>
           </article>
         </section>
@@ -518,7 +518,7 @@ export default function Page() {
               <li className="Events_item">
                 <article className="EventItem">
                   <figure className="EventItem_media">
-                    <img className="Image" src="/images/Atera_web-50.webp" sizes="(min-width: 768px) 50vw, 100vw" loading="lazy" decoding="async" width={1568} height={2000} draggable={false} alt="First Home Assessment" />
+                    <img className="Image" src="/images/home-assessment.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A physiotherapist speaks with an older woman in her living room" />
                   </figure>
                   <div className="EventItem_content EventItem_content-even">
                     <h3 className="EventItem_text EventItem_text-title">
@@ -545,7 +545,7 @@ export default function Page() {
               <li className="Events_item">
                 <article className="EventItem">
                   <figure className="EventItem_media">
-                    <img className="Image" src="/images/Atera_web-58.webp" sizes="(min-width: 768px) 50vw, 100vw" loading="lazy" decoding="async" width={1602} height={2000} draggable={false} alt="Stroke Recovery at Home" />
+                    <img className="Image" src="/images/daily-activities.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="An older man practices lifting a cup with his therapist nearby" />
                   </figure>
                   <div className="EventItem_content EventItem_content-odd">
                     <h3 className="EventItem_text EventItem_text-title">
@@ -572,7 +572,7 @@ export default function Page() {
               <li className="Events_item">
                 <article className="EventItem">
                   <figure className="EventItem_media">
-                    <img className="Image" src="/images/Atera_web-57.webp" sizes="(min-width: 768px) 50vw, 100vw" loading="lazy" decoding="async" width={1689} height={2000} draggable={false} alt="Post-Surgery Recovery" />
+                    <img className="Image" src="/images/knee-brace.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A therapist checks the fit of a knee brace during a home visit" />
                   </figure>
                   <div className="EventItem_content EventItem_content-even">
                     <h3 className="EventItem_text EventItem_text-title">
@@ -599,7 +599,7 @@ export default function Page() {
               <li className="Events_item">
                 <article className="EventItem">
                   <figure className="EventItem_media">
-                    <img className="Image" src="/images/Atera_web-55.webp" sizes="(min-width: 768px) 50vw, 100vw" loading="lazy" decoding="async" width={1585} height={2000} draggable={false} alt="Elderly Mobility & Balance" />
+                    <img className="Image" src="/images/walker-support.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A therapist helps an older man stand with a walking frame at home" />
                   </figure>
                   <div className="EventItem_content EventItem_content-odd">
                     <h3 className="EventItem_text EventItem_text-title">
@@ -626,7 +626,7 @@ export default function Page() {
               <li className="Events_item">
                 <article className="EventItem">
                   <figure className="EventItem_media">
-                    <img className="Image" src="/images/Atera_web-5.webp" sizes="(min-width: 768px) 58.4vw, 143.6vw" loading="lazy" decoding="async" width={2000} height={1429} draggable={false} alt="Family Training Visit" />
+                    <img className="Image" src="/images/family-training.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A physiotherapist demonstrates an arm exercise to an older woman and her family member" />
                   </figure>
                   <div className="EventItem_content EventItem_content-even">
                     <h3 className="EventItem_text EventItem_text-title">

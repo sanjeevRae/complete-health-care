@@ -17,7 +17,7 @@ export default function Page() {
               </h1>
             </div>
             <figure className="BlockHero_background" style={{"--media-opacity":"0.9"} as React.CSSProperties}>
-              <img className="Image" src="/images/Atera_web-13.webp" sizes="max(100vw, 149.4vh)" loading="eager" decoding="async" fetchPriority="high" width={2000} height={1339} draggable={false} alt="Complete Healthcare and Rehabilitation Center in Kathmandu" />
+              <img className="Image" src="/images/rehab-studio.webp" loading="eager" decoding="async" fetchPriority="high" width={1173} height={665} draggable={false} alt="A rehabilitation room with walking rails, exercise bands and a treatment table" />
             </figure>
           </div>
         </section>
@@ -40,11 +40,11 @@ export default function Page() {
           <div className="DualCards">
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/Atera_web-52.webp" sizes="(min-width: 768px) 50vw, 136.4vw" loading="lazy" decoding="async" width={1575} height={2000} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
+                <img className="Image" src="/images/parallel-bars.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="An older man practices walking between parallel bars with a therapist beside him" />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
-                  <img className="Image" src="/images/Atera_web-55.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1585} height={2000} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
+                  <img className="Image" src="/images/knee-check.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="" />
                 </figure>
                 <h3 className="DualCards_title">
                   Clinic-based care
@@ -58,11 +58,11 @@ export default function Page() {
             </article>
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/Atera_web-20.webp" sizes="(min-width: 768px) 50vw, 147.3vw" loading="lazy" decoding="async" width={1702} height={2000} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
+                <img className="Image" src="/images/walker-support.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A therapist helps an older man stand with a walking frame at home" />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
-                  <img className="Image" src="/images/Atera_web-32.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1578} height={2000} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
+                  <img className="Image" src="/images/home-visit-kit.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="" />
                 </figure>
                 <h3 className="DualCards_title">
                   Home treatment
@@ -252,17 +252,17 @@ export default function Page() {
                 <ul className="AccordionCarousel_list">
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-53.webp" sizes="(min-width: 768px) max(50vw, 80.6vh), max(100vw, 80.6vh)" loading="lazy" decoding="async" width={1612} height={2000} draggable={false} alt="Our Approach" />
+                      <img className="Image" src="/images/first-consultation.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A physiotherapist listens as a patient describes his symptoms" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-22.webp" sizes="(min-width: 768px) max(50vw, 84.4vh), max(100vw, 84.4vh)" loading="lazy" decoding="async" width={1688} height={2000} draggable={false} alt="Why Choose Us" />
+                      <img className="Image" src="/images/shoulder-mobility.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A woman reaches up along wooden wall bars to stretch her shoulder" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-44.webp" sizes="(min-width: 768px) max(50vw, 89vh), max(100vw, 89vh)" loading="lazy" decoding="async" width={1780} height={2000} draggable={false} alt="Services at a Glance" />
+                      <img className="Image" src="/images/rehab-equipment.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A foam roller, hand weights and a resistance band beside wooden wall bars" />
                     </figure>
                   </li>
                 </ul>
@@ -370,7 +370,7 @@ export default function Page() {
         <section className="BlockContact" data-layout-theme="light" data-background="--color-white">
           <div className="BlockContact_wrapper">
             <figure className="BlockContact_media">
-              <img className="Image" src="/images/Atera_web-29.webp" sizes="(min-width: 768px) max(50vw, 80vh), 138.5vw" loading="lazy" decoding="async" width={1600} height={2000} draggable={false} alt="Complete Healthcare physiotherapy clinic in Kathmandu" />
+              <img className="Image" src="/images/appointment-desk.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="An appointment book and phone beside a treatment room" />
             </figure>
             <div className="BlockContact_content">
               <h2 className="BlockContact_title">

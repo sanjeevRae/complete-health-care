@@ -173,7 +173,8 @@ button:focus,input:focus,textarea:focus{outline:0}
 .BlockWelcome{position:relative;z-index:1;background:var(--color-white)}
 .BlockWelcome_media{position:sticky;top:0;height:100svh;overflow:hidden;width:100%}
 .BlockWelcome_image{position:absolute;left:0;top:0;width:100%;height:100%;will-change:clip-path,transform}
-.BlockWelcome_image>.Image{width:100%;height:100%;object-fit:cover}
+.BlockWelcome_image>.Image{width:100%;height:100%;object-fit:cover;object-position:50% 32%}
+.BlockWelcome_image::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 15%,rgba(16,25,22,.42) 50%,transparent 85%)}
 .BlockWelcome_head{position:relative;display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--grid-gutter);align-content:center;height:100%;width:calc(100% - var(--grid-margin)*2);margin:0 auto;color:var(--color-white)}
 .BlockWelcome_title{grid-column:1/4;max-width:69rem;margin-top:-3rem}
 .BlockWelcome_head .ButtonMenu{grid-column:4/-1;justify-self:end}
@@ -196,6 +197,10 @@ button:focus,input:focus,textarea:focus{outline:0}
 .BlockHero_title{align-self:center;grid-column:2/12;padding-bottom:20rem;font-family:var(--font-secondary);font-size:24rem;font-weight:500;line-height:1.5;color:var(--color-white);text-align:center}
 .BlockHero_background{position:absolute;left:0;top:0;width:100%;height:100%;background:var(--color-black);will-change:transform}
 .BlockHero_background>*{width:100%;height:100%;object-fit:cover;opacity:var(--media-opacity,.9)}
+.BlockHero_background::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(16,25,22,.48),rgba(16,25,22,.22) 28%,rgba(16,25,22,.45) 50%,transparent 90%)}
+.PageFaq .BlockHero_background img{object-position:82% center}
+.PageBathhouse .BlockHero_background img{object-position:68% 25%}
+.PageFitness .BlockHero_background img{object-position:31% 25%}
 .BlockMedia{background:var(--background-color,transparent)}
 .BlockMedia_wrapper{overflow:hidden;will-change:clip-path}
 .BlockMedia_media{height:100svh;background:var(--color-lazy);will-change:transform}
@@ -247,6 +252,7 @@ button:focus,input:focus,textarea:focus{outline:0}
 .DualCards_item{position:relative;min-height:675rem;padding:240rem 0;overflow:hidden}
 .DualCards_background{position:absolute;left:0;top:0;width:100%;height:100%;overflow:hidden}
 .DualCards_background>*{width:100%;height:100%;object-fit:cover;opacity:var(--background-opacity,1);will-change:transform}
+.DualCards_background::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent,rgba(16,25,22,.65) 38% 66%,transparent);transition:opacity .4s}
 .DualCards_content{position:relative;display:flex;flex-direction:column;row-gap:20rem;padding:0 var(--grid-margin);text-align:center}
 .DualCards_media{display:none}
 .DualCards_title{font-size:12rem;letter-spacing:.05em;line-height:1.2;text-transform:uppercase}
@@ -254,12 +260,14 @@ button:focus,input:focus,textarea:focus{outline:0}
 @media(min-width:768px){
   .DualCards{display:flex}
   .DualCards_item{width:50%;min-height:auto;padding:100rem 0}
+  .DualCards_background::after{background:linear-gradient(transparent 20%,rgba(16,25,22,.7) 68%)}
   .DualCards_content{padding:0 148rem}
   .DualCards_title{font-size:14rem}
   .DualCards_media{display:block;aspect-ratio:1;margin:0 12rem 20rem;overflow:hidden}
   .DualCards_media>*{width:100%;height:100%;object-fit:cover}
 }
 @media(hover:hover) and (min-width:768px){
+  .DualCards_item:not(:hover,:focus-within) .DualCards_background::after{opacity:0}
   .DualCards_content{opacity:0;transition:opacity .6s var(--o6)}
   .DualCards_item:hover .DualCards_content,.DualCards_item:focus-within .DualCards_content{opacity:1;transition-duration:0s}
   .DualCards_media{clip-path:inset(7%);opacity:0;transition:clip-path 1.2s var(--o6),opacity .4s var(--io2)}

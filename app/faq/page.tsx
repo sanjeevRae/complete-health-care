@@ -17,7 +17,7 @@ export default function Page() {
               </h1>
             </div>
             <figure className="BlockHero_background" style={{"--media-opacity":"0.9"} as React.CSSProperties}>
-              <img className="Image" src="/images/Atera_web-1.webp" sizes="max(100vw, 140vh)" loading="eager" decoding="async" fetchPriority="high" width={2000} height={1429} draggable={false} alt="All FAQs" />
+              <img className="Image" src="/images/spine-consultation.webp" loading="eager" decoding="async" fetchPriority="high" width={1173} height={665} draggable={false} alt="A clinician uses a model of the spine to explain the lower back to a patient" />
             </figure>
           </div>
         </section>
