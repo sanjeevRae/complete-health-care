@@ -511,10 +511,8 @@ export default function Animations() {
       }
       ctx.restore();
     };
-    const footerLogo = new Image();
-    footerLogo.src = '/logo-white.png';
     let raf = 0;
-    const canvases = q<HTMLCanvasElement>('.FooterTop_canvas, .FooterBottom_canvas, .FooterBottom_logo canvas');
+    const canvases = q<HTMLCanvasElement>('.FooterTop_canvas');
     const paint = (t: number) => {
       canvases.forEach((canvas) => {
         const rect = canvas.getBoundingClientRect();
@@ -526,26 +524,190 @@ export default function Animations() {
         const ctx = canvas.getContext('2d');
         if (!ctx) return;
         ctx.clearRect(0, 0, w, h);
-        if (canvas.classList.contains('FooterTop_canvas')) {
-          drawDapple(ctx, w, h, t, true);
-        } else {
-          if (footerLogo.complete && footerLogo.naturalWidth) {
-            const lh = h * 0.96;
-            const lw = lh * (footerLogo.naturalWidth / footerLogo.naturalHeight);
-            // Faint brown-grey watermark, like the reference wordmark.
-            ctx.globalAlpha = 0.14;
-            ctx.filter = 'sepia(0.45) brightness(0.85)';
-            ctx.drawImage(footerLogo, (w - lw) / 2, (h - lh) / 2, lw, lh);
-            ctx.filter = 'none';
-            ctx.globalAlpha = 1;
-          }
-        }
+        drawDapple(ctx, w, h, t, true);
       });
       raf = requestAnimationFrame(paint);
     };
     if (canvases.length && !reduced) raf = requestAnimationFrame(paint);
     else if (canvases.length) paint(0);
     cleanups.push(() => cancelAnimationFrame(raf));
+
+    /* Footer logo: liquid distortion (Three.js + GLSL).
+       Upper ~78% stationary; bottom melts like the reference. */
+    const footerCanvas = one<HTMLCanvasElement>('.FooterBottom_canvas');
+    if (footerCanvas) {
+      let disposed = false;
+      const fallback = () => {
+        const img = document.createElement('img');
+        img.src = '/logo-white.png';
+        img.alt = '';
+        img.style.cssText = 'display:block;height:100%;width:auto;margin:0 auto;opacity:0.14';
+        footerCanvas.replaceWith(img);
+      };
+      import('three').then(async (THREE) => {
+        if (disposed) return;
+        let renderer: InstanceType<typeof THREE.WebGLRenderer>;
+        try {
+          renderer = new THREE.WebGLRenderer({ canvas: footerCanvas, alpha: true, antialias: true });
+        } catch { fallback(); return; }
+        renderer.setClearColor(0x000000, 0);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        const scene = new THREE.Scene();
+        const camera = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
+        let texture: InstanceType<typeof THREE.Texture>;
+        try {
+          texture = await new THREE.TextureLoader().loadAsync('/logo-white.png');
+        } catch { fallback(); return; }
+        if (disposed) return;
+        texture.colorSpace = THREE.SRGBColorSpace;
+        texture.anisotropy = 4;
+        const material = new THREE.ShaderMaterial({
+          transparent: true,
+          depthTest: false,
+          depthWrite: false,
+          uniforms: {
+            uTexture: { value: texture },
+            uTime: { value: 0 },
+            uStrength: { value: 1.35 },
+            uSpeed: { value: 1.0 },
+            uDistortionHeight: { value: 0.25 },
+            uFrequency: { value: 1.0 },
+            uDisplaceX: { value: 1.0 },
+            uDisplaceY: { value: 1.0 },
+            uAspect: { value: 1 },
+            uColor: { value: new THREE.Color(0x6b5f4f) },
+            uOpacity: { value: 0.85 },
+          },
+          vertexShader: `
+            varying vec2 vUv;
+            void main() {
+              vUv = uv;
+              gl_Position = vec4(position.xy, 0.0, 1.0);
+            }`,
+          fragmentShader: `
+            precision highp float;
+            varying vec2 vUv;
+            uniform sampler2D uTexture;
+            uniform float uTime;
+            uniform float uStrength;
+            uniform float uSpeed;
+            uniform float uDistortionHeight;
+            uniform float uFrequency;
+            uniform float uDisplaceX;
+            uniform float uDisplaceY;
+            uniform float uAspect;
+            uniform vec3 uColor;
+            uniform float uOpacity;
+
+            float hash(vec2 p) {
+              return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453123);
+            }
+            float noise(vec2 p) {
+              vec2 i = floor(p);
+              vec2 f = fract(p);
+              vec2 u = f * f * (3.0 - 2.0 * f);
+              return mix(mix(hash(i), hash(i + vec2(1.0, 0.0)), u.x),
+                         mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), u.x), u.y);
+            }
+            float fbm(vec2 p) {
+              float v = 0.0;
+              float a = 0.5;
+              for (int i = 0; i < 4; i++) {
+                v += a * noise(p);
+                p = p * 2.03 + vec2(17.3, 9.1);
+                a *= 0.5;
+              }
+              return v;
+            }
+
+            void main() {
+              // Fit the square logo into the wide canvas, centred,
+              // with transparent room below for the melt.
+              vec2 uv = vUv;
+              float logoH = 0.92;
+              float logoW = logoH / uAspect;
+              vec2 logoUv = vec2(
+                (uv.x - 0.5) / logoW + 0.5,
+                (uv.y - 0.5) / logoH + 0.5
+              );
+              float t = uTime * uSpeed;
+              // Only the bottom region distorts; top stays stationary.
+              float mask = 1.0 - smoothstep(0.02, uDistortionHeight, logoUv.y);
+              mask = pow(mask, 1.35);
+
+              float waveX = sin(logoUv.x * 45.0 * uFrequency + logoUv.y * 65.0 + t * 1.5) * 0.025
+                          + sin(logoUv.y * 110.0 * uFrequency - t * 2.1) * 0.018;
+              float waveY = sin(logoUv.x * 38.0 * uFrequency + t * 1.3) * 0.04
+                          + sin(logoUv.x * 95.0 * uFrequency - logoUv.y * 55.0 - t) * 0.025;
+
+              float n1 = fbm(vec2(logoUv.x * 9.0 * uFrequency + t * 0.35, logoUv.y * 7.0 - t * 0.55));
+              float n2 = fbm(vec2(logoUv.x * 22.0 * uFrequency - t * 0.7, logoUv.y * 16.0 + t * 0.4));
+              float n3 = fbm(vec2(logoUv.x * 48.0 * uFrequency + t * 1.1, logoUv.y * 30.0 - t * 0.9));
+
+              vec2 disp = vec2(
+                waveX + (n1 - 0.5) * 0.09 + (n2 - 0.5) * 0.045 + (n3 - 0.5) * 0.02,
+                waveY + (n2 - 0.5) * 0.11 + (n1 - 0.5) * 0.06 + (n3 - 0.5) * 0.03
+              );
+              // Melt downward: bottom edge stretches down unevenly.
+              disp.y -= mask * (0.03 + 0.10 * n1 + 0.05 * n2);
+
+              vec2 sampleUv = logoUv;
+              sampleUv.x += disp.x * mask * uStrength * uDisplaceX;
+              sampleUv.y += disp.y * mask * uStrength * uDisplaceY;
+
+              if (sampleUv.x < 0.0 || sampleUv.x > 1.0 || sampleUv.y < 0.0 || sampleUv.y > 1.0) {
+                gl_FragColor = vec4(0.0);
+                return;
+              }
+              vec4 tex = texture2D(uTexture, sampleUv);
+              float a = tex.a * uOpacity;
+              gl_FragColor = vec4(uColor * a, a);
+            }`,
+        });
+        const mesh = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), material);
+        scene.add(mesh);
+
+        const resize = () => {
+          const rect = footerCanvas.getBoundingClientRect();
+          const w = Math.max(2, Math.round(rect.width));
+          const h = Math.max(2, Math.round(rect.height));
+          renderer.setSize(w, h, false);
+          material.uniforms.uAspect.value = w / h;
+          if (reduced) renderer.render(scene, camera);
+        };
+        resize();
+        const ro = new ResizeObserver(resize);
+        if (footerCanvas.parentElement) ro.observe(footerCanvas.parentElement);
+
+        let visible = false;
+        const io = new IntersectionObserver((entries) => {
+          visible = entries[0].isIntersecting;
+          if (visible && !reduced) {
+            renderer.setAnimationLoop((time) => {
+              material.uniforms.uTime.value = time * 0.001;
+              renderer.render(scene, camera);
+            });
+          } else {
+            renderer.setAnimationLoop(null);
+            if (reduced) renderer.render(scene, camera);
+          }
+        }, { rootMargin: '120px' });
+        io.observe(footerCanvas);
+        if (reduced) renderer.render(scene, camera);
+
+        cleanups.push(() => {
+          disposed = true;
+          io.disconnect();
+          ro.disconnect();
+          renderer.setAnimationLoop(null);
+          mesh.geometry.dispose();
+          material.dispose();
+          texture.dispose();
+          renderer.dispose();
+        });
+      }).catch(() => { if (!disposed) fallback(); });
+      cleanups.push(() => { disposed = true; });
+    }
 
     /* ---------- Contact form ---------- */
     q<HTMLFormElement>('.ContactForm form').forEach((form) => {
