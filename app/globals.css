@@ -480,6 +480,7 @@ section[data-background="--color-brown"]{background:var(--color-brown);color:var
 .FooterBottom_wrapper{display:flex;flex-direction:column;gap:60rem;width:calc(100% - var(--grid-margin)*2);margin:0 auto;padding:60rem 0 40rem}
 .FooterBottom_logo{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--grid-gutter)}
 .FooterBottom_logo>*{grid-column:1/-1;width:100%;height:126rem}
+.FooterBottom_canvas{display:block;width:100%;height:100%}
 .FooterBottom_content{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--grid-gutter);row-gap:40rem;width:100%}
 .FooterBottom_content>*{grid-column:1/-1}
 .FooterInformation{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--grid-gutter);row-gap:40rem}
