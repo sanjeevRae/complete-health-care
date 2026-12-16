@@ -59,6 +59,8 @@ export default function Animations() {
       if (loaderBg) tl.to(loaderBg, { opacity: 0, duration: reduced ? 0.1 : 0.9, ease: 'power2.inOut' }, '-=0.35');
       const heroTitle = one('.BlockHero_title');
       if (heroTitle) tl.from(heroTitle, { y: 60, opacity: 0, duration: 1.1, ease: 'power3.out' }, '-=0.55');
+      const welcomeImg = one('.BlockWelcome_image');
+      if (welcomeImg) tl.fromTo(welcomeImg, { scale: reduced ? 1 : 1.28 }, { scale: 1, duration: reduced ? 0.1 : 2.4, ease: 'power3.out' }, '-=0.75');
       const welcomeHead = one('.BlockWelcome_head');
       if (welcomeHead) tl.from(welcomeHead, { opacity: 0, duration: 1.2, ease: 'power2.out' }, '-=0.6');
     } else {
@@ -72,6 +74,10 @@ export default function Animations() {
     const headerWrapper = one('.Header_wrapper');
     const welcome = one('.BlockWelcome');
     const setHeaderColor = (c: string) => headerWrapper?.setAttribute('data-color', c);
+    if (header && !welcome) {
+      gsap.set(header, { opacity: 1, clearProps: 'pointerEvents' });
+      header.style.pointerEvents = '';
+    }
     if (welcome && header) {
       gsap.set(header, { opacity: 0, pointerEvents: 'none' });
       ScrollTrigger.create({
