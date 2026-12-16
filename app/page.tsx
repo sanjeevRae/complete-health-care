@@ -53,7 +53,7 @@ export default function Page() {
           </div>
           <div className="BlockWelcome_wrapper">
             <p className="BlockWelcome_text">
-              A trusted physiotherapy and rehabilitation clinic in the heart of Kathmandu. Complete Healthcare - from ‘complete’, meaning whole or total - is rooted in hands-on healing customs and a deep connection to movement, recovery and wellbeing.
+              A trusted physiotherapy and rehabilitation clinic in Kathmandu. Complete Healthcare - from ‘complete’, meaning whole or total - is rooted in hands-on healing customs and a deep connection to movement, recovery and wellbeing.
             </p>
           </div>
         </section>
