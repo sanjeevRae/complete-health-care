@@ -212,7 +212,7 @@ export default function Animations() {
       if (text) {
         // Line-by-line blur: lines sharpen in one after another,
         // hold, then blur away top line first, in place.
-        if (!text.dataset.split) {
+        if (!text.dataset.split && !text.querySelector('.BlockWelcome_line')) {
           text.dataset.split = '1';
           const words = (text.textContent || '').trim().split(/\s+/);
           text.textContent = '';
