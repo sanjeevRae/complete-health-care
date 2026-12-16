@@ -532,16 +532,17 @@ export default function Animations() {
     else if (canvases.length) paint(0);
     cleanups.push(() => cancelAnimationFrame(raf));
 
-    /* Footer logo: liquid distortion (Three.js + GLSL).
-       Upper ~78% stationary; bottom melts like the reference. */
-    const footerCanvas = one<HTMLCanvasElement>('.FooterBottom_canvas');
+    // Only the base of the second line of the footer wordmark ripples.
+    const wordmarkUrl = '/footer-wordmark.png';
+    const footerCanvas = one<HTMLCanvasElement>('canvas.FooterBottom_canvas');
     if (footerCanvas) {
       let disposed = false;
       const fallback = () => {
         const img = document.createElement('img');
-        img.src = '/footer-wordmark.png';
-        img.alt = '';
-        img.style.cssText = 'display:block;width:100%;height:100%;object-fit:contain;opacity:0.5';
+        img.src = wordmarkUrl;
+        img.alt = 'Complete Health Care And Rehabitation Centre';
+        img.className = 'FooterBottom_canvas';
+        img.style.objectFit = 'contain';
         footerCanvas.replaceWith(img);
       };
       import('three').then(async (THREE) => {
@@ -556,9 +557,18 @@ export default function Animations() {
         const camera = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
         let texture: InstanceType<typeof THREE.Texture>;
         try {
-          texture = await new THREE.TextureLoader().loadAsync('/footer-wordmark.png');
-        } catch { fallback(); return; }
-        if (disposed) return;
+          texture = await new THREE.TextureLoader().loadAsync(wordmarkUrl);
+        } catch {
+          renderer.dispose();
+          if (!disposed) fallback();
+          return;
+        }
+        if (disposed) {
+          texture.dispose();
+          renderer.dispose();
+          return;
+        }
+        const image = texture.image as HTMLImageElement;
         texture.colorSpace = THREE.SRGBColorSpace;
         texture.anisotropy = 4;
         const material = new THREE.ShaderMaterial({
@@ -570,13 +580,12 @@ export default function Animations() {
             uTime: { value: 0 },
             uStrength: { value: reduced ? 0 : 1 },
             uSpeed: { value: 0.8 },
-            uDistortionHeight: { value: 0.20 },
+            uDistortionHeight: { value: 0.26 },
             uFrequency: { value: 1.0 },
-            uDisplaceX: { value: 0.073 },
-            uDisplaceY: { value: 0.034 },
+            uDisplaceX: { value: 0.014 },
+            uDisplaceY: { value: 0.028 },
             uAspect: { value: 1 },
-            uColor: { value: new THREE.Color(0x6b5f4f) },
-            uOpacity: { value: 0.85 },
+            uImageAspect: { value: image.naturalWidth / image.naturalHeight },
           },
           vertexShader: `
             varying vec2 vUv;
@@ -596,8 +605,7 @@ export default function Animations() {
             uniform float uDisplaceX;
             uniform float uDisplaceY;
             uniform float uAspect;
-            uniform vec3 uColor;
-            uniform float uOpacity;
+            uniform float uImageAspect;
 
             float hash(vec2 p) {
               return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453123);
@@ -611,20 +619,25 @@ export default function Animations() {
             }
 
             void main() {
-              // Keep the full PNG visible even on narrow screens.
-              float aspect = 1600.0 / 539.0;
-              float h = 0.92 * min(1.0, uAspect / aspect);
-              vec2 size = vec2(h * aspect / uAspect, h);
+              // Match object-fit: contain. The PNG already has transparent margins.
+              float h = min(1.0, uAspect / uImageAspect);
+              vec2 size = vec2(h * uImageAspect / uAspect, h);
               vec2 sampleUv = (vUv - 0.5) / size + 0.5;
 
-              // Wordmark PNG is trimmed to its visible bounds.
-              float y = sampleUv.y;
+              // The bottom line sits 48 px above the edge and is 148 px tall
+              // in the 2217 x 498 PNG. Measure the mask in line heights.
+              float y = (sampleUv.y * 498.0 - 48.0) / 148.0;
+              // The displacement below can pull down at most two amplitudes.
+              if (sampleUv.y < 48.0 / 498.0 - 2.0 * uDisplaceY * uStrength) {
+                gl_FragColor = vec4(0.0);
+                return;
+              }
               if (y < uDistortionHeight && uStrength > 0.0) {
                 float mask = 1.0 - smoothstep(0.0, uDistortionHeight, y);
                 float t = uTime * uSpeed;
 
                 // Long, thin ripples slide past one another along the base.
-                vec2 p = vec2(sampleUv.x * 6.0, y * 22.0) * uFrequency;
+                vec2 p = vec2(sampleUv.x * 24.0, y * 8.0) * uFrequency;
                 float drift = noise(p * 0.55 + vec2(t * 0.48, -t * 0.32));
                 p.y += drift * 0.65;
                 float flow = noise(p + vec2(-t * 0.72, t * 0.58));
@@ -642,9 +655,8 @@ export default function Animations() {
                 gl_FragColor = vec4(0.0);
                 return;
               }
-              vec4 tex = texture2D(uTexture, sampleUv);
-              float a = tex.a * uOpacity;
-              gl_FragColor = vec4(uColor * a, a);
+              // Use the PNG as a coverage mask to keep even the edges white.
+              gl_FragColor = vec4(1.0, 1.0, 1.0, texture2D(uTexture, sampleUv).a);
             }`,
         });
         const mesh = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), material);
