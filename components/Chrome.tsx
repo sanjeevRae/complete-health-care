@@ -11,7 +11,7 @@ export default function ChromeTop() {
               <use href="#s-logo" />
             </svg>
             <span>
-              Atera Spa
+              Complete Healthcare
             </span>
           </a>
           <button className="ButtonMenu" id="button-menu" aria-expanded="false" aria-controls="menu">
@@ -34,16 +34,9 @@ export default function ChromeTop() {
           </button>
           <ul className="HeaderCta">
             <li className="HeaderCta_item">
-              <a className="HeaderCta_button" href="https://atera.giftpro.co.uk/" target="_blank" rel="noreferrer noopener">
+              <a className="HeaderCta_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
                 <span>
-                  Gift voucher
-                </span>
-              </a>
-            </li>
-            <li className="HeaderCta_item">
-              <a className="HeaderCta_button" href="https://aterabathhouseandspa.try.be" target="_blank" rel="noreferrer noopener">
-                <span>
-                  Book now
+                  Book appointment
                 </span>
               </a>
             </li>
@@ -61,32 +54,32 @@ export default function ChromeTop() {
                 </li>
                 <li className="Navigation_item">
                   <a className="Navigation_link" href="/bathhouse/">
-                    Bathhouse
+                    Physiotherapy
                   </a>
                 </li>
                 <li className="Navigation_item">
                   <a className="Navigation_link" href="/fitness/">
-                    Fitness
+                    Home Treatment
                   </a>
                 </li>
                 <li className="Navigation_item">
                   <a className="Navigation_link" href="/treatments-rituals/">
-                    Treatments & Rituals
+                    Treatments
                   </a>
                 </li>
                 <li className="Navigation_item">
                   <a className="Navigation_link" href="/spa-days/">
-                    Spa Days
+                    Conditions
                   </a>
                 </li>
                 <li className="Navigation_item">
                   <a className="Navigation_link" href="/memberships/">
-                    Memberships
+                    About Us
                   </a>
                 </li>
                 <li className="Navigation_item">
                   <a className="Navigation_link" href="/atera-cafe/">
-                    Atera Café
+                    Contact
                   </a>
                 </li>
               </ul>
@@ -94,23 +87,11 @@ export default function ChromeTop() {
             <div className="MenuCta">
               <ul className="MenuCta_list">
                 <li className="MenuCta_item">
-                  <a className="ButtonPrimary" href="https://atera.giftpro.co.uk/" target="_blank" rel="noreferrer noopener">
+                  <a className="ButtonPrimary" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
                     <div className="ButtonPrimary_wrapper">
                       <div className="ButtonPrimary_label">
                         <span>
-                          Gift voucher
-                        </span>
-                      </div>
-                      <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                    </div>
-                  </a>
-                </li>
-                <li className="MenuCta_item">
-                  <a className="ButtonPrimary" href="https://aterabathhouseandspa.try.be" target="_blank" rel="noreferrer noopener">
-                    <div className="ButtonPrimary_wrapper">
-                      <div className="ButtonPrimary_label">
-                        <span>
-                          Book now
+                          Book appointment
                         </span>
                       </div>
                       <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -123,20 +104,20 @@ export default function ChromeTop() {
               <div className="MenuInformation_wrapper">
                 <div className="MenuInformation_block">
                   <address className="MenuInformation_address">
-                    <a className="MenuInformation_text" href="https://maps.app.goo.gl/k21mhGiY2JjBhA2c7" target="_blank" rel="noreferrer noopener">
-                      89 Oswald Street, Glasgow
+                    <a className="MenuInformation_text" href="https://maps.app.goo.gl/iALWfJoM2KaxyRMJ9" target="_blank" rel="noreferrer noopener">
+                      Kathmandu-16, Bypass
                     </a>
-                    <a className="MenuInformation_text" href="mailto:contact@atera.spa">
-                      contact@atera.spa
+                    <a className="MenuInformation_text" href="mailto:completehealthcare20@gmail.com">
+                      completehealthcare20@gmail.com
                     </a>
-                    <a className="MenuInformation_text" href="tel:+441412252222">
-                      +44 141 225 2222
+                    <a className="MenuInformation_text" href="tel:+9779849762189">
+                      +977-9849762189
                     </a>
                   </address>
                 </div>
                 <div className="MenuInformation_block">
                   <p className="MenuInformation_text MenuInformation_text-uppercase">
-                    Open daily: 7 AM - 9 PM (Mon - Fri) / 8 AM - 8 PM (Sat & Sun)
+                    Open daily: 8 AM - 7 PM (Mon - Sun)
                   </p>
                 </div>
               </div>
@@ -156,13 +137,13 @@ export function ChromeBottom() {
           <canvas className="FooterTop_canvas" aria-hidden="true"></canvas>
           <div className="FooterTop_wrapper">
             <h2 className="FooterTop_title">
-              Begin your journey to renewal
+              Begin your journey to recovery
             </h2>
-            <a className="ButtonPrimary FooterTop_button" href="https://aterabathhouseandspa.try.be" target="_blank" rel="noreferrer noopener">
+            <a className="ButtonPrimary FooterTop_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
               <div className="ButtonPrimary_wrapper">
                 <div className="ButtonPrimary_label">
                   <span>
-                    Visit now
+                    Book appointment
                   </span>
                 </div>
                 <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -179,49 +160,27 @@ export function ChromeBottom() {
               <div className="FooterInformation">
                 <div className="FooterInformation_block">
                   <address className="FooterInformation_address">
-                    <a className="FooterInformation_text" href="https://maps.app.goo.gl/k21mhGiY2JjBhA2c7" target="_blank" rel="noreferrer noopener">
-                      89 Oswald Street, Glasgow G1 4PA, United-Kingdom
+                    <a className="FooterInformation_text" href="https://maps.app.goo.gl/iALWfJoM2KaxyRMJ9" target="_blank" rel="noreferrer noopener">
+                      Kathmandu-16, Bypass, Kathmandu, Nepal
                     </a>
-                    <a className="FooterInformation_text" href="mailto:contact@atera.spa">
-                      contact@atera.spa
+                    <a className="FooterInformation_text" href="mailto:completehealthcare20@gmail.com">
+                      completehealthcare20@gmail.com
                     </a>
-                    <a className="FooterInformation_text" href="tel:+441412252222">
-                      +44 141 225 2222
+                    <a className="FooterInformation_text" href="tel:+9779849762189">
+                      +977-9849762189
                     </a>
                   </address>
-                  <ul className="FooterSocial">
-                    <li className="FooterSocial_item">
-                      <a className="FooterSocial_link" href="https://instagram.com/atera.spa" target="_blank" rel="noreferrer noopener">
-                        <svg viewBox="0 0 18 18">
-                          <use href="#s-icon-instagram" />
-                        </svg>
-                        <span>
-                          Instagram
-                        </span>
-                      </a>
-                    </li>
-                    <li className="FooterSocial_item">
-                      <a className="FooterSocial_link" href="https://www.linkedin.com/company/atera-spa" target="_blank" rel="noreferrer noopener">
-                        <svg viewBox="0 0 24 24">
-                          <use href="#s-icon-linkedin" />
-                        </svg>
-                        <span>
-                          LinkedIn
-                        </span>
-                      </a>
-                    </li>
-                  </ul>
                 </div>
                 <div className="FooterInformation_block">
                   <p className="FooterInformation_text FooterInformation_text-uppercase">
                     Opening hours
                   </p>
                   <p className="FooterInformation_text">
-                    Monday to Friday: 7 AM - 9 PM
+                    Monday to Sunday: 8 AM - 7 PM
                     <br />
-                    Saturday & Sunday: 8 AM - 8 PM
+                    Same-day appointments available
                     <br />
-                    Atera Café: 9 AM - 7 PM
+                    Contact: 9 AM - 7 PM
                   </p>
                 </div>
               </div>
@@ -249,15 +208,7 @@ export function ChromeBottom() {
               </ul>
             </div>
             <p className="FooterBottom_copyright">
-              © 2026 Atera All rights reserved. Design by
-              <a href="https://aesir-agency.com/" target="_blank" rel="noreferrer noopener">
-                Aesir
-              </a>
-              . Development by
-              <a href="https://theoplawinski.com/" target="_blank" rel="noreferrer noopener">
-                Theo Plawinski
-              </a>
-              .
+              © 2026 Complete Healthcare and Rehabilitation Center Pvt. Ltd. All rights reserved.
             </p>
           </div>
         </section>

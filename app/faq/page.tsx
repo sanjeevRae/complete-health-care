@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Frequently Asked Questions | atera Spa & Bathhouse",
-  description: "Planning a visit to atera? Find answers to frequently asked questions about spa treatments, bathhouse bookings, memberships, fitness classes and more.",
+  title: "Frequently Asked Questions | Complete Healthcare",
+  description: "Answers about booking, first visits, physiotherapy, home treatment, conditions treated, hours and location at Complete Healthcare, Kathmandu-16, Bypass.",
 };
 
 export default function Page() {
@@ -24,7 +24,7 @@ export default function Page() {
         <section className="BlockFaq" data-layout-theme="dark" data-background="--color-black">
           <div className="BlockFaq_wrapper">
             <h2 className="BlockFaq_title">
-              Bathhouse
+              Booking and First Visit
             </h2>
             <ul className="FaqList">
               <li className="FaqList_item">
@@ -33,7 +33,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1655769965" aria-controls="faq-section-1655769965" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What is the hammam and Rhassoul experience?
+                          How do I book an appointment?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -44,7 +44,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1655769965" aria-labelledby="faq-1655769965" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        The hammam uses gentle steam to prepare the skin, followed by traditional kessa exfoliation. The Rhassoul is a dedicated ritual space where mineral-rich Moroccan clay is applied to detoxify and nourish. Both can be booked as part of a guided thermal journey or as a standalone self-guided experience.
+                        You can book by phone or WhatsApp on +977-9849762189, or send an appointment request through this website. The clinic team will contact you to confirm the next available visit. <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">Book on WhatsApp</a>.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -62,7 +62,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-231397200" aria-controls="faq-section-231397200" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What is an Aufguss ceremony?
+                          Can I get a same-day appointment?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -73,7 +73,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-231397200" aria-labelledby="faq-231397200" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Aufguss is a guided sauna ritual in which a trained sauna master circulates steam infused with essential oils through the ceremonial sauna, building heat and intensity gradually. Two rituals are offered at Atera: The Discovery, an introductory experience, and a second more intensive ceremony. Sessions are scheduled throughout the week.
+                        Same-day appointments are available when the schedule allows. Call or message the clinic early in the day and we will do our best to fit you in.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -91,7 +91,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1803071834" aria-controls="faq-section-1803071834" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Can children use the bathhouse?
+                          Do I need a referral to see the physiotherapist?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -102,7 +102,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1803071834" aria-labelledby="faq-1803071834" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Guests aged 14 to 16 may use the spa facilities with a waiver signed by a parent or guardian, during designated time slots between 9-11am and 4-6pm. The bathhouse is otherwise an adult space.
+                        No referral is needed. You can book directly for physiotherapy or an OPD consultation, and our lead clinician Sudeep Dhital will assess your condition and plan your care.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -120,7 +120,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-369528590" aria-controls="faq-section-369528590" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What should I bring?
+                          What happens at my first visit?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -131,7 +131,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-369528590" aria-labelledby="faq-369528590" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Please bring swimwear. Robes, towels, slippers and spa amenities are provided. We recommend leaving jewellery and valuables at home.
+                        Your first visit starts with a hands-on assessment of your pain, movement, strength and daily activities. We then explain the likely cause, agree clear recovery goals with you, and begin treatment with a practical plan and follow-up guidance.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -149,7 +149,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-2022642932" aria-controls="faq-section-2022642932" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Do I need to book in advance?
+                          What should I bring to my appointment?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -160,7 +160,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-2022642932" aria-labelledby="faq-2022642932" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. We recommend booking ahead, particularly for evenings and weekends. Bathhouse sessions, treatments and guided experiences can all be reserved online.
+                        Bring any recent medical reports, scans, prescriptions or discharge summaries you have, along with a list of medicines you take. Wear comfortable clothing that lets the treatment area move freely.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -178,7 +178,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-280598157" aria-controls="faq-section-280598157" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What is the recommended order for using the bathhouse facilities?
+                          How long is a treatment session?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -188,35 +188,9 @@ export default function Page() {
                   </h3>
                   <div className="FaqItem_content" id="faq-section-280598157" aria-labelledby="faq-280598157" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
-                      <div>
-                        <div role="feed" aria-label="Chat messages" aria-describedby="_r_2tm_">
-                          <div>
-                            <div>
-                              <div tabIndex={0} role="article" aria-setsize={326} aria-posinset={326} aria-label="Message 326 of 326">
-                                <div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <div>
-                                            <div>
-                                              <div>
-                                                <p dir="ltr">
-                                                  For the most beneficial experience, begin with heat in the steam room or Finnish sauna, move to the hydrotherapy pool, then take a cold plunge. Rest and hydrate between rounds before repeating the cycle. The Atera team is on hand to guide you through the journey.
-                                                </p>
-                                              </div>
-                                            </div>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
+                      <p dir="ltr">
+                        Session length depends on your condition and treatment plan. The clinic will confirm the expected duration when your appointment is booked, and adjust it as your recovery progresses.
+                      </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
                       <div></div>
@@ -233,7 +207,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1084893136" aria-controls="faq-section-1084893136" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What is included in bathhouse access?
+                          What if I need to reschedule or cancel?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -244,586 +218,8 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1084893136" aria-labelledby="faq-1084893136" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Bathhouse access includes the 12m x 8m hydrotherapy pool, ceremonial sauna, Finnish sauna, steam room, cold plunge pool, hot and cold experience showers and the poolside relaxation areas. Hammam and Rhassoul sessions are booked separately unless included in your chosen package.
+                        Please call or message +977-9849762189 as early as you can. We will move your visit to another suitable time and offer your slot to another patient who needs care.
                       </p>
-                    </div>
-                    <div className="FaqItem_content-placeholder" aria-hidden="true">
-                      <div></div>
-                    </div>
-                  </div>
-                  <div className="FaqItem_border" aria-hidden="true">
-                    <div></div>
-                  </div>
-                </article>
-              </li>
-            </ul>
-          </div>
-        </section>
-        <section className="BlockFaq" data-layout-theme="dark" data-background="--color-black">
-          <div className="BlockFaq_wrapper">
-            <h2 className="BlockFaq_title">
-              Fitness
-            </h2>
-            <ul className="FaqList">
-              <li className="FaqList_item">
-                <article className="FaqItem">
-                  <h3 className="FaqItem_title">
-                    <button className="FaqItem_button" id="faq-1255414961" aria-controls="faq-section-1255414961" aria-expanded="false">
-                      <span className="FaqItem_label">
-                        <span>
-                          Do I need a membership to use the gym or attend a class?
-                        </span>
-                      </span>
-                      <span className="FaqItem_icon" aria-hidden="true">
-                        <span></span>
-                      </span>
-                    </button>
-                  </h3>
-                  <div className="FaqItem_content" id="faq-section-1255414961" aria-labelledby="faq-1255414961" aria-hidden="true" role="region">
-                    <div className="FaqItem_content-wrapper">
-                      <div>
-                        <div role="feed" aria-label="Chat messages" aria-describedby="_r_4a9_">
-                          <div>
-                            <div>
-                              <div tabIndex={0} role="article" aria-setsize={498} aria-posinset={498} aria-label="Message 498 of 498">
-                                <div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <div>
-                                            <div>
-                                              <div>
-                                                <p dir="ltr">
-                                                  Yes. Fitness access and classes are available to members and hotel guests only.
-                                                </p>
-                                                <p dir="ltr">
-                                                  Day visitors and non-members are welcome to book thermal experiences, spa days and treatments.
-                                                </p>
-                                              </div>
-                                            </div>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="FaqItem_content-placeholder" aria-hidden="true">
-                      <div></div>
-                    </div>
-                  </div>
-                  <div className="FaqItem_border" aria-hidden="true">
-                    <div></div>
-                  </div>
-                </article>
-              </li>
-              <li className="FaqList_item">
-                <article className="FaqItem">
-                  <h3 className="FaqItem_title">
-                    <button className="FaqItem_button" id="faq-758894596" aria-controls="faq-section-758894596" aria-expanded="false">
-                      <span className="FaqItem_label">
-                        <span>
-                          What is the difference between the three fitness zones?
-                        </span>
-                      </span>
-                      <span className="FaqItem_icon" aria-hidden="true">
-                        <span></span>
-                      </span>
-                    </button>
-                  </h3>
-                  <div className="FaqItem_content" id="faq-section-758894596" aria-labelledby="faq-758894596" aria-hidden="true" role="region">
-                    <div className="FaqItem_content-wrapper">
-                      <div>
-                        <div role="feed" aria-label="Chat messages" aria-describedby="_r_2tm_">
-                          <div>
-                            <div>
-                              <div tabIndex={0} role="article" aria-setsize={330} aria-posinset={330} aria-label="Message 330 of 330">
-                                <div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <div>
-                                            <div>
-                                              <div>
-                                                <p dir="ltr">
-                                                  The Performance Gym focuses on cardio, resistance and data-driven training.
-                                                </p>
-                                                <p dir="ltr">
-                                                  The Functional Performance Space is where high-energy classes and small-group PT sessions take place.
-                                                </p>
-                                                <p dir="ltr">
-                                                  The Pilates Reformer and Movement Studio is a calmer space for mindful movement, flexibility and core strength.
-                                                </p>
-                                              </div>
-                                            </div>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="FaqItem_content-placeholder" aria-hidden="true">
-                      <div></div>
-                    </div>
-                  </div>
-                  <div className="FaqItem_border" aria-hidden="true">
-                    <div></div>
-                  </div>
-                </article>
-              </li>
-              <li className="FaqList_item">
-                <article className="FaqItem">
-                  <h3 className="FaqItem_title">
-                    <button className="FaqItem_button" id="faq-977583768" aria-controls="faq-section-977583768" aria-expanded="false">
-                      <span className="FaqItem_label">
-                        <span>
-                          Can I work with a personal trainer at Atera?
-                        </span>
-                      </span>
-                      <span className="FaqItem_icon" aria-hidden="true">
-                        <span></span>
-                      </span>
-                    </button>
-                  </h3>
-                  <div className="FaqItem_content" id="faq-section-977583768" aria-labelledby="faq-977583768" aria-hidden="true" role="region">
-                    <div className="FaqItem_content-wrapper">
-                      <p dir="ltr">
-                        Yes. Atera offers 1:1 personal training, small-group coached sessions and structured programming. Coaching is built around your diagnostic results and personal goals.
-                      </p>
-                    </div>
-                    <div className="FaqItem_content-placeholder" aria-hidden="true">
-                      <div></div>
-                    </div>
-                  </div>
-                  <div className="FaqItem_border" aria-hidden="true">
-                    <div></div>
-                  </div>
-                </article>
-              </li>
-              <li className="FaqList_item">
-                <article className="FaqItem">
-                  <h3 className="FaqItem_title">
-                    <button className="FaqItem_button" id="faq-1804950551" aria-controls="faq-section-1804950551" aria-expanded="false">
-                      <span className="FaqItem_label">
-                        <span>
-                          What is the Technogym diagnostic assessment?
-                        </span>
-                      </span>
-                      <span className="FaqItem_icon" aria-hidden="true">
-                        <span></span>
-                      </span>
-                    </button>
-                  </h3>
-                  <div className="FaqItem_content" id="faq-section-1804950551" aria-labelledby="faq-1804950551" aria-hidden="true" role="region">
-                    <div className="FaqItem_content-wrapper">
-                      <p dir="ltr">
-                        All members receive a comprehensive performance assessment using Technogym Checkup technology, covering mobility, balance, strength, body composition and functional capacity. Results generate a personalised training programme tailored to your goals.
-                      </p>
-                    </div>
-                    <div className="FaqItem_content-placeholder" aria-hidden="true">
-                      <div></div>
-                    </div>
-                  </div>
-                  <div className="FaqItem_border" aria-hidden="true">
-                    <div></div>
-                  </div>
-                </article>
-              </li>
-              <li className="FaqList_item">
-                <article className="FaqItem">
-                  <h3 className="FaqItem_title">
-                    <button className="FaqItem_button" id="faq-2128901251" aria-controls="faq-section-2128901251" aria-expanded="false">
-                      <span className="FaqItem_label">
-                        <span>
-                          What classes are available?
-                        </span>
-                      </span>
-                      <span className="FaqItem_icon" aria-hidden="true">
-                        <span></span>
-                      </span>
-                    </button>
-                  </h3>
-                  <div className="FaqItem_content" id="faq-section-2128901251" aria-labelledby="faq-2128901251" aria-hidden="true" role="region">
-                    <div className="FaqItem_content-wrapper">
-                      <p dir="ltr">
-                        Classes include Ashtanga Yoga, Hatha Yoga, Lift 45, Mobility Flow and Reformer Pilates. The full class timetable is available to view and book
-                        <a href="https://aterabathhouseandspa.try.be" target="_blank" rel="noopener">
-                          online
-                        </a>
-                        .
-                      </p>
-                    </div>
-                    <div className="FaqItem_content-placeholder" aria-hidden="true">
-                      <div></div>
-                    </div>
-                  </div>
-                  <div className="FaqItem_border" aria-hidden="true">
-                    <div></div>
-                  </div>
-                </article>
-              </li>
-              <li className="FaqList_item">
-                <article className="FaqItem">
-                  <h3 className="FaqItem_title">
-                    <button className="FaqItem_button" id="faq-2018025947" aria-controls="faq-section-2018025947" aria-expanded="false">
-                      <span className="FaqItem_label">
-                        <span>
-                          What fitness facilities does Atera have?
-                        </span>
-                      </span>
-                      <span className="FaqItem_icon" aria-hidden="true">
-                        <span></span>
-                      </span>
-                    </button>
-                  </h3>
-                  <div className="FaqItem_content" id="faq-section-2018025947" aria-labelledby="faq-2018025947" aria-hidden="true" role="region">
-                    <div className="FaqItem_content-wrapper">
-                      <p dir="ltr">
-                        Atera Fitness has three zones:
-                      </p>
-                      <ul>
-                        <li dir="ltr">
-                          Performance Gym with Technogym Artis cardio and resistance equipment,
-                        </li>
-                        <li dir="ltr">
-                          Functional Performance Space for classes and small-group PT, and
-                        </li>
-                        <li dir="ltr">
-                          Pilates Reformer and Movement Studio.
-                        </li>
-                      </ul>
-                    </div>
-                    <div className="FaqItem_content-placeholder" aria-hidden="true">
-                      <div></div>
-                    </div>
-                  </div>
-                  <div className="FaqItem_border" aria-hidden="true">
-                    <div></div>
-                  </div>
-                </article>
-              </li>
-            </ul>
-          </div>
-        </section>
-        <section className="BlockFaq" data-layout-theme="dark" data-background="--color-black">
-          <div className="BlockFaq_wrapper">
-            <h2 className="BlockFaq_title">
-              Membership
-            </h2>
-            <ul className="FaqList">
-              <li className="FaqList_item">
-                <article className="FaqItem">
-                  <h3 className="FaqItem_title">
-                    <button className="FaqItem_button" id="faq-1052026609" aria-controls="faq-section-1052026609" aria-expanded="false">
-                      <span className="FaqItem_label">
-                        <span>
-                          Can I upgrade my membership?
-                        </span>
-                      </span>
-                      <span className="FaqItem_icon" aria-hidden="true">
-                        <span></span>
-                      </span>
-                    </button>
-                  </h3>
-                  <div className="FaqItem_content" id="faq-section-1052026609" aria-labelledby="faq-1052026609" aria-hidden="true" role="region">
-                    <div className="FaqItem_content-wrapper">
-                      <div>
-                        <div role="feed" aria-label="Chat messages" aria-describedby="_r_2tm_">
-                          <div>
-                            <div>
-                              <div tabIndex={0} role="article" aria-setsize={338} aria-posinset={338} aria-label="Message 338 of 338">
-                                <div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <div>
-                                            <div>
-                                              <div>
-                                                <p dir="ltr">
-                                                  Yes. You can move between membership tiers at any time. Contact the team at
-                                                  <a href="mailto:contact@atera.spa">
-                                                    contact@atera.spa
-                                                  </a>
-                                                  to discuss your options.
-                                                </p>
-                                              </div>
-                                            </div>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="FaqItem_content-placeholder" aria-hidden="true">
-                      <div></div>
-                    </div>
-                  </div>
-                  <div className="FaqItem_border" aria-hidden="true">
-                    <div></div>
-                  </div>
-                </article>
-              </li>
-              <li className="FaqList_item">
-                <article className="FaqItem">
-                  <h3 className="FaqItem_title">
-                    <button className="FaqItem_button" id="faq-2072369068" aria-controls="faq-section-2072369068" aria-expanded="false">
-                      <span className="FaqItem_label">
-                        <span>
-                          Can I use Atera treatments and Atera Café as a member?
-                        </span>
-                      </span>
-                      <span className="FaqItem_icon" aria-hidden="true">
-                        <span></span>
-                      </span>
-                    </button>
-                  </h3>
-                  <div className="FaqItem_content" id="faq-section-2072369068" aria-labelledby="faq-2072369068" aria-hidden="true" role="region">
-                    <div className="FaqItem_content-wrapper">
-                      <div>
-                        <div role="feed" aria-label="Chat messages" aria-describedby="_r_5s8_">
-                          <div>
-                            <div>
-                              <div tabIndex={0} role="article" aria-setsize={510} aria-posinset={510} aria-label="Message 510 of 510">
-                                <div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <div>
-                                            <div>
-                                              <div>
-                                                <p dir="ltr">
-                                                  Yes. All members receive 20% off spa treatments. Atera Café is open to all members and day visitors. Additional treatments and experiences can be booked separately.
-                                                </p>
-                                              </div>
-                                            </div>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="FaqItem_content-placeholder" aria-hidden="true">
-                      <div></div>
-                    </div>
-                  </div>
-                  <div className="FaqItem_border" aria-hidden="true">
-                    <div></div>
-                  </div>
-                </article>
-              </li>
-              <li className="FaqList_item">
-                <article className="FaqItem">
-                  <h3 className="FaqItem_title">
-                    <button className="FaqItem_button" id="faq-860689404" aria-controls="faq-section-860689404" aria-expanded="false">
-                      <span className="FaqItem_label">
-                        <span>
-                          How do I apply for an Atera membership?
-                        </span>
-                      </span>
-                      <span className="FaqItem_icon" aria-hidden="true">
-                        <span></span>
-                      </span>
-                    </button>
-                  </h3>
-                  <div className="FaqItem_content" id="faq-section-860689404" aria-labelledby="faq-860689404" aria-hidden="true" role="region">
-                    <div className="FaqItem_content-wrapper">
-                      <p dir="ltr">
-                        Memberships can be applied for directly through our
-                        <a href="https://aterabathhouseandspa.try.be/" target="_blank" rel="noopener">
-                          booking platform
-                        </a>
-                        . Any questions, reach us at
-                        <a href="mailto:contact@atera.spa">
-                          contact@atera.spa
-                        </a>
-                        .
-                      </p>
-                    </div>
-                    <div className="FaqItem_content-placeholder" aria-hidden="true">
-                      <div></div>
-                    </div>
-                  </div>
-                  <div className="FaqItem_border" aria-hidden="true">
-                    <div></div>
-                  </div>
-                </article>
-              </li>
-              <li className="FaqList_item">
-                <article className="FaqItem">
-                  <h3 className="FaqItem_title">
-                    <button className="FaqItem_button" id="faq-1810290672" aria-controls="faq-section-1810290672" aria-expanded="false">
-                      <span className="FaqItem_label">
-                        <span>
-                          Can I bring guests as an Atera member?
-                        </span>
-                      </span>
-                      <span className="FaqItem_icon" aria-hidden="true">
-                        <span></span>
-                      </span>
-                    </button>
-                  </h3>
-                  <div className="FaqItem_content" id="faq-section-1810290672" aria-labelledby="faq-1810290672" aria-hidden="true" role="region">
-                    <div className="FaqItem_content-wrapper">
-                      <div>
-                        <div role="feed" aria-label="Chat messages" aria-describedby="_r_5s8_">
-                          <div>
-                            <div>
-                              <div tabIndex={0} role="article" aria-setsize={504} aria-posinset={504} aria-label="Message 504 of 504">
-                                <div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <div>
-                                            <div>
-                                              <div>
-                                                <p dir="ltr">
-                                                  Yes. Celeste members receive one guest pass per month and Founders Circle members receive two. Element membership does not include guest passes.
-                                                </p>
-                                              </div>
-                                            </div>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="FaqItem_content-placeholder" aria-hidden="true">
-                      <div></div>
-                    </div>
-                  </div>
-                  <div className="FaqItem_border" aria-hidden="true">
-                    <div></div>
-                  </div>
-                </article>
-              </li>
-              <li className="FaqList_item">
-                <article className="FaqItem">
-                  <h3 className="FaqItem_title">
-                    <button className="FaqItem_button" id="faq-313988036" aria-controls="faq-section-313988036" aria-expanded="false">
-                      <span className="FaqItem_label">
-                        <span>
-                          Is Atera membership capped?
-                        </span>
-                      </span>
-                      <span className="FaqItem_icon" aria-hidden="true">
-                        <span></span>
-                      </span>
-                    </button>
-                  </h3>
-                  <div className="FaqItem_content" id="faq-section-313988036" aria-labelledby="faq-313988036" aria-hidden="true" role="region">
-                    <div className="FaqItem_content-wrapper">
-                      <p dir="ltr">
-                        Yes. Membership numbers are deliberately capped to ensure the space remains calm, considered and never overcrowded.
-                      </p>
-                    </div>
-                    <div className="FaqItem_content-placeholder" aria-hidden="true">
-                      <div></div>
-                    </div>
-                  </div>
-                  <div className="FaqItem_border" aria-hidden="true">
-                    <div></div>
-                  </div>
-                </article>
-              </li>
-              <li className="FaqList_item">
-                <article className="FaqItem">
-                  <h3 className="FaqItem_title">
-                    <button className="FaqItem_button" id="faq-334144330" aria-controls="faq-section-334144330" aria-expanded="false">
-                      <span className="FaqItem_label">
-                        <span>
-                          What is the difference between Element and Celeste membership?
-                        </span>
-                      </span>
-                      <span className="FaqItem_icon" aria-hidden="true">
-                        <span></span>
-                      </span>
-                    </button>
-                  </h3>
-                  <div className="FaqItem_content" id="faq-section-334144330" aria-labelledby="faq-334144330" aria-hidden="true" role="region">
-                    <div className="FaqItem_content-wrapper">
-                      <p dir="ltr">
-                        Both tiers include access to fitness, the hydropool, sauna and steam room, and 20% off spa treatments. Celeste adds contrast therapy and six Hammam or Sauna & Plunge experiences per month, as well as one guest pass per month.
-                      </p>
-                    </div>
-                    <div className="FaqItem_content-placeholder" aria-hidden="true">
-                      <div></div>
-                    </div>
-                  </div>
-                  <div className="FaqItem_border" aria-hidden="true">
-                    <div></div>
-                  </div>
-                </article>
-              </li>
-              <li className="FaqList_item">
-                <article className="FaqItem">
-                  <h3 className="FaqItem_title">
-                    <button className="FaqItem_button" id="faq-1518899513" aria-controls="faq-section-1518899513" aria-expanded="false">
-                      <span className="FaqItem_label">
-                        <span>
-                          What membership options are available at Atera?
-                        </span>
-                      </span>
-                      <span className="FaqItem_icon" aria-hidden="true">
-                        <span></span>
-                      </span>
-                    </button>
-                  </h3>
-                  <div className="FaqItem_content" id="faq-section-1518899513" aria-labelledby="faq-1518899513" aria-hidden="true" role="region">
-                    <div className="FaqItem_content-wrapper">
-                      <p dir="ltr">
-                        Atera offers three membership tiers:
-                      </p>
-                      <ul>
-                        <li>
-                          <p dir="ltr">
-                            Element gives you seven-day-a-week access to fitness, the hydropool, sauna and steam room, with 20% off spa treatments and 50% off fitness classes.
-                          </p>
-                        </li>
-                        <li>
-                          <p dir="ltr">
-                            Celeste includes everything in Element, plus contrast therapy, six Hammam or Sauna & Plunge experiences per month and one guest pass per month.
-                          </p>
-                        </li>
-                        <li>
-                          <p dir="ltr">
-                            Founders Circle includes everything in Celeste, plus one complimentary 50-minute treatment per month, two guest passes per month and early access to events.
-                          </p>
-                        </li>
-                      </ul>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
                       <div></div>
@@ -846,10 +242,10 @@ export default function Page() {
               <li className="FaqList_item">
                 <article className="FaqItem">
                   <h3 className="FaqItem_title">
-                    <button className="FaqItem_button" id="faq-2073339452" aria-controls="faq-section-2073339452" aria-expanded="false">
+                    <button className="FaqItem_button" id="faq-1255414961" aria-controls="faq-section-1255414961" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What should I do before my treatment?
+                          What treatments does Complete Healthcare offer?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -857,59 +253,10 @@ export default function Page() {
                       </span>
                     </button>
                   </h3>
-                  <div className="FaqItem_content" id="faq-section-2073339452" aria-labelledby="faq-2073339452" aria-hidden="true" role="region">
-                    <div className="FaqItem_content-wrapper">
-                      <div>
-                        <div tabIndex={0} role="article" aria-setsize={348} aria-posinset={340} aria-label="Message 340 of 348">
-                          <div>
-                            <div>
-                              <div>
-                                <div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <p dir="ltr">
-                                            Arrive hydrated and avoid a heavy meal immediately beforehand. Let your therapist know about any injuries, allergies, medication or health concerns before your session begins. Please provide 24 hours’ notice if you need to cancel, as late cancellations and no-shows incur a 100% charge.
-                                          </p>
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="FaqItem_content-placeholder" aria-hidden="true">
-                      <div></div>
-                    </div>
-                  </div>
-                  <div className="FaqItem_border" aria-hidden="true">
-                    <div></div>
-                  </div>
-                </article>
-              </li>
-              <li className="FaqList_item">
-                <article className="FaqItem">
-                  <h3 className="FaqItem_title">
-                    <button className="FaqItem_button" id="faq-1357426941" aria-controls="faq-section-1357426941" aria-expanded="false">
-                      <span className="FaqItem_label">
-                        <span>
-                          Are treatments available during pregnancy?
-                        </span>
-                      </span>
-                      <span className="FaqItem_icon" aria-hidden="true">
-                        <span></span>
-                      </span>
-                    </button>
-                  </h3>
-                  <div className="FaqItem_content" id="faq-section-1357426941" aria-labelledby="faq-1357426941" aria-hidden="true" role="region">
+                  <div className="FaqItem_content" id="faq-section-1255414961" aria-labelledby="faq-1255414961" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. Atera offers a specialist pregnancy massage suitable during and after pregnancy. Please inform the team when booking and advise your therapist of any health concerns during your consultation.
+                        We offer Physiotherapy, Massage Therapy, Steam Therapy, Home Treatment, Cupping and Dry Needling, Acupuncture, OPD Consultation and Lab support, combined into one practical recovery plan.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -924,10 +271,10 @@ export default function Page() {
               <li className="FaqList_item">
                 <article className="FaqItem">
                   <h3 className="FaqItem_title">
-                    <button className="FaqItem_button" id="faq-299826100" aria-controls="faq-section-299826100" aria-expanded="false">
+                    <button className="FaqItem_button" id="faq-758894596" aria-controls="faq-section-758894596" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Do I need to book treatments in advance?
+                          What is physiotherapy treatment like?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -935,14 +282,10 @@ export default function Page() {
                       </span>
                     </button>
                   </h3>
-                  <div className="FaqItem_content" id="faq-section-299826100" aria-labelledby="faq-299826100" aria-hidden="true" role="region">
+                  <div className="FaqItem_content" id="faq-section-758894596" aria-labelledby="faq-758894596" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. Advance booking is recommended to secure your preferred time, particularly for evenings and weekends. Treatments can be booked
-                        <a href="https://aterabathhouseandspa.try.be/" target="_blank" rel="noopener">
-                          online
-                        </a>
-                        or by contacting spa reception.
+                        Physiotherapy combines hands-on manual therapy, guided exercise, strengthening and mobility work. Treatment is focused on reducing pain, restoring movement and rebuilding the strength you need for daily life.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -957,10 +300,10 @@ export default function Page() {
               <li className="FaqList_item">
                 <article className="FaqItem">
                   <h3 className="FaqItem_title">
-                    <button className="FaqItem_button" id="faq-2019122043" aria-controls="faq-section-2019122043" aria-expanded="false">
+                    <button className="FaqItem_button" id="faq-977583768" aria-controls="faq-section-977583768" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Which skincare brands does Atera use?
+                          What is cupping and dry needling?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -968,25 +311,11 @@ export default function Page() {
                       </span>
                     </button>
                   </h3>
-                  <div className="FaqItem_content" id="faq-section-2019122043" aria-labelledby="faq-2019122043" aria-hidden="true" role="region">
+                  <div className="FaqItem_content" id="faq-section-977583768" aria-labelledby="faq-977583768" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Atera partners with ELEMIS and Comfort Zone:
+                        Dry needling uses fine, sterile needles at tight muscle trigger points to release tension. Cupping uses gentle suction to improve blood flow and ease stiff, knotted muscles. Both are used when they suit your condition.
                       </p>
-                      <ul>
-                        <li dir="ltr">
-                          <a href="https://elemis.com/uk" target="_blank" rel="noopener">
-                            ELEMIS
-                          </a>
-                          combines professional spa expertise with skincare informed by science and nature.
-                        </li>
-                        <li dir="ltr">
-                          <a href="https://uk.comfortzoneskin.com/" target="_blank" rel="noopener">
-                            Comfort Zone
-                          </a>
-                          is rooted in Italy and focuses on skin vitality, comfort and balance through high-performance, sustainably developed formulations.
-                        </li>
-                      </ul>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
                       <div></div>
@@ -1000,10 +329,10 @@ export default function Page() {
               <li className="FaqList_item">
                 <article className="FaqItem">
                   <h3 className="FaqItem_title">
-                    <button className="FaqItem_button" id="faq-1310766752" aria-controls="faq-section-1310766752" aria-expanded="false">
+                    <button className="FaqItem_button" id="faq-1804950551" aria-controls="faq-section-1804950551" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What treatments are available at Atera?
+                          How does acupuncture help?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -1011,28 +340,68 @@ export default function Page() {
                       </span>
                     </button>
                   </h3>
-                  <div className="FaqItem_content" id="faq-section-1310766752" aria-labelledby="faq-1310766752" aria-hidden="true" role="region">
+                  <div className="FaqItem_content" id="faq-section-1804950551" aria-labelledby="faq-1804950551" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Atera offers a full menu of facials, massages, body treatments and bathing rituals, delivered by experienced therapists using
-                        <a href="https://elemis.com/uk" target="_blank" rel="noopener">
-                          ELEMIS
-                        </a>
-                        and
-                        <a href="https://uk.comfortzoneskin.com/" target="_blank" rel="noopener">
-                          Comfort Zone
-                        </a>
-                        products.
+                        Acupuncture is needle-based care used for pain relief, balance and therapeutic support. It can be combined with physiotherapy when it fits your treatment plan.
                       </p>
+                    </div>
+                    <div className="FaqItem_content-placeholder" aria-hidden="true">
+                      <div></div>
+                    </div>
+                  </div>
+                  <div className="FaqItem_border" aria-hidden="true">
+                    <div></div>
+                  </div>
+                </article>
+              </li>
+              <li className="FaqList_item">
+                <article className="FaqItem">
+                  <h3 className="FaqItem_title">
+                    <button className="FaqItem_button" id="faq-2128901251" aria-controls="faq-section-2128901251" aria-expanded="false">
+                      <span className="FaqItem_label">
+                        <span>
+                          What are massage therapy and steam therapy for?
+                        </span>
+                      </span>
+                      <span className="FaqItem_icon" aria-hidden="true">
+                        <span></span>
+                      </span>
+                    </button>
+                  </h3>
+                  <div className="FaqItem_content" id="faq-section-2128901251" aria-labelledby="faq-2128901251" aria-hidden="true" role="region">
+                    <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Treatments include deep tissue and hot stone massage, results-driven facials, body scrubs, wraps and pregnancy massage.
+                        Massage therapy gives hands-on relief for stiffness, strain and stress. Steam therapy uses warmth to ease tension and promote comfort. They often support a wider physiotherapy programme.
                       </p>
+                    </div>
+                    <div className="FaqItem_content-placeholder" aria-hidden="true">
+                      <div></div>
+                    </div>
+                  </div>
+                  <div className="FaqItem_border" aria-hidden="true">
+                    <div></div>
+                  </div>
+                </article>
+              </li>
+              <li className="FaqList_item">
+                <article className="FaqItem">
+                  <h3 className="FaqItem_title">
+                    <button className="FaqItem_button" id="faq-2018025947" aria-controls="faq-section-2018025947" aria-expanded="false">
+                      <span className="FaqItem_label">
+                        <span>
+                          What is an OPD consultation?
+                        </span>
+                      </span>
+                      <span className="FaqItem_icon" aria-hidden="true">
+                        <span></span>
+                      </span>
+                    </button>
+                  </h3>
+                  <div className="FaqItem_content" id="faq-section-2018025947" aria-labelledby="faq-2018025947" aria-hidden="true" role="region">
+                    <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        The full menu is available
-                        <a href="https://aterabathhouseandspa.try.be/" target="_blank" rel="noopener">
-                          online
-                        </a>
-                        .
+                        An OPD consultation is a clinical visit to assess your symptoms, check movement and strength, and plan treatment and follow-up. It is the right first step if you are unsure which treatment you need.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -1050,7 +419,373 @@ export default function Page() {
         <section className="BlockFaq" data-layout-theme="dark" data-background="--color-black">
           <div className="BlockFaq_wrapper">
             <h2 className="BlockFaq_title">
-              Others
+              Conditions We Help
+            </h2>
+            <ul className="FaqList">
+              <li className="FaqList_item">
+                <article className="FaqItem">
+                  <h3 className="FaqItem_title">
+                    <button className="FaqItem_button" id="faq-1052026609" aria-controls="faq-section-1052026609" aria-expanded="false">
+                      <span className="FaqItem_label">
+                        <span>
+                          Can you help with back pain and sciatica?
+                        </span>
+                      </span>
+                      <span className="FaqItem_icon" aria-hidden="true">
+                        <span></span>
+                      </span>
+                    </button>
+                  </h3>
+                  <div className="FaqItem_content" id="faq-section-1052026609" aria-labelledby="faq-1052026609" aria-hidden="true" role="region">
+                    <div className="FaqItem_content-wrapper">
+                      <p dir="ltr">
+                        Yes. Back pain and sciatica are among the most common problems we treat, with decompression exercises, core strengthening, manual therapy and posture guidance for work, travel and daily lifting.
+                      </p>
+                    </div>
+                    <div className="FaqItem_content-placeholder" aria-hidden="true">
+                      <div></div>
+                    </div>
+                  </div>
+                  <div className="FaqItem_border" aria-hidden="true">
+                    <div></div>
+                  </div>
+                </article>
+              </li>
+              <li className="FaqList_item">
+                <article className="FaqItem">
+                  <h3 className="FaqItem_title">
+                    <button className="FaqItem_button" id="faq-2072369068" aria-controls="faq-section-2072369068" aria-expanded="false">
+                      <span className="FaqItem_label">
+                        <span>
+                          Can you help with neck pain and headaches?
+                        </span>
+                      </span>
+                      <span className="FaqItem_icon" aria-hidden="true">
+                        <span></span>
+                      </span>
+                    </button>
+                  </h3>
+                  <div className="FaqItem_content" id="faq-section-2072369068" aria-labelledby="faq-2072369068" aria-hidden="true" role="region">
+                    <div className="FaqItem_content-wrapper">
+                      <p dir="ltr">
+                        Yes. We treat neck stiffness, shoulder and upper back tension, tension headaches, migraines and cervical strain with hands-on therapy, movement correction and strengthening.
+                      </p>
+                    </div>
+                    <div className="FaqItem_content-placeholder" aria-hidden="true">
+                      <div></div>
+                    </div>
+                  </div>
+                  <div className="FaqItem_border" aria-hidden="true">
+                    <div></div>
+                  </div>
+                </article>
+              </li>
+              <li className="FaqList_item">
+                <article className="FaqItem">
+                  <h3 className="FaqItem_title">
+                    <button className="FaqItem_button" id="faq-860689404" aria-controls="faq-section-860689404" aria-expanded="false">
+                      <span className="FaqItem_label">
+                        <span>
+                          Do you treat sports injuries?
+                        </span>
+                      </span>
+                      <span className="FaqItem_icon" aria-hidden="true">
+                        <span></span>
+                      </span>
+                    </button>
+                  </h3>
+                  <div className="FaqItem_content" id="faq-section-860689404" aria-labelledby="faq-860689404" aria-hidden="true" role="region">
+                    <div className="FaqItem_content-wrapper">
+                      <p dir="ltr">
+                        Yes. We support sports injury recovery, including sprains, strains, arm and leg pain, mobility work and graded strengthening so you can return to activity safely.
+                      </p>
+                    </div>
+                    <div className="FaqItem_content-placeholder" aria-hidden="true">
+                      <div></div>
+                    </div>
+                  </div>
+                  <div className="FaqItem_border" aria-hidden="true">
+                    <div></div>
+                  </div>
+                </article>
+              </li>
+              <li className="FaqList_item">
+                <article className="FaqItem">
+                  <h3 className="FaqItem_title">
+                    <button className="FaqItem_button" id="faq-1810290672" aria-controls="faq-section-1810290672" aria-expanded="false">
+                      <span className="FaqItem_label">
+                        <span>
+                          Can you help with knee pain?
+                        </span>
+                      </span>
+                      <span className="FaqItem_icon" aria-hidden="true">
+                        <span></span>
+                      </span>
+                    </button>
+                  </h3>
+                  <div className="FaqItem_content" id="faq-section-1810290672" aria-labelledby="faq-1810290672" aria-hidden="true" role="region">
+                    <div className="FaqItem_content-wrapper">
+                      <p dir="ltr">
+                        Yes. Knee pain, leg weakness and movement problems are treated with assessment, strengthening, mobility rehabilitation and practical advice for stairs, walking and daily tasks.
+                      </p>
+                    </div>
+                    <div className="FaqItem_content-placeholder" aria-hidden="true">
+                      <div></div>
+                    </div>
+                  </div>
+                  <div className="FaqItem_border" aria-hidden="true">
+                    <div></div>
+                  </div>
+                </article>
+              </li>
+              <li className="FaqList_item">
+                <article className="FaqItem">
+                  <h3 className="FaqItem_title">
+                    <button className="FaqItem_button" id="faq-313988036" aria-controls="faq-section-313988036" aria-expanded="false">
+                      <span className="FaqItem_label">
+                        <span>
+                          Do you treat feet and ankle pain?
+                        </span>
+                      </span>
+                      <span className="FaqItem_icon" aria-hidden="true">
+                        <span></span>
+                      </span>
+                    </button>
+                  </h3>
+                  <div className="FaqItem_content" id="faq-section-313988036" aria-labelledby="faq-313988036" aria-hidden="true" role="region">
+                    <div className="FaqItem_content-wrapper">
+                      <p dir="ltr">
+                        Yes. We help with foot pain, ankle strain, walking discomfort and balance support, using hands-on treatment and progressive exercise.
+                      </p>
+                    </div>
+                    <div className="FaqItem_content-placeholder" aria-hidden="true">
+                      <div></div>
+                    </div>
+                  </div>
+                  <div className="FaqItem_border" aria-hidden="true">
+                    <div></div>
+                  </div>
+                </article>
+              </li>
+              <li className="FaqList_item">
+                <article className="FaqItem">
+                  <h3 className="FaqItem_title">
+                    <button className="FaqItem_button" id="faq-334144330" aria-controls="faq-section-334144330" aria-expanded="false">
+                      <span className="FaqItem_label">
+                        <span>
+                          I have pain after surgery. Can physiotherapy help?
+                        </span>
+                      </span>
+                      <span className="FaqItem_icon" aria-hidden="true">
+                        <span></span>
+                      </span>
+                    </button>
+                  </h3>
+                  <div className="FaqItem_content" id="faq-section-334144330" aria-labelledby="faq-334144330" aria-hidden="true" role="region">
+                    <div className="FaqItem_content-wrapper">
+                      <p dir="ltr">
+                        Yes. Post-surgical rehabilitation restores movement, strength and range of motion after procedures such as ligament reconstruction or joint replacement. We follow your surgeon's guidance and progress exercises safely.
+                      </p>
+                    </div>
+                    <div className="FaqItem_content-placeholder" aria-hidden="true">
+                      <div></div>
+                    </div>
+                  </div>
+                  <div className="FaqItem_border" aria-hidden="true">
+                    <div></div>
+                  </div>
+                </article>
+              </li>
+              <li className="FaqList_item">
+                <article className="FaqItem">
+                  <h3 className="FaqItem_title">
+                    <button className="FaqItem_button" id="faq-1518899513" aria-controls="faq-section-1518899513" aria-expanded="false">
+                      <span className="FaqItem_label">
+                        <span>
+                          When should I seek urgent medical care instead?
+                        </span>
+                      </span>
+                      <span className="FaqItem_icon" aria-hidden="true">
+                        <span></span>
+                      </span>
+                    </button>
+                  </h3>
+                  <div className="FaqItem_content" id="faq-section-1518899513" aria-labelledby="faq-1518899513" aria-hidden="true" role="region">
+                    <div className="FaqItem_content-wrapper">
+                      <p dir="ltr">
+                        This clinic is not an emergency service. For sudden weakness, loss of bladder or bowel control, severe trauma, chest pain or other urgent symptoms, go to the nearest emergency department straight away.
+                      </p>
+                    </div>
+                    <div className="FaqItem_content-placeholder" aria-hidden="true">
+                      <div></div>
+                    </div>
+                  </div>
+                  <div className="FaqItem_border" aria-hidden="true">
+                    <div></div>
+                  </div>
+                </article>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section className="BlockFaq" data-layout-theme="dark" data-background="--color-black">
+          <div className="BlockFaq_wrapper">
+            <h2 className="BlockFaq_title">
+              Home Treatment and Recovery
+            </h2>
+            <ul className="FaqList">
+              <li className="FaqList_item">
+                <article className="FaqItem">
+                  <h3 className="FaqItem_title">
+                    <button className="FaqItem_button" id="faq-2073339452" aria-controls="faq-section-2073339452" aria-expanded="false">
+                      <span className="FaqItem_label">
+                        <span>
+                          Do you offer treatment at home?
+                        </span>
+                      </span>
+                      <span className="FaqItem_icon" aria-hidden="true">
+                        <span></span>
+                      </span>
+                    </button>
+                  </h3>
+                  <div className="FaqItem_content" id="faq-section-2073339452" aria-labelledby="faq-2073339452" aria-hidden="true" role="region">
+                    <div className="FaqItem_content-wrapper">
+                      <p dir="ltr">
+                        Yes. Home Treatment is available for patients who find travel difficult, including elderly patients, stroke survivors and people recovering from major surgery. Call +977-9849762189 to arrange a visit.
+                      </p>
+                    </div>
+                    <div className="FaqItem_content-placeholder" aria-hidden="true">
+                      <div></div>
+                    </div>
+                  </div>
+                  <div className="FaqItem_border" aria-hidden="true">
+                    <div></div>
+                  </div>
+                </article>
+              </li>
+              <li className="FaqList_item">
+                <article className="FaqItem">
+                  <h3 className="FaqItem_title">
+                    <button className="FaqItem_button" id="faq-1357426941" aria-controls="faq-section-1357426941" aria-expanded="false">
+                      <span className="FaqItem_label">
+                        <span>
+                          Who is home treatment suitable for?
+                        </span>
+                      </span>
+                      <span className="FaqItem_icon" aria-hidden="true">
+                        <span></span>
+                      </span>
+                    </button>
+                  </h3>
+                  <div className="FaqItem_content" id="faq-section-1357426941" aria-labelledby="faq-1357426941" aria-hidden="true" role="region">
+                    <div className="FaqItem_content-wrapper">
+                      <p dir="ltr">
+                        Home treatment suits elderly patients, stroke survivors, post-surgical patients and anyone with limited mobility. The therapist brings the needed equipment and also advises on home safety.
+                      </p>
+                    </div>
+                    <div className="FaqItem_content-placeholder" aria-hidden="true">
+                      <div></div>
+                    </div>
+                  </div>
+                  <div className="FaqItem_border" aria-hidden="true">
+                    <div></div>
+                  </div>
+                </article>
+              </li>
+              <li className="FaqList_item">
+                <article className="FaqItem">
+                  <h3 className="FaqItem_title">
+                    <button className="FaqItem_button" id="faq-299826100" aria-controls="faq-section-299826100" aria-expanded="false">
+                      <span className="FaqItem_label">
+                        <span>
+                          Can you support stroke recovery at home?
+                        </span>
+                      </span>
+                      <span className="FaqItem_icon" aria-hidden="true">
+                        <span></span>
+                      </span>
+                    </button>
+                  </h3>
+                  <div className="FaqItem_content" id="faq-section-299826100" aria-labelledby="faq-299826100" aria-hidden="true" role="region">
+                    <div className="FaqItem_content-wrapper">
+                      <p dir="ltr">
+                        Yes. Home-based rehabilitation after stroke focuses on range-of-motion exercises, rebuilding strength and balance, and re-learning daily tasks such as walking, sitting and dressing, with family guidance included.
+                      </p>
+                    </div>
+                    <div className="FaqItem_content-placeholder" aria-hidden="true">
+                      <div></div>
+                    </div>
+                  </div>
+                  <div className="FaqItem_border" aria-hidden="true">
+                    <div></div>
+                  </div>
+                </article>
+              </li>
+              <li className="FaqList_item">
+                <article className="FaqItem">
+                  <h3 className="FaqItem_title">
+                    <button className="FaqItem_button" id="faq-2019122043" aria-controls="faq-section-2019122043" aria-expanded="false">
+                      <span className="FaqItem_label">
+                        <span>
+                          Will my family be involved in home treatment?
+                        </span>
+                      </span>
+                      <span className="FaqItem_icon" aria-hidden="true">
+                        <span></span>
+                      </span>
+                    </button>
+                  </h3>
+                  <div className="FaqItem_content" id="faq-section-2019122043" aria-labelledby="faq-2019122043" aria-hidden="true" role="region">
+                    <div className="FaqItem_content-wrapper">
+                      <p dir="ltr">
+                        Yes. We teach family members safe transfers, assistance techniques and simple exercises, so recovery continues between visits and everyone feels confident helping.
+                      </p>
+                    </div>
+                    <div className="FaqItem_content-placeholder" aria-hidden="true">
+                      <div></div>
+                    </div>
+                  </div>
+                  <div className="FaqItem_border" aria-hidden="true">
+                    <div></div>
+                  </div>
+                </article>
+              </li>
+              <li className="FaqList_item">
+                <article className="FaqItem">
+                  <h3 className="FaqItem_title">
+                    <button className="FaqItem_button" id="faq-1310766752" aria-controls="faq-section-1310766752" aria-expanded="false">
+                      <span className="FaqItem_label">
+                        <span>
+                          How many sessions will I need?
+                        </span>
+                      </span>
+                      <span className="FaqItem_icon" aria-hidden="true">
+                        <span></span>
+                      </span>
+                    </button>
+                  </h3>
+                  <div className="FaqItem_content" id="faq-section-1310766752" aria-labelledby="faq-1310766752" aria-hidden="true" role="region">
+                    <div className="FaqItem_content-wrapper">
+                      <p dir="ltr">
+                        It depends on your condition, how long you have had it and how you respond to treatment. After assessment we explain the expected plan and review progress at each follow-up, adjusting as you improve.
+                      </p>
+                    </div>
+                    <div className="FaqItem_content-placeholder" aria-hidden="true">
+                      <div></div>
+                    </div>
+                  </div>
+                  <div className="FaqItem_border" aria-hidden="true">
+                    <div></div>
+                  </div>
+                </article>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section className="BlockFaq" data-layout-theme="dark" data-background="--color-black">
+          <div className="BlockFaq_wrapper">
+            <h2 className="BlockFaq_title">
+              Clinic Information
             </h2>
             <ul className="FaqList">
               <li className="FaqList_item">
@@ -1059,7 +794,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1755630254" aria-controls="faq-section-1755630254" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Where is atera located?
+                          Where is Complete Healthcare located?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -1069,8 +804,8 @@ export default function Page() {
                   </h3>
                   <div className="FaqItem_content" id="faq-section-1755630254" aria-labelledby="faq-1755630254" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
-                      <p>
-                        In Glasgow city centre at 89 Oswald Street, making it easily accessible for guests across Glasgow and Scotland.
+                      <p dir="ltr">
+                        We are at Kathmandu-16, Bypass, Kathmandu, Nepal. Call +977-9849762189 if you need directions, and we will guide you to the clinic.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -1088,7 +823,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-117528133" aria-controls="faq-section-117528133" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Are spa gift vouchers available?
+                          What are the clinic opening hours?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -1098,8 +833,8 @@ export default function Page() {
                   </h3>
                   <div className="FaqItem_content" id="faq-section-117528133" aria-labelledby="faq-117528133" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
-                      <p>
-                        Yes. Gift vouchers can be purchased online and redeemed against eligible experiences and treatments.
+                      <p dir="ltr">
+                        The clinic is open daily from 8 AM to 7 PM, including weekends, with same-day appointments when the schedule allows.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -1117,7 +852,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-240114525" aria-controls="faq-section-240114525" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Can I book a group spa experience?
+                          Who will treat me?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -1127,8 +862,8 @@ export default function Page() {
                   </h3>
                   <div className="FaqItem_content" id="faq-section-240114525" aria-labelledby="faq-240114525" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
-                      <p>
-                        Absolutely. We welcome group bookings for up to 24 people for celebrations, wellbeing events and special occasions.
+                      <p dir="ltr">
+                        Care is led by our lead clinician Sudeep Dhital, who guides assessment, treatment planning and follow-up for physiotherapy and rehabilitation patients.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -1146,7 +881,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1406596079" aria-controls="faq-section-1406596079" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Do you offer spa days for two?
+                          How much does treatment cost?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -1156,8 +891,8 @@ export default function Page() {
                   </h3>
                   <div className="FaqItem_content" id="faq-section-1406596079" aria-labelledby="faq-1406596079" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
-                      <p>
-                        Yes. Our spa days for two are designed for couples, friends and anyone looking to share a relaxing wellness experience together.
+                      <p dir="ltr">
+                        Cost depends on the treatment and plan you need, so please ask the clinic for current charges. Call or WhatsApp +977-9849762189 and we will explain the options clearly before you book.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -1175,7 +910,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-2020473300" aria-controls="faq-section-2020473300" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What is included in a spa day at atera?
+                          Do you provide lab support?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -1185,8 +920,8 @@ export default function Page() {
                   </h3>
                   <div className="FaqItem_content" id="faq-section-2020473300" aria-labelledby="faq-2020473300" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
-                      <p>
-                        Spa day experiences vary and include access to our bathhouse, thermal experiences and treatment upgrades.
+                      <p dir="ltr">
+                        Yes. Lab support is available to help patients move from consultation to care with confidence. Ask the clinic which tests can be arranged for your condition.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -1204,7 +939,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-699847390" aria-controls="faq-section-699847390" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What is the minimum age to visit Atera?
+                          Can children and elderly patients be treated?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -1215,7 +950,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-699847390" aria-labelledby="faq-699847390" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Guests must be 16 or over to access the spa facilities independently. Guests aged 14 to 16 may use the facilities during designated time slots with a waiver signed by a parent or guardian.
+                        Yes. We treat patients across age groups, including elderly patients at the clinic or at home. For children, a parent or guardian should attend the visit.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -1233,7 +968,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1958849728" aria-controls="faq-section-1958849728" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Is Atera open to non-members and non-hotel guests?
+                          What should I wear for treatment?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -1243,35 +978,9 @@ export default function Page() {
                   </h3>
                   <div className="FaqItem_content" id="faq-section-1958849728" aria-labelledby="faq-1958849728" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
-                      <div>
-                        <div role="feed" aria-label="Chat messages" aria-describedby="_r_2s1_">
-                          <div>
-                            <div>
-                              <div tabIndex={0} role="article" aria-setsize={552} aria-posinset={552} aria-label="Message 552 of 552">
-                                <div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <div>
-                                            <div>
-                                              <div>
-                                                <p dir="ltr">
-                                                  Yes. Atera welcomes day visitors for thermal experiences, spa days, treatments and café visits. Hotel guests can also book fitness classes. Membership is not required to book a visit.
-                                                </p>
-                                              </div>
-                                            </div>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
+                      <p dir="ltr">
+                        Wear loose, comfortable clothing that allows the painful area to be assessed and treated easily. For knee or ankle treatment, shorts or trousers that roll up are helpful.
+                      </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
                       <div></div>
@@ -1288,7 +997,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1683332932" aria-controls="faq-section-1683332932" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Where is Atera located?
+                          How do I contact the clinic?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -1299,11 +1008,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1683332932" aria-labelledby="faq-1683332932" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Atera is located at
-                        <a href="https://maps.app.goo.gl/k21mhGiY2JjBhA2c7" target="_blank" rel="noopener">
-                          89 Oswald Street
-                        </a>
-                        in the heart of Glasgow city centre, with direct lift access from within the Radisson Blu Hotel on Argyle Street.
+                        Call or WhatsApp +977-9849762189, or email completehealthcare20@gmail.com. We are open daily from 8 AM to 7 PM at Kathmandu-16, Bypass, Kathmandu. <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">Book on WhatsApp</a>.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">

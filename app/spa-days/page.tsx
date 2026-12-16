@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Spa Days Glasgow | Luxury Spa Packages, Bathhouse & Wellness Experiences | Atera",
-  description: "Discover luxury spa days in Glasgow at Atera. Unwind in our Mediterranean-inspired bathhouse, explore spa packages, treatments, spa days for two, group experiences and wellness rituals designed to help you relax and reconnect.",
+  title: "Conditions We Treat | Complete Healthcare Kathmandu",
+  description: "Back pain and sciatica, neck pain, headaches, knee pain, sports injuries and post-surgical recovery treated at Complete Healthcare, Kathmandu-16, Bypass. Clinic and home treatment, open daily 8 AM to 7 PM.",
 };
 
 export default function Page() {
@@ -13,11 +13,11 @@ export default function Page() {
           <div className="BlockHero_wrapper">
             <div className="BlockHero_content">
               <h1 className="BlockHero_title">
-                Luxury Spa Days in Glasgow
+                Conditions We Treat
               </h1>
             </div>
             <figure className="BlockHero_background" style={{"--media-opacity":"0.9"} as React.CSSProperties}>
-              <img className="Image" src="/images/Atera_web-22.webp" sizes="max(100vw, 84.4vh)" loading="eager" decoding="async" fetchPriority="high" width={1688} height={2000} draggable={false} alt="Luxury Spa Days in Glasgow" />
+              <img className="Image" src="/images/Atera_web-22.webp" sizes="max(100vw, 84.4vh)" loading="eager" decoding="async" fetchPriority="high" width={1688} height={2000} draggable={false} alt="Conditions treated at Complete Healthcare Kathmandu" />
             </figure>
           </div>
         </section>
@@ -25,21 +25,21 @@ export default function Page() {
           <div className="TextCenter TextCenter-dark">
             <div className="TextCenter_wrapper TextCenter_wrapper-large TextCenter_wrapper-spacing-small">
               <h2 className="TextCenter_text TextCenter_text-title">
-                Leave the pace of the city behind
+                Pain relief and recovery in Kathmandu
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  Hidden beneath the bustle of Glasgow city centre, atera offers a distinctive alternative to the traditional spa. Our Mediterranean-inspired bathhouse combines thermal bathing experiences, restorative spa treatments and contemporary wellness rituals designed to help you slow down, reconnect and embrace a gentler rhythm.
+                  Complete Healthcare and Rehabilitation Center in Kathmandu-16, Bypass helps patients recover from everyday pain, sports injuries, mobility problems and surgery, with physiotherapy, home treatment, OPD consultation and clear follow-up care led by Sudeep Dhital.
                 </p>
                 <p>
-                  Whether you're seeking a peaceful solo escape, a luxury spa day for two, a group spa experience or a wellness retreat in the city, you'll find space to breathe, reset and simply be.
+                  Whether you have back pain and sciatica, neck pain, knee pain, headaches, a sports injury or post-surgical stiffness, your plan starts with a hands-on assessment and practical next steps.
                 </p>
               </div>
-              <a className="ButtonPrimary TextCenter_button" href="https://aterabathhouseandspa.try.be/" target="_blank" rel="noreferrer noopener">
+              <a className="ButtonPrimary TextCenter_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
                 <div className="ButtonPrimary_wrapper">
                   <div className="ButtonPrimary_label">
                     <span>
-                      Escape
+                      Book appointment
                     </span>
                   </div>
                   <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -51,27 +51,27 @@ export default function Page() {
         <section className="BlockMediaCard" data-layout-theme="light" data-background="--color-white">
           <div className="BlockMediaCard_wrapper">
             <figure className="BlockMediaCard_media">
-              <img className="Image" src="/images/Atera_web-40.webp" sizes="(min-width: 768px) 29.3vw, 77vw" loading="lazy" decoding="async" width={1500} height={2000} draggable={false} alt="Bathhouse & Thermal Spa Experiences" />
+              <img className="Image" src="/images/Atera_web-40.webp" sizes="(min-width: 768px) 29.3vw, 77vw" loading="lazy" decoding="async" width={1500} height={2000} draggable={false} alt="Back pain and sciatica treatment" />
             </figure>
             <p className="BlockMediaCard_text BlockMediaCard_text-surtitle">
-              At the heart of every spa day
+              Conditions treated
             </p>
             <h2 className="BlockMediaCard_text BlockMediaCard_text-title">
-              Bathhouse & Thermal Spa Experiences
+              Back pain and sciatica
             </h2>
             <div className="BlockMediaCard_text BlockMediaCard_text-description">
               <p>
-                At the heart of every atera spa day is our signature bathhouse experience. Inspired by centuries of bathing traditions, our thermal spa journey encourages you to move between warmth, water and rest at your own pace. Gentle rituals and thoughtfully designed spaces invite you to slow down, reconnect and enjoy the benefits of mindful relaxation.
+                Back pain is one of the most common reasons patients visit us. Bumpy road commutes, long sitting hours and incorrect lifting strain the spine, while sciatica sends sharp, shooting pain, numbness or tingling from the lower back down the leg.
               </p>
               <p>
-                Whether you're new to thermal bathing or returning to a ritual you love, our bathhouse provides a unique opportunity to embrace stillness and restore balance in central Glasgow.
+                Guided physiotherapy helps with decompression exercises, core stabilisation and manual therapy, so you recover actively instead of relying on rest alone.
               </p>
             </div>
             <a className="ButtonPrimary BlockMediaCard_button" href="/bathhouse/">
               <div className="ButtonPrimary_wrapper">
                 <div className="ButtonPrimary_label">
                   <span>
-                    Relax
+                    Discuss your symptoms
                   </span>
                 </div>
                 <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -84,14 +84,14 @@ export default function Page() {
             <div className="Accordions_wrapper">
               <div className="AccordionList">
                 <h2 className="AccordionList_title">
-                  Spa Day Packages
+                  Condition groups
                 </h2>
                 <div className="AccordionList_description">
                   <p>
-                    Whether you're planning a restorative solo escape, a spa day for two or a memorable celebration with friends, our spa day packages bring together some of atera's most loved experiences.
+                    Conditions are grouped by the area of the body, so you can quickly find the symptoms that match yours and understand how treatment can help.
                   </p>
                   <p>
-                    Combining time in the bathhouse with treatments and rituals, each package is thoughtfully designed to help you pause, unwind and reconnect, leaving you refreshed, rebalanced and renewed.
+                    Every condition starts with assessment first. Treatment may combine physiotherapy, massage and steam therapy, cupping, dry needling, acupuncture, OPD consultation and home exercises.
                   </p>
                 </div>
                 <ul className="AccordionList_list">
@@ -101,7 +101,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-1969593458" aria-controls="accordion-section-1969593458" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Spa Days for Two
+                              Neck, shoulder and headaches
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -112,7 +112,7 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-1969593458" aria-labelledby="accordion-1969593458" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            Some experiences are simply better shared. Whether you’re celebrating an anniversary, planning a date day or creating a special memory together, our spa days for two offer the perfect opportunity to slow down and reconnect side by side in our Mediterranean-inspired bathhouse.
+                            Neck stiffness, shoulder pain, frozen shoulder and postural strain from desk work often come with tension headaches, migraines and dizziness. Treatment focuses on cervical mobility, posture correction and strengthening the muscles that support your head and shoulders.
                           </p>
                         </div>
                         <div className="AccordionItem_content-placeholder" aria-hidden="true">
@@ -130,7 +130,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-1104169972" aria-controls="accordion-section-1104169972" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Group Spa Days & Special Occasions
+                              Knee, feet and ankle pain
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -141,7 +141,7 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-1104169972" aria-labelledby="accordion-1104169972" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            From birthdays and hen parties to bridal gatherings and corporate wellbeing experiences, our group spa days bring up to 24 people together. Groups of six or more receive complimentary prosecco on arrival, while groups of ten or more also enjoy a Hammam experience.
+                            Knee pain, leg weakness, foot pain and ankle strain affect walking, stairs and balance. Rehabilitation rebuilds strength and movement control, with practical guidance for daily activities and safe return to sport.
                           </p>
                         </div>
                         <div className="AccordionItem_content-placeholder" aria-hidden="true">
@@ -159,12 +159,12 @@ export default function Page() {
                 <ul className="AccordionCarousel_list">
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-47.webp" sizes="(min-width: 768px) max(50vw, 82.8vh), max(100vw, 82.8vh)" loading="lazy" decoding="async" width={1656} height={2000} draggable={false} alt="Spa Days for Two" />
+                      <img className="Image" src="/images/Atera_web-47.webp" sizes="(min-width: 768px) max(50vw, 82.8vh), max(100vw, 82.8vh)" loading="lazy" decoding="async" width={1656} height={2000} draggable={false} alt="Neck, shoulder and headache treatment" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-19.webp" sizes="(min-width: 768px) max(50vw, 146.5vh), max(100vw, 146.5vh)" loading="lazy" decoding="async" width={2000} height={1365} draggable={false} alt="Group Spa Days & Special Occasions" />
+                      <img className="Image" src="/images/Atera_web-19.webp" sizes="(min-width: 768px) max(50vw, 146.5vh), max(100vw, 146.5vh)" loading="lazy" decoding="async" width={2000} height={1365} draggable={false} alt="Knee, feet and ankle pain treatment" />
                     </figure>
                   </li>
                 </ul>
@@ -172,7 +172,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="0" aria-disabled="true">
                       <span className="AccordionCarousel_buttonLabel">
-                        Spa Days for Two
+                        Neck & Headaches
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -183,7 +183,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="1" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Group Spa Days & Special Occasions
+                        Knee, Feet & Ankle
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -200,24 +200,24 @@ export default function Page() {
           <article className="TextMedia TextMedia-row-reverse">
             <div className="TextMedia_wrapper">
               <p className="TextMedia_surtitle">
-                Treatments & Rituals
+                Sports injuries
               </p>
               <h2 className="TextMedia_title">
-                Every spa day is an opportunity to reconnect with yourself
+                Recovery after injury or surgery
               </h2>
               <div className="TextMedia_content">
                 <p>
-                  Enhance your experience with a treatment or ritual designed to bring balance to both body and mind. Whether you’re looking to ease tension, encourage relaxation or simply enjoy a moment dedicated entirely to you, our therapists will help create an experience tailored to your wellbeing.
+                  Minor sprains, strains and joint pain can become chronic if ignored, changing how you move and overloading other joints. Early OPD assessment identifies the root cause before small problems grow.
                 </p>
                 <p>
-                  Thoughtfully designed to complement your time in the bathhouse, our treatments invite you to slow down, let go of the outside world and embrace a deeper state of relaxation.
+                  After orthopedic surgery such as knee replacement or ligament reconstruction, guided rehabilitation restores function, strength and range of motion step by step.
                 </p>
               </div>
               <a className="ButtonPrimary TextMedia_button" href="/treatments-rituals/">
                 <div className="ButtonPrimary_wrapper">
                   <div className="ButtonPrimary_label">
                     <span>
-                      Discover
+                      See treatments
                     </span>
                   </div>
                   <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -225,28 +225,28 @@ export default function Page() {
               </a>
             </div>
             <figure className="TextMedia_media">
-              <img className="Image" src="/images/Atera_web-44.webp" sizes="(min-width: 768px) max(50vw, 89vh), 154.1vw" loading="lazy" decoding="async" width={1780} height={2000} draggable={false} alt="Every spa day is an opportunity to reconnect with yourself" />
+              <img className="Image" src="/images/Atera_web-44.webp" sizes="(min-width: 768px) max(50vw, 89vh), 154.1vw" loading="lazy" decoding="async" width={1780} height={2000} draggable={false} alt="Sports injury and post-surgical rehabilitation" />
             </figure>
           </article>
           <article className="TextMedia TextMedia-row">
             <div className="TextMedia_wrapper">
               <h2 className="TextMedia_title">
-                The Essential Escape by ELEMIS £215
+                Headaches & Migraines
               </h2>
               <div className="TextMedia_content">
                 <p>
-                  2 hours bathhouse access
+                  Tension headaches and dizziness
                   <br />
-                  50-minute ELEMIS treatment
+                  Cervical strain assessment
                   <br />
-                  2-course Mediterranean-inspired lunch
+                  Posture and desk-work guidance
                 </p>
               </div>
-              <a className="ButtonPrimary TextMedia_button" href="https://aterabathhouseandspa.try.be/items/6a4bd50c7b6976c063071468/the-essential-escape-by-elemis" target="_blank" rel="noreferrer noopener">
+              <a className="ButtonPrimary TextMedia_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
                 <div className="ButtonPrimary_wrapper">
                   <div className="ButtonPrimary_label">
                     <span>
-                      View
+                      Book appointment
                     </span>
                   </div>
                   <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -254,28 +254,28 @@ export default function Page() {
               </a>
             </div>
             <figure className="TextMedia_media">
-              <img className="Image" src="/images/Atera_web-28.webp" sizes="(min-width: 768px) max(50vw, 79.5vh), 137.6vw" loading="lazy" decoding="async" width={1589} height={2000} draggable={false} alt="The Essential Escape by ELEMIS \u00a3215" />
+              <img className="Image" src="/images/Atera_web-28.webp" sizes="(min-width: 768px) max(50vw, 79.5vh), 137.6vw" loading="lazy" decoding="async" width={1589} height={2000} draggable={false} alt="Headaches and migraines treatment" />
             </figure>
           </article>
           <article className="TextMedia TextMedia-row-reverse">
             <div className="TextMedia_wrapper">
               <h2 className="TextMedia_title">
-                Ultimate Tranquillity by Comfort Zone £225
+                Neck & Shoulder Pain
               </h2>
               <div className="TextMedia_content">
                 <p>
-                  2 hours bathhouse access
+                  Neck stiffness and upper back tension
                   <br />
-                  50-minute Comfort Zone treatment
+                  Manual therapy and mobility work
                   <br />
-                  2-course Mediterranean-inspired lunch
+                  Strengthening and home exercises
                 </p>
               </div>
-              <a className="ButtonPrimary TextMedia_button" href="https://aterabathhouseandspa.try.be/items/6a675d253bad781e3202e2be/ultimate-tranquility-by-comfort-zone" target="_blank" rel="noreferrer noopener">
+              <a className="ButtonPrimary TextMedia_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
                 <div className="ButtonPrimary_wrapper">
                   <div className="ButtonPrimary_label">
                     <span>
-                      View
+                      Book appointment
                     </span>
                   </div>
                   <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -283,28 +283,28 @@ export default function Page() {
               </a>
             </div>
             <figure className="TextMedia_media">
-              <img className="Image" src="/images/Atera_web-41.webp" sizes="(min-width: 768px) max(50vw, 77.7vh), 134.5vw" loading="lazy" decoding="async" width={1553} height={2000} draggable={false} alt="Ultimate Tranquillity by Comfort Zone \u00a3225" />
+              <img className="Image" src="/images/Atera_web-41.webp" sizes="(min-width: 768px) max(50vw, 77.7vh), 134.5vw" loading="lazy" decoding="async" width={1553} height={2000} draggable={false} alt="Neck and shoulder pain treatment" />
             </figure>
           </article>
           <article className="TextMedia TextMedia-row">
             <div className="TextMedia_wrapper">
               <h2 className="TextMedia_title">
-                The Signature Retreat by ELEMIS £265
+                Back Pain & Sciatica
               </h2>
               <div className="TextMedia_content">
                 <p>
-                  2 hours bathhouse access
+                  Lower back pain and stiffness
                   <br />
-                  80-minute ELEMIS treatment
+                  Shooting leg pain and nerve irritation
                   <br />
-                  2-course Mediterranean-inspired lunch
+                  Core stabilisation programme
                 </p>
               </div>
-              <a className="ButtonPrimary TextMedia_button" href="https://aterabathhouseandspa.try.be/items/6a675b19c957d259090a23d1/the-signature-retreat-by-elemis" target="_blank" rel="noreferrer noopener">
+              <a className="ButtonPrimary TextMedia_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
                 <div className="ButtonPrimary_wrapper">
                   <div className="ButtonPrimary_label">
                     <span>
-                      View
+                      Book appointment
                     </span>
                   </div>
                   <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -312,28 +312,28 @@ export default function Page() {
               </a>
             </div>
             <figure className="TextMedia_media">
-              <img className="Image" src="/images/Atera_web-46.webp" sizes="(min-width: 768px) max(50vw, 80.8vh), 139.9vw" loading="lazy" decoding="async" width={1616} height={2000} draggable={false} alt="The Signature Retreat by ELEMIS \u00a3265" />
+              <img className="Image" src="/images/Atera_web-46.webp" sizes="(min-width: 768px) max(50vw, 80.8vh), 139.9vw" loading="lazy" decoding="async" width={1616} height={2000} draggable={false} alt="Back pain and sciatica treatment" />
             </figure>
           </article>
           <article className="TextMedia TextMedia-row-reverse">
             <div className="TextMedia_wrapper">
               <h2 className="TextMedia_title">
-                Escape From Within by Comfort Zone £275
+                Knee, Feet & Ankle Pain
               </h2>
               <div className="TextMedia_content">
                 <p>
-                  2 hours bathhouse access
+                  Knee pain and leg weakness
                   <br />
-                  80-minute Comfort Zone treatment of your choice
+                  Foot pain, ankle strain and balance
                   <br />
-                  2-course Mediterranean-inspired lunch
+                  Movement rehabilitation plan
                 </p>
               </div>
-              <a className="ButtonPrimary TextMedia_button" href="https://aterabathhouseandspa.try.be/items/6a675fd2e208f0844e06dd46/escape-from-within-by-comfort-zone" target="_blank" rel="noreferrer noopener">
+              <a className="ButtonPrimary TextMedia_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
                 <div className="ButtonPrimary_wrapper">
                   <div className="ButtonPrimary_label">
                     <span>
-                      View
+                      Book appointment
                     </span>
                   </div>
                   <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -341,30 +341,30 @@ export default function Page() {
               </a>
             </div>
             <figure className="TextMedia_media">
-              <img className="Image" src="/images/Atera_web-44.webp" sizes="(min-width: 768px) max(50vw, 89vh), 154.1vw" loading="lazy" decoding="async" width={1780} height={2000} draggable={false} alt="Escape From Within by Comfort Zone \u00a3275" />
+              <img className="Image" src="/images/Atera_web-44.webp" sizes="(min-width: 768px) max(50vw, 89vh), 154.1vw" loading="lazy" decoding="async" width={1780} height={2000} draggable={false} alt="Knee, feet and ankle pain treatment" />
             </figure>
           </article>
           <article className="TextMedia TextMedia-row">
             <div className="TextMedia_wrapper">
               <h2 className="TextMedia_title">
-                Spa Gift Vouchers
+                Home Treatment
               </h2>
               <div className="TextMedia_content">
                 <p>
-                  The most meaningful gifts aren’t things. They’re moments of stillness. Time to reconnect. An opportunity to slow down and simply be.
+                  Recovery is easier when care comes to you.
                 </p>
                 <p>
-                  An atera gift voucher is an invitation to pause, unwind and embrace a little more wellbeing. Whether you’re celebrating a birthday, anniversary, Christmas, Mother’s Day, Father’s Day or a special milestone, it’s a thoughtful way to share the experience of relaxation and renewal.
+                  Home physiotherapy supports elderly patients, stroke survivors and people recovering from major surgery who find travel to the clinic difficult, exhausting or painful.
                 </p>
                 <p>
-                  Redeemable across our bathhouse experiences, spa packages and treatments, gift vouchers allow your recipient to choose the experience that’s right for them. Because everyone deserves time to restore.
+                  Care includes home safety assessment, range-of-motion exercises, re-learning daily tasks like walking and dressing, and education for family members on safe transfers and assistance.
                 </p>
               </div>
-              <a className="ButtonPrimary TextMedia_button" href="https://atera.giftpro.co.uk" target="_blank" rel="noreferrer noopener">
+              <a className="ButtonPrimary TextMedia_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
                 <div className="ButtonPrimary_wrapper">
                   <div className="ButtonPrimary_label">
                     <span>
-                      Gift
+                      Book home visit
                     </span>
                   </div>
                   <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -372,7 +372,7 @@ export default function Page() {
               </a>
             </div>
             <figure className="TextMedia_media">
-              <img className="Image" src="/images/Atera_web-39.webp" sizes="(min-width: 768px) max(50vw, 90vh), 155.8vw" loading="lazy" decoding="async" width={1799} height={2000} draggable={false} alt="Spa Gift Vouchers" />
+              <img className="Image" src="/images/Atera_web-39.webp" sizes="(min-width: 768px) max(50vw, 90vh), 155.8vw" loading="lazy" decoding="async" width={1799} height={2000} draggable={false} alt="Home physiotherapy treatment in Kathmandu" />
             </figure>
           </article>
         </section>
@@ -380,19 +380,19 @@ export default function Page() {
           <div className="TextCenter TextCenter-dark">
             <div className="TextCenter_wrapper TextCenter_wrapper-large TextCenter_wrapper-spacing-small">
               <p className="TextCenter_text TextCenter_text-surtitle">
-                Trusted Partners
+                Why choose us
               </p>
               <h2 className="TextCenter_text TextCenter_text-title">
-                Discover our partners
+                Hands-on care, clear follow-up
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  Every spa day package features treatments from our trusted skincare partners, who understand the power of ancient botanics and the latest science.
+                  Every plan is guided by Sudeep Dhital with hands-on assessment, clear follow-up and treatment options that fit everyday Nepali patients and families.
                 </p>
               </div>
               <div className="TextCenter_text TextCenter_text-more-description">
                 <p>
-                  Unwind with a bespoke bathing journey, deep tissue massage, rejuvenating facials and more.
+                  Visit the clinic in Kathmandu-16, Bypass, or arrange home treatment. Same-day appointments are available, open daily 8 AM to 7 PM.
                 </p>
               </div>
             </div>
@@ -400,25 +400,25 @@ export default function Page() {
           <div className="DualCards">
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/Atera_web-59.webp" sizes="(min-width: 768px) 74.1vw, 230.7vw" loading="lazy" decoding="async" width={2000} height={1500} draggable={false} alt="Atera Spa" />
+                <img className="Image" src="/images/Atera_web-59.webp" sizes="(min-width: 768px) 74.1vw, 230.7vw" loading="lazy" decoding="async" width={2000} height={1500} draggable={false} alt="Complete Healthcare clinic in Kathmandu" />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
-                  <img className="Image" src="/images/Atera_web-28.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1589} height={2000} draggable={false} alt="Atera Spa" />
+                  <img className="Image" src="/images/Atera_web-28.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1589} height={2000} draggable={false} alt="Complete Healthcare clinic in Kathmandu" />
                 </figure>
                 <h3 className="DualCards_title">
-                  ELEMIS
+                  Sudeep Dhital
                 </h3>
                 <div className="DualCards_description">
                   <p>
-                    ELEMIS' name is synonymous with luxury. By harnessing the power of natural ingredients with cutting-edge science, ELEMIS treatments and products deliver exceptional results alongside a profound sense of emotional equilibrium.
+                    Lead clinician at Complete Healthcare, supporting patients with practical physiotherapy, rehabilitation guidance, OPD consultation, home treatment planning, acupuncture, cupping, dry needling and follow-up care.
                   </p>
                 </div>
-                <a className="ButtonPrimary DualCards_button" href="https://elemis.com/uk" target="_blank" rel="noreferrer noopener">
+                <a className="ButtonPrimary DualCards_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
                   <div className="ButtonPrimary_wrapper">
                     <div className="ButtonPrimary_label">
                       <span>
-                        Learn More
+                        Book appointment
                       </span>
                     </div>
                     <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -428,25 +428,25 @@ export default function Page() {
             </article>
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/Atera_web-61.webp" sizes="(min-width: 768px) 74.1vw, 230.7vw" loading="lazy" decoding="async" width={2000} height={1500} draggable={false} alt="Atera Spa" />
+                <img className="Image" src="/images/Atera_web-61.webp" sizes="(min-width: 768px) 74.1vw, 230.7vw" loading="lazy" decoding="async" width={2000} height={1500} draggable={false} alt="Complete Healthcare clinic in Kathmandu" />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
-                  <img className="Image" src="/images/Atera_web-44.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1780} height={2000} draggable={false} alt="Atera Spa" />
+                  <img className="Image" src="/images/Atera_web-44.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1780} height={2000} draggable={false} alt="Complete Healthcare clinic in Kathmandu" />
                 </figure>
                 <h3 className="DualCards_title">
-                  Comfort Zone
+                  Open daily
                 </h3>
                 <div className="DualCards_description">
                   <p>
-                    Comfort Zone skincare solutions restore skin's natural vitality through evidence-backed formulas. Plump, smooth, hydrate and brighten a fatigued complexion with carefully-developed treatments tailored to individual skin concerns.
+                    Complete Healthcare and Rehabilitation Center, Kathmandu-16, Bypass. Open daily from 8 AM to 7 PM, with same-day appointments and home treatment available. Call or WhatsApp +977-9849762189.
                   </p>
                 </div>
-                <a className="ButtonPrimary DualCards_button" href="https://uk.comfortzoneskin.com/" target="_blank" rel="noreferrer noopener">
+                <a className="ButtonPrimary DualCards_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
                   <div className="ButtonPrimary_wrapper">
                     <div className="ButtonPrimary_label">
                       <span>
-                        Learn More
+                        Call the clinic
                       </span>
                     </div>
                     <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -459,7 +459,7 @@ export default function Page() {
         <section className="BlockFaq" data-layout-theme="dark" data-background="--color-black">
           <div className="BlockFaq_wrapper">
             <h2 className="BlockFaq_title">
-              Spa Day FAQ
+              Conditions FAQ
             </h2>
             <ul className="FaqList">
               <li className="FaqList_item">
@@ -468,7 +468,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-384789132" aria-controls="faq-section-384789132" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What is included in a spa day at atera?
+                          Which conditions do you treat?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -479,7 +479,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-384789132" aria-labelledby="faq-384789132" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p>
-                        Spa day experiences vary and include access to our bathhouse, thermal experiences and treatment upgrades.
+                        We treat headaches and migraines, neck and shoulder pain, frozen shoulder, back pain and sciatica, knee pain, feet and ankle pain, sports injuries, post-surgical stiffness and stroke recovery needs.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -497,7 +497,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1645136800" aria-controls="faq-section-1645136800" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Do you offer spa days for two?
+                          Do you treat sciatica and back pain?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -508,7 +508,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1645136800" aria-labelledby="faq-1645136800" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p>
-                        Yes. Our spa days for two are designed for couples, friends and anyone looking to share a relaxing wellness experience together.
+                        Yes. Treatment can include decompression exercises, core stabilisation, manual therapy and guided strengthening to relieve nerve pressure and support your spine.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -526,7 +526,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-787616743" aria-controls="faq-section-787616743" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Can I book a group spa experience?
+                          Can treatment be done at home?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -537,7 +537,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-787616743" aria-labelledby="faq-787616743" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p>
-                        Absolutely. We welcome group bookings for up to 24 people for celebrations, wellbeing events and special occasions.
+                        Yes. Home treatment is available in Kathmandu for elderly patients, stroke survivors and people recovering from surgery. Call +977-9849762189 to check availability in your area.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -555,7 +555,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-163914741" aria-controls="faq-section-163914741" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Are spa gift vouchers available?
+                          Do I need reports or scans before visiting?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -566,7 +566,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-163914741" aria-labelledby="faq-163914741" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p>
-                        Yes. Gift vouchers can be purchased online and redeemed against eligible experiences and treatments.
+                        Bring any reports or scans if you have them. If not, start with an OPD consultation and assessment, and lab support can be arranged when needed.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -584,7 +584,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1483367251" aria-controls="faq-section-1483367251" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Where is atera located?
+                          Where is Complete Healthcare located?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -595,7 +595,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1483367251" aria-labelledby="faq-1483367251" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p>
-                        In Glasgow city centre at 89 Oswald Street, making it easily accessible for guests across Glasgow and Scotland.
+                        We are in Kathmandu-16, Bypass, Kathmandu, open daily from 8 AM to 7 PM. Call or WhatsApp +977-9849762189, or email completehealthcare20@gmail.com.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -613,7 +613,7 @@ export default function Page() {
                     <a className="FaqItem_button" href="/faq/">
                       <span className="FaqItem_label">
                         <span>
-                          Question?
+                          More questions?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">

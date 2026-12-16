@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Luxury Spa & Wellness Treatments in Glasgow | atera",
-  description: "Discover luxury spa treatments and wellness rituals at atera in Glasgow. Experience bespoke facials, massages & restorative therapies designed to relax & renew.",
+  title: "Treatments | Complete Healthcare Kathmandu",
+  description: "Physiotherapy, massage and steam therapy, cupping, dry needling, acupuncture, OPD consultation, lab support and home treatment at Complete Healthcare, Kathmandu-16, Bypass. Open daily 8 AM to 7 PM.",
 };
 
 export default function Page() {
@@ -13,11 +13,11 @@ export default function Page() {
           <div className="BlockHero_wrapper">
             <div className="BlockHero_content">
               <h1 className="BlockHero_title">
-                Treatments and rituals
+                Treatments
               </h1>
             </div>
             <figure className="BlockHero_background" style={{"--media-opacity":"0.9"} as React.CSSProperties}>
-              <img className="Image" src="/images/Atera_web-19.webp" sizes="max(100vw, 146.5vh)" loading="eager" decoding="async" fetchPriority="high" width={2000} height={1365} draggable={false} alt="Treatments and rituals" />
+              <img className="Image" src="/images/Atera_web-19.webp" sizes="max(100vw, 146.5vh)" loading="eager" decoding="async" fetchPriority="high" width={2000} height={1365} draggable={false} alt="Physiotherapy treatment at Complete Healthcare" />
             </figure>
           </div>
         </section>
@@ -25,14 +25,14 @@ export default function Page() {
           <div className="TextCenter TextCenter-dark">
             <div className="TextCenter_wrapper TextCenter_wrapper-large TextCenter_wrapper-spacing-small">
               <p className="TextCenter_text TextCenter_text-surtitle">
-                Atera
+                Complete Healthcare
               </p>
               <h2 className="TextCenter_text TextCenter_text-title">
-                Explore our treatments collection
+                Explore our treatments
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  With our highly-trained therapists and premium skincare partners, you can relax: you're in capable hands. Your treatment begins with a consultation. Bathhouse access can be added to an eligible treatment booking or enjoyed as part of a spa-day package.
+                  With hands-on assessment and practical follow-up, you are in capable hands. Your treatment begins with a consultation with Sudeep Dhital at our clinic in Kathmandu-16, Bypass, or through home treatment if travel is difficult.
                 </p>
               </div>
             </div>
@@ -41,24 +41,24 @@ export default function Page() {
         <section className="BlockMediaCard" data-layout-theme="light" data-background="--color-white">
           <div className="BlockMediaCard_wrapper">
             <figure className="BlockMediaCard_media">
-              <img className="Image" src="/images/Atera_web-44.webp" sizes="(min-width: 768px) 30.9vw, 91.3vw" loading="lazy" decoding="async" width={1780} height={2000} draggable={false} alt="Back, Face & Scalp Massage with Himalayan Salt" />
+              <img className="Image" src="/images/Atera_web-44.webp" sizes="(min-width: 768px) 30.9vw, 91.3vw" loading="lazy" decoding="async" width={1780} height={2000} draggable={false} alt="Physiotherapy for back, neck and shoulder pain" />
             </figure>
             <p className="BlockMediaCard_text BlockMediaCard_text-surtitle">
-              Atera's favourite
+              Patient favourite
             </p>
             <h2 className="BlockMediaCard_text BlockMediaCard_text-title">
-              Back, Face & Scalp Massage with Himalayan Salt
+              Physiotherapy for back, neck and shoulder pain
             </h2>
             <div className="BlockMediaCard_text BlockMediaCard_text-description">
               <p>
-                A deeply calming, full-sensory experience beginning with a Tranquillity Ritual, followed by a personalised facial and signature back massage using Tranquillity Aromatherapy Oil from Comfort Zone with warm Himalayan salt stones. Leaves skin radiant, body restored and a profound sense of calm and wellbeing.
+                A personalised rehabilitation session combining hands-on manual therapy, guided exercise and mobility work to ease pain, rebuild strength and restore confident movement in daily life.
               </p>
             </div>
-            <a className="ButtonPrimary BlockMediaCard_button" href="https://aterabathhouseandspa.try.be/items/6a6749856ab5118626078410/comfort-zone-atera-signature-ritual-80-min" target="_blank" rel="noreferrer noopener">
+            <a className="ButtonPrimary BlockMediaCard_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
               <div className="ButtonPrimary_wrapper">
                 <div className="ButtonPrimary_label">
                   <span>
-                    Book now
+                    Book appointment
                   </span>
                 </div>
                 <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -77,7 +77,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-443863450" aria-controls="accordion-section-443863450" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Signature experiences
+                              Physiotherapy
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -89,22 +89,22 @@ export default function Page() {
                         <div className="AccordionItem_content-wrapper">
                           <p>
                             <b>
-                              Atera Signature Ritual by Comfort Zone:
+                              Movement recovery and strengthening:
                             </b>
                           </p>
                           <ul>
                             <li>
-                              A deeply calming, full-sensory ritual combining a personalised facial and signature back massage with Comfort Zone Tranquillity Aromatherapy Oil and warm Himalayan salt stones.
+                              Hands-on clinical assessment, manual therapy, guided exercise programmes and neuromuscular training to decrease pain, increase joint mobility and restore full range of motion.
                             </li>
                           </ul>
                           <p>
                             <b>
-                              Atera Stretch Ritual by Comfort Zone:
+                              Guided stretching and mobility:
                             </b>
                           </p>
                           <ul>
                             <li>
-                              A fully or semi-clothed ritual combining guided breathwork, assisted stretching and gentle joint mobilisation, inspired by Thai stretching techniques and mindful movement, leaving both body and mind feeling lighter, calmer and rebalanced.
+                              Assisted stretching, joint mobilisation and posture correction for stiffness from desk work, long commutes and old injuries, leaving you moving more freely.
                             </li>
                           </ul>
                           <div>
@@ -126,7 +126,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-651557691" aria-controls="accordion-section-651557691" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Facials
+                              Massage & Steam Therapy
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -138,77 +138,77 @@ export default function Page() {
                         <div className="AccordionItem_content-wrapper">
                           <p>
                             <strong>
-                              ELEMIS Expert™ Touch Facials
+                              Massage Therapy
                             </strong>
                           </p>
                           <ul>
                             <li>
                               <p dir="ltr">
-                                Nourish: A triple-cleanse facial using superfood-infused oils to leave skin nourished, rebalanced and radiant.
+                                Deep tissue massage: Firm, focused work to release deep-seated muscle knots and tension in the back, neck and shoulders.
                               </p>
                             </li>
                             <li>
                               <p dir="ltr">
-                                Reveal: Patented Tri-Enzyme technology minimises pores and uneven skin texture for visibly resurfaced, glowing skin.
+                                Relaxation massage: Gentle hands-on therapy to ease stiffness, strain and stress after long working days.
                               </p>
                             </li>
                             <li>
                               <p dir="ltr">
-                                Renew: Clinically proven formulas and skin-lifting massage techniques to reduce fine lines and restore firmness after just one treatment.
+                                Sports massage: Targeted muscle relief for training soreness, tight legs and recovery between sessions.
                               </p>
                             </li>
                             <li>
                               <p dir="ltr">
-                                Define: Intelligent skincare delivering transformative results for energised, sculpted-looking skin.
+                                Posture relief: Focused work for neck, shoulder and upper back tension from desk work and phone use.
                               </p>
                             </li>
                           </ul>
                           <p>
                             <strong>
-                              Comfort Zone Advanced Facials
+                              Steam Therapy
                             </strong>
                           </p>
                           <ul>
                             <li>
                               <p dir="ltr">
-                                Sublime Skin Pro-Lift: An intensive facial for thinning, lined skin with loss of elasticity. Kobido massage and a replumping peel-off mask deliver an instant filler effect, leaving skin firmer and lifted.
+                                Steam for stiffness: Warmth-based therapy to ease muscle tension, improve comfort and prepare tight areas for treatment.
                               </p>
                             </li>
                             <li>
                               <p dir="ltr">
-                                Skin Regimen Lx Longevity Collagen: Targets visible signs of premature ageing with immediate results, delivering instant firmness, improved hydration and younger-looking skin.
+                                Steam with massage: A combined session where warmth relaxes the muscles before hands-on massage work.
                               </p>
                             </li>
                           </ul>
                           <p dir="ltr">
                             <b>
-                              Targeted Skin Solutions
+                              Who it helps
                             </b>
                           </p>
                           <ul>
                             <li>
                               <p dir="ltr">
-                                Luminant Brightening: Corrects dark spots, hyperpigmentation and uneven tone. Suitable for all skin types including during pregnancy.
+                                Neck and shoulder tension from desk work and long hours sitting.
                               </p>
                             </li>
                             <li>
                               <p dir="ltr">
-                                Hydra Glow: Profound hydration and immediate radiance for a healthy, dewy complexion.
+                                Lower back stiffness from commuting, lifting and weak core muscles.
                               </p>
                             </li>
                             <li>
                               <p dir="ltr">
-                                Remedy Soothing: Soothes discomfort, strengthens the skin’s defence and promotes resilience in sensitive skin.
+                                Stress, poor sleep and general muscle tightness.
                               </p>
                             </li>
                             <li>
                               <p dir="ltr">
-                                Renight: Restores and replenishes skin damaged by sun, pollution and ageing.
+                                Muscle soreness and tightness after sports and training.
                               </p>
                             </li>
                             <li>
                               <p dir="ltr">
-                                Skin Regimen Lx Longevity Detox: Detoxifies, firms and lifts skin against pollution, impurities and early signs of ageing.
+                                Desk workers with postural strain, headaches and upper back pain.
                               </p>
                             </li>
                           </ul>
@@ -228,7 +228,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-194688261" aria-controls="accordion-section-194688261" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Massage
+                              Cupping, Dry Needling & Acupuncture
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -240,43 +240,43 @@ export default function Page() {
                         <div className="AccordionItem_content-wrapper">
                           <p>
                             <strong>
-                              ELEMIS Massage
+                              Cupping & Dry Needling
                             </strong>
                           </p>
                           <ul>
                             <li>
                               <p dir="ltr">
-                                Deep Tissue Tension-Ease: A full-body massage tailored to ease tension and target deep-seated muscle knots, leaving you renewed, grounded and focused.
+                                Dry needling: Fine sterile needles into trigger points to release tight muscle knots and relieve stubborn tension.
                               </p>
                             </li>
                             <li>
                               <p dir="ltr">
-                                Hot Stone: Heated volcanic stones and warm Frangipani Monoi Body Oil soothe a tired mind and relieve aching muscles.
+                                Cupping therapy: Suction cups increase blood flow, stretch tight fascia and support myofascial release and healing.
                               </p>
                             </li>
                             <li>
                               <p dir="ltr">
-                                Absolute Face & Body Ritual: A fully tailored experience combining your choice of facial and body treatments. Choose your own combination or let your therapist prescribe the perfect ritual from head to toe.
+                                Combined treatment: Dry needling and cupping planned together for chronic neck, shoulder and back tension.
                               </p>
                             </li>
                           </ul>
                           <p>
                             <b>
-                              Comfort Zone Massage & Wellness
+                              Acupuncture
                             </b>
                           </p>
                           <ul>
                             <li dir="ltr">
-                              Tranquillity™ Pro-Sleep: An Ayurvedic-inspired ritual using sound, essential oils and unique massage techniques to induce deep calm, emotional balance and restful sleep.
+                              Acupuncture for pain relief: Needle-based care to support relief from back, neck and joint pain.
                             </li>
                             <li dir="ltr">
-                              Aromasoul Elements: A bespoke aromatherapy massage beginning with a sensory oil selection inspired by the ancient cultures of the Orient, Arabia, India or the Mediterranean.
+                              Acupuncture for headaches: Treatment support for tension headaches, migraines and cervical strain.
                             </li>
                             <li dir="ltr">
-                              Gua Sha Mud: Traditional Chinese Medicine techniques combined with Gua Sha stones and thermal mud to tone, sculpt and revitalise.
+                              Acupuncture for balance: Gentle therapeutic care to support relaxation, sleep and general wellbeing.
                             </li>
                             <li dir="ltr">
-                              Himalayan Salt: Warmed Himalayan salt stones ease muscle aches, alleviate tension and leave skin soft, nourished and toned.
+                              Clear guidance: Every session is explained first, so you know what to expect before treatment begins.
                             </li>
                           </ul>
                         </div>
@@ -295,7 +295,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-1054997036" aria-controls="accordion-section-1054997036" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Body Treatments
+                              OPD Consultation & Lab
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -307,38 +307,38 @@ export default function Page() {
                         <div className="AccordionItem_content-wrapper">
                           <p dir="ltr">
                             <strong>
-                              Body Rituals
+                              OPD Consultation
                             </strong>
                           </p>
                           <ul>
                             <li dir="ltr">
-                              Aromasoul Ritual: Deep exfoliation followed by a bespoke aromatherapy massage inspired by the ancient cultures of the Orient, Arabia, India or the Mediterranean, finished with a firming, hydrating body envelopment.
+                              Clinical consultation for symptoms, movement assessment, treatment planning and follow-up guidance with Sudeep Dhital.
                             </li>
                             <li dir="ltr">
-                              Magnesium Salt Ritual – New!
+                              Follow-up planning: Progress checks, updated exercise plans and clear next steps at every visit.
                             </li>
                           </ul>
                           <p dir="ltr">
                             <strong>
-                              Body Scrubs & Wraps
+                              Lab Support
                             </strong>
                           </p>
                           <ul>
                             <li dir="ltr">
-                              Body Glow Scrub: Exfoliation to remove dead skin cells, improve circulation and soften the skin, finished with a nourishing body cream.
+                              Diagnostic support to help patients move from consultation to care with confidence.
                             </li>
                             <li dir="ltr">
-                              Regenerative Body Renewal Ritual: Deep exfoliation, a nutritional body mask and scalp massage, completed with antioxidant-rich oil for skin elasticity, tone and nourishment.
+                              From consultation to care: Results are explained in simple language and linked directly to your treatment plan.
                             </li>
                           </ul>
                           <p dir="ltr">
                             <strong>
-                              Pregnancy Massage
+                              Home Treatment
                             </strong>
                           </p>
                           <ul>
                             <li dir="ltr">
-                              New Life New Mum: A gentle, specialised massage for expectant and new mothers, relieving backache and swelling, improving circulation and providing deep relaxation.
+                              Care at home for elderly patients, stroke survivors and people recovering from major surgery who find travel difficult or painful.
                             </li>
                           </ul>
                         </div>
@@ -357,22 +357,22 @@ export default function Page() {
                 <ul className="AccordionCarousel_list">
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-63.webp" sizes="(min-width: 768px) max(50vw, 83.4vh), max(100vw, 83.4vh)" loading="lazy" decoding="async" width={1667} height={2000} draggable={false} alt="Signature experiences" />
+                      <img className="Image" src="/images/Atera_web-63.webp" sizes="(min-width: 768px) max(50vw, 83.4vh), max(100vw, 83.4vh)" loading="lazy" decoding="async" width={1667} height={2000} draggable={false} alt="Physiotherapy at Complete Healthcare" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-36.webp" sizes="(min-width: 768px) max(50vw, 76.5vh), max(100vw, 76.5vh)" loading="lazy" decoding="async" width={1530} height={2000} draggable={false} alt="Facials" />
+                      <img className="Image" src="/images/Atera_web-36.webp" sizes="(min-width: 768px) max(50vw, 76.5vh), max(100vw, 76.5vh)" loading="lazy" decoding="async" width={1530} height={2000} draggable={false} alt="Massage and steam therapy at Complete Healthcare" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-47.webp" sizes="(min-width: 768px) max(50vw, 82.8vh), max(100vw, 82.8vh)" loading="lazy" decoding="async" width={1656} height={2000} draggable={false} alt="Massage" />
+                      <img className="Image" src="/images/Atera_web-47.webp" sizes="(min-width: 768px) max(50vw, 82.8vh), max(100vw, 82.8vh)" loading="lazy" decoding="async" width={1656} height={2000} draggable={false} alt="Cupping, dry needling and acupuncture at Complete Healthcare" />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/Atera_web-41.webp" sizes="(min-width: 768px) max(50vw, 77.7vh), max(100vw, 77.7vh)" loading="lazy" decoding="async" width={1553} height={2000} draggable={false} alt="Body Treatments" />
+                      <img className="Image" src="/images/Atera_web-41.webp" sizes="(min-width: 768px) max(50vw, 77.7vh), max(100vw, 77.7vh)" loading="lazy" decoding="async" width={1553} height={2000} draggable={false} alt="OPD consultation and lab support at Complete Healthcare" />
                     </figure>
                   </li>
                 </ul>
@@ -380,7 +380,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="0" aria-disabled="true">
                       <span className="AccordionCarousel_buttonLabel">
-                        Signature experiences
+                        Physiotherapy
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -391,7 +391,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="1" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Facials
+                        Massage & Steam Therapy
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -402,7 +402,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="2" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Massage
+                        Cupping, Dry Needling & Acupuncture
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -413,7 +413,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="3" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Body Treatments
+                        OPD Consultation & Lab
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -430,14 +430,14 @@ export default function Page() {
           <div className="TextCenter TextCenter-dark">
             <div className="TextCenter_wrapper TextCenter_wrapper-large TextCenter_wrapper-spacing-small">
               <p className="TextCenter_text TextCenter_text-surtitle">
-                Thermal experiences
+                Care at clinic or home
               </p>
               <h2 className="TextCenter_text TextCenter_text-title">
-                Signature bathing and thermal experiences
+                Treatment plans shaped around your recovery
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  General bathhouse access includes the hydrotherapy pool and thermal suite. Hammam and Rhassoul sessions are booked separately unless expressly included in your chosen experience. Move gradually between warmth, cooling and rest, following guidance from the Atera team.
+                  Every plan starts with assessment. Visit our clinic in Kathmandu-16, Bypass, open daily 8 AM to 7 PM with same-day appointments, or arrange home treatment. Move gradually from pain relief to strength and confident daily movement, following guidance from Sudeep Dhital.
                 </p>
               </div>
             </div>
@@ -445,36 +445,36 @@ export default function Page() {
           <div className="DualCards">
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/Atera_web-18.webp" sizes="(min-width: 768px) 50vw, 145.4vw" loading="lazy" decoding="async" width={1679} height={2000} draggable={false} alt="Atera Spa" />
+                <img className="Image" src="/images/Atera_web-18.webp" sizes="(min-width: 768px) 50vw, 145.4vw" loading="lazy" decoding="async" width={1679} height={2000} draggable={false} alt="Complete Healthcare clinic in Kathmandu" />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
-                  <img className="Image" src="/images/Atera_web-26.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1746} height={2000} draggable={false} alt="Atera Spa" />
+                  <img className="Image" src="/images/Atera_web-26.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1746} height={2000} draggable={false} alt="Complete Healthcare clinic in Kathmandu" />
                 </figure>
                 <h3 className="DualCards_title">
-                  Atera Mediterranean Thermal Journey
+                  Your first visit
                 </h3>
                 <div className="DualCards_description">
                   <p>
-                    Inspired by ancient Mediterranean bathing traditions, the Atera Mediterranean Bathing Ritual is a signature thermal journey designed to purify the body, stimulate circulation and restore balance. Moving through a sequence of heat, steam, mineral-rich mud and sensory water experiences, this immersive ritual encourages circulation, supports detoxification, and prepares the body for deeper relaxation.
+                    Consultation, assessment and a clear recovery plan. We check joint mobility, muscle strength and movement patterns to find the root cause of your pain, then agree practical treatment and home exercise steps together.
                   </p>
                 </div>
               </div>
             </article>
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/Atera_web-37.webp" sizes="(min-width: 768px) 50vw, 142.6vw" loading="lazy" decoding="async" width={1648} height={2000} draggable={false} alt="Atera Spa" />
+                <img className="Image" src="/images/Atera_web-37.webp" sizes="(min-width: 768px) 50vw, 142.6vw" loading="lazy" decoding="async" width={1648} height={2000} draggable={false} alt="Complete Healthcare clinic in Kathmandu" />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
-                  <img className="Image" src="/images/Atera_web-33.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1725} height={2000} draggable={false} alt="Atera Spa" />
+                  <img className="Image" src="/images/Atera_web-33.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1725} height={2000} draggable={false} alt="Complete Healthcare clinic in Kathmandu" />
                 </figure>
                 <h3 className="DualCards_title">
-                  Full Thermal Journey
+                  Follow-up care
                 </h3>
                 <div className="DualCards_description">
                   <p>
-                    A complete purification ritual moving through traditional hammam cleansing and kessa exfoliation, mineral-rich Rhassoul clay, ceremonial sauna and cold plunge to stimulate circulation, release tension and restore balance. Also available as a private experience for up to 10 guests.
+                    Progress is reviewed at each visit. Your plan is adjusted as pain eases and strength returns, with clear home guidance so recovery continues between sessions.
                   </p>
                 </div>
               </div>
@@ -485,41 +485,41 @@ export default function Page() {
           <article className="TextMedia TextMedia-row-reverse">
             <div className="TextMedia_wrapper">
               <p className="TextMedia_surtitle">
-                Bathhouse Ritual
+                Home Treatment
               </p>
               <h2 className="TextMedia_title">
-                The Hammam Journey
+                Recovery care at home
               </h2>
               <div className="TextMedia_content">
                 <p>
-                  Inspired by centuries of Mediterranean bathing traditions, this signature experience invites you to journey through a sequence of restorative spaces:
+                  Designed for elderly patients, stroke survivors and individuals recovering from major surgery. Our therapist visits you with the necessary equipment and provides guided care and home safety advice:
                 </p>
                 <div>
                   <div role="feed" aria-label="Chat messages" aria-describedby="_r_1pc_">
                     <div tabIndex={0} role="article" aria-setsize={410} aria-posinset={410} aria-label="Message 410 of 410">
                       <ul>
                         <li dir="ltr">
-                          Begin with gentle steam in the hammam, then use your kessa glove to exfoliate and reveal smooth, radiant skin.
+                          We assess your home environment to prevent slip and fall risks.
                         </li>
                         <li dir="ltr">
-                          Continue into the Rhassoul Ritual Space, where you apply mineral-rich thermal mud to leave your skin feeling soft and refreshed.
+                          Passive and active range-of-motion exercises rebuild movement safely.
                         </li>
                         <li dir="ltr">
-                          Complete your journey beneath the Experience Showers.
+                          Re-learn daily functional tasks such as walking, sitting and dressing.
                         </li>
                       </ul>
                       <p>
-                        Your ritual includes a personal kessa glove, yours to keep.
+                        Family members learn safe transfers and how to assist with confidence.
                       </p>
                     </div>
                   </div>
                 </div>
               </div>
-              <a className="ButtonPrimary TextMedia_button" href="https://aterabathhouseandspa.try.be" target="_blank" rel="noreferrer noopener">
+              <a className="ButtonPrimary TextMedia_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
                 <div className="ButtonPrimary_wrapper">
                   <div className="ButtonPrimary_label">
                     <span>
-                      Book a visit
+                      Book appointment
                     </span>
                   </div>
                   <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -527,38 +527,38 @@ export default function Page() {
               </a>
             </div>
             <figure className="TextMedia_media">
-              <img className="Image" src="/images/Atera_web-39.webp" sizes="(min-width: 768px) max(50vw, 90vh), 155.8vw" loading="lazy" decoding="async" width={1799} height={2000} draggable={false} alt="The Hammam Journey" />
+              <img className="Image" src="/images/Atera_web-39.webp" sizes="(min-width: 768px) max(50vw, 90vh), 155.8vw" loading="lazy" decoding="async" width={1799} height={2000} draggable={false} alt="Home physiotherapy treatment in Kathmandu" />
             </figure>
           </article>
           <article className="TextMedia TextMedia-row">
             <div className="TextMedia_wrapper">
               <p className="TextMedia_surtitle">
-                Thermal Experience
+                Conditions
               </p>
               <h2 className="TextMedia_title">
-                Aufguss
+                Conditions we treat
               </h2>
               <div className="TextMedia_content">
                 <p dir="ltr">
-                  Aufguss is a Scandinavian sauna ritual combining thermotherapy and aromatherapy, led by a trained sauna master who melts essential oil-infused snowballs over the stones and circulates waves of scented steam through the space.
+                  From back pain and sciatica to neck pain, knee pain, headaches, sports injuries and post-surgical recovery, treatment is matched to your symptoms and goals after a hands-on assessment.
                 </p>
                 <p dir="ltr">
-                  Two rituals are offered at Atera:
+                  Common reasons patients visit us:
                 </p>
                 <ul>
                   <li dir="ltr">
-                    The Discovery: an introductory ceremony, gently awakening the senses through music, aromatic oils and flowing steam.
+                    Headaches, migraines and neck pain from posture and desk work.
                   </li>
                   <li dir="ltr">
-                    The Meditative: the fuller expression of the ritual. Ice spheres melt slowly over hot stones as the meister choreographs sweeping towel movements, building waves of warmth and scent.
+                    Back pain, sciatica, knee pain, sports injuries and recovery after surgery.
                   </li>
                 </ul>
               </div>
-              <a className="ButtonPrimary TextMedia_button" href="https://aterabathhouseandspa.try.be" target="_blank" rel="noreferrer noopener">
+              <a className="ButtonPrimary TextMedia_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
                 <div className="ButtonPrimary_wrapper">
                   <div className="ButtonPrimary_label">
                     <span>
-                      Discover at Atera
+                      See conditions
                     </span>
                   </div>
                   <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -566,44 +566,44 @@ export default function Page() {
               </a>
             </div>
             <figure className="TextMedia_media">
-              <img className="Image" src="/images/Atera_web-35.webp" sizes="(min-width: 768px) max(50vw, 84.2vh), 145.8vw" loading="lazy" decoding="async" width={1684} height={2000} draggable={false} alt="Aufguss" />
+              <img className="Image" src="/images/Atera_web-35.webp" sizes="(min-width: 768px) max(50vw, 84.2vh), 145.8vw" loading="lazy" decoding="async" width={1684} height={2000} draggable={false} alt="Conditions treated at Complete Healthcare" />
             </figure>
           </article>
           <article className="TextMedia TextMedia-row-reverse">
             <div className="TextMedia_wrapper">
               <h2 className="TextMedia_title">
-                Spa Days
+                Conditions Treated
               </h2>
               <div className="TextMedia_content">
                 <p dir="ltr">
-                  Spend a little longer beneath the city. Atera spa days bring together thermal bathing, personalised treatments and Mediterranean-inspired food in one unhurried experience.
+                  Everyday pain is common in Kathmandu, from bumpy road commutes and long sitting hours to incorrect lifting. Active, guided recovery works better than rest alone.
                 </p>
                 <p dir="ltr">
-                  Each package is built around how you want to feel: restored, radiant or simply still.
+                  Each plan is built around your symptoms, your work and your daily routine.
                 </p>
                 <ul dir="ltr">
                   <li>
-                    Thermal bathhouse access included
+                    Hands-on assessment before treatment begins
                   </li>
                   <li>
-                    Choice of Comfort Zone or ELEMIS journeys
+                    Clinic care or home treatment available
                   </li>
                   <li>
-                    Lunch in atera Café included
+                    Same-day appointments, open daily
                   </li>
                   <li>
-                    Treatment time from 50 to 100 minutes
+                    Clear home exercise guidance at every visit
                   </li>
                   <li>
-                    Available for individuals and couples
+                    Open daily from 8 AM to 7 PM
                   </li>
                 </ul>
               </div>
-              <a className="ButtonPrimary TextMedia_button" href="https://aterabathhouseandspa.try.be" target="_blank" rel="noreferrer noopener">
+              <a className="ButtonPrimary TextMedia_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
                 <div className="ButtonPrimary_wrapper">
                   <div className="ButtonPrimary_label">
                     <span>
-                      Book your spa day
+                      Book appointment
                     </span>
                   </div>
                   <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -611,7 +611,7 @@ export default function Page() {
               </a>
             </div>
             <figure className="TextMedia_media">
-              <img className="Image" src="/images/Atera_web-12.webp" sizes="(min-width: 768px) max(50vw, 156.1vh), 270.2vw" loading="lazy" decoding="async" width={2000} height={1281} draggable={false} alt="Spa Days" />
+              <img className="Image" src="/images/Atera_web-12.webp" sizes="(min-width: 768px) max(50vw, 156.1vh), 270.2vw" loading="lazy" decoding="async" width={2000} height={1281} draggable={false} alt="Conditions treated at Complete Healthcare" />
             </figure>
           </article>
         </section>
@@ -619,14 +619,14 @@ export default function Page() {
           <div className="TextCenter TextCenter-dark">
             <div className="TextCenter_wrapper TextCenter_wrapper-large TextCenter_wrapper-spacing-small">
               <p className="TextCenter_text TextCenter_text-surtitle">
-                Trusted Partners
+                Why choose us
               </p>
               <h2 className="TextCenter_text TextCenter_text-title">
-                Discover our partners
+                Care led by Sudeep Dhital
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  Our trusted skincare partners understand the power of ancient botanics and the latest science. Unwind with a bespoke bathing journey, deep tissue massage, rejuvenating facials and more.
+                  Complete Healthcare and Rehabilitation Center brings physiotherapy, massage and steam therapy, acupuncture, cupping, dry needling, OPD consultation, home treatment and lab support together, so patients can move from pain to practical care without confusion.
                 </p>
               </div>
             </div>
@@ -634,25 +634,25 @@ export default function Page() {
           <div className="DualCards">
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/Atera_web-59.webp" sizes="(min-width: 768px) 74.1vw, 230.7vw" loading="lazy" decoding="async" width={2000} height={1500} draggable={false} alt="Atera Spa" />
+                <img className="Image" src="/images/Atera_web-59.webp" sizes="(min-width: 768px) 74.1vw, 230.7vw" loading="lazy" decoding="async" width={2000} height={1500} draggable={false} alt="Complete Healthcare clinic in Kathmandu" />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
-                  <img className="Image" src="/images/Atera_web-28.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1589} height={2000} draggable={false} alt="Atera Spa" />
+                  <img className="Image" src="/images/Atera_web-28.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1589} height={2000} draggable={false} alt="Complete Healthcare clinic in Kathmandu" />
                 </figure>
                 <h3 className="DualCards_title">
-                  Elemis
+                  Hands-on physiotherapy
                 </h3>
                 <div className="DualCards_description">
                   <p>
-                    ELEMIS’ name is synonymous with luxury. By harnessing the power of natural ingredients  with cutting-edge science, ELEMIS treatments and products deliver exceptional results alongside a profound sense of emotional equilibrium.
+                    Assessment, manual therapy and guided exercise programmes built around your recovery goals, with clear follow-up at every step.
                   </p>
                 </div>
-                <a className="ButtonPrimary DualCards_button" href="https://elemis.com/uk" target="_blank" rel="noreferrer noopener">
+                <a className="ButtonPrimary DualCards_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
                   <div className="ButtonPrimary_wrapper">
                     <div className="ButtonPrimary_label">
                       <span>
-                        Learn more
+                        Book appointment
                       </span>
                     </div>
                     <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -662,25 +662,25 @@ export default function Page() {
             </article>
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/Atera_web-61.webp" sizes="(min-width: 768px) 74.1vw, 230.7vw" loading="lazy" decoding="async" width={2000} height={1500} draggable={false} alt="Atera Spa" />
+                <img className="Image" src="/images/Atera_web-61.webp" sizes="(min-width: 768px) 74.1vw, 230.7vw" loading="lazy" decoding="async" width={2000} height={1500} draggable={false} alt="Complete Healthcare clinic in Kathmandu" />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
-                  <img className="Image" src="/images/Atera_web-44.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1780} height={2000} draggable={false} alt="Atera Spa" />
+                  <img className="Image" src="/images/Atera_web-44.webp" sizes="27.8vw" loading="lazy" decoding="async" width={1780} height={2000} draggable={false} alt="Complete Healthcare clinic in Kathmandu" />
                 </figure>
                 <h3 className="DualCards_title">
-                  Comfort Zone
+                  Home treatment available
                 </h3>
                 <div className="DualCards_description">
                   <p>
-                    Comfort Zone skincare solutions restore skin’s natural vitality through evidence-backed formulas. Plump, smooth, hydrate and brighten a fatigued complexion with carefully-developed treatments tailored to individual skin concerns.
+                    Physiotherapy at home for elderly patients, stroke survivors and post-surgical recovery, with family guidance included.
                   </p>
                 </div>
-                <a className="ButtonPrimary DualCards_button" href="https://uk.comfortzoneskin.com/" target="_blank" rel="noreferrer noopener">
+                <a className="ButtonPrimary DualCards_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
                   <div className="ButtonPrimary_wrapper">
                     <div className="ButtonPrimary_label">
                       <span>
-                        Learn more
+                        Call the clinic
                       </span>
                     </div>
                     <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -702,7 +702,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-565363292" aria-controls="faq-section-565363292" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What treatments are available at Atera?
+                          What treatments are available at Complete Healthcare?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -713,23 +713,23 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-565363292" aria-labelledby="faq-565363292" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Atera offers a full menu of facials, massages, body treatments and bathing rituals, delivered by experienced therapists using
-                        <a href="https://elemis.com/uk" target="_blank" rel="noopener">
-                          ELEMIS
+                        Complete Healthcare offers physiotherapy, massage and steam therapy, cupping, dry needling, acupuncture, OPD consultation, lab support and home treatment, led by
+                        <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
+                          Sudeep Dhital
                         </a>
-                        and
-                        <a href="https://uk.comfortzoneskin.com/" target="_blank" rel="noopener">
-                          Comfort Zone
+                        in
+                        <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
+                          Kathmandu-16, Bypass
                         </a>
-                        products.
+                        .
                       </p>
                       <p dir="ltr">
-                        Treatments include deep tissue and hot stone massage, results-driven facials, body scrubs, wraps and pregnancy massage.
+                        Treatments help back pain, sciatica, neck pain, knee pain, headaches, sports injuries and post-surgical recovery.
                       </p>
                       <p dir="ltr">
-                        The full menu is available
-                        <a href="https://aterabathhouseandspa.try.be/" target="_blank" rel="noopener">
-                          online
+                        You can book
+                        <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
+                          on WhatsApp
                         </a>
                         .
                       </p>
@@ -749,7 +749,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1492300538" aria-controls="faq-section-1492300538" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Which skincare brands does Atera use?
+                          Do I need a referral to start treatment?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -760,20 +760,20 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1492300538" aria-labelledby="faq-1492300538" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Atera partners with ELEMIS and Comfort Zone:
+                        No referral is needed for most visits. Book an OPD consultation and
                       </p>
                       <ul>
                         <li dir="ltr">
-                          <a href="https://elemis.com/uk" target="_blank" rel="noopener">
-                            ELEMIS
+                          <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
+                            Sudeep Dhital
                           </a>
-                          combines professional spa expertise with skincare informed by science and nature.
+                          will assess your symptoms, movement and strength before recommending the right treatment for you.
                         </li>
                         <li dir="ltr">
-                          <a href="https://uk.comfortzoneskin.com/" target="_blank" rel="noopener">
-                            Comfort Zone
+                          <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
+                            Home treatment
                           </a>
-                          is rooted in Italy and focuses on skin vitality, comfort and balance through high-performance, sustainably developed formulations.
+                          is available for patients who find travel difficult, including elderly, stroke and post-surgical patients across Kathmandu.
                         </li>
                       </ul>
                     </div>
@@ -803,11 +803,11 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-922064136" aria-labelledby="faq-922064136" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. Advance booking is recommended to secure your preferred time, particularly for evenings and weekends. Treatments can be booked
-                        <a href="https://aterabathhouseandspa.try.be/" target="_blank" rel="noopener">
-                          online
+                        Same-day appointments are often available, and booking ahead helps secure your preferred time. You can book
+                        <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
+                          on WhatsApp
                         </a>
-                        or by contacting spa reception.
+                        or by calling +977-9849762189.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -825,7 +825,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1696234798" aria-controls="faq-section-1696234798" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Are treatments available during pregnancy?
+                          Is home treatment available?
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -836,7 +836,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1696234798" aria-labelledby="faq-1696234798" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. Atera offers a specialist pregnancy massage suitable during and after pregnancy. Please inform the team when booking and advise your therapist of any health concerns during your consultation.
+                        Yes. Home treatment is available in Kathmandu for elderly patients, stroke survivors and people recovering from surgery. Call the clinic to check availability in your area.
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -875,7 +875,7 @@ export default function Page() {
                                       <div>
                                         <div>
                                           <p dir="ltr">
-                                            Arrive hydrated and avoid a heavy meal immediately beforehand. Let your therapist know about any injuries, allergies, medication or health concerns before your session begins. Please provide 24 hours’ notice if you need to cancel, as late cancellations and no-shows incur a 100% charge.
+                                            Wear comfortable clothing and bring any reports or scans you have. Tell us about injuries, medication or health concerns before your session begins. Please give us notice if you need to reschedule your visit.
                                           </p>
                                         </div>
                                       </div>
