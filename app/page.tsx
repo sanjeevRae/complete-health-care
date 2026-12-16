@@ -17,6 +17,7 @@ export default function Page() {
             <div className="BlockWelcome_head">
               <h1 className="BlockWelcome_title">
                 <img className="LogoImg LogoImg-white" src="/logo-white.png" alt="" width={512} height={512} />
+                <span className="LogoText">Complete Health Care And Rehabitation Centre</span>
                 <span>
                   Complete Healthcare
                 </span>

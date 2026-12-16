@@ -9,6 +9,7 @@ export default function ChromeTop() {
           <a className="HeaderLogo" href="/">
             <img className="LogoImg LogoImg-color" src="/logo.png" alt="" width={512} height={512} />
             <img className="LogoImg LogoImg-white" src="/logo-white.png" alt="" width={512} height={512} />
+            <span className="LogoText">Complete Health Care And Rehabitation Centre</span>
             <span>
               Complete Healthcare
             </span>
