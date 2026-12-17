@@ -1,3 +1,4 @@
+import AppointmentButton from './AppointmentButton';
 import FooterLight from './FooterLight';
 
 export default function ChromeTop() {
@@ -36,11 +37,7 @@ export default function ChromeTop() {
           </button>
           <ul className="HeaderCta">
             <li className="HeaderCta_item">
-              <a className="HeaderCta_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                <span>
-                  Book appointment
-                </span>
-              </a>
+              <AppointmentButton header />
             </li>
           </ul>
         </div>
@@ -89,16 +86,7 @@ export default function ChromeTop() {
             <div className="MenuCta">
               <ul className="MenuCta_list">
                 <li className="MenuCta_item">
-                  <a className="ButtonPrimary" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                    <div className="ButtonPrimary_wrapper">
-                      <div className="ButtonPrimary_label">
-                        <span>
-                          Book appointment
-                        </span>
-                      </div>
-                      <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                    </div>
-                  </a>
+                  <AppointmentButton />
                 </li>
               </ul>
             </div>
@@ -141,16 +129,7 @@ export function ChromeBottom() {
             <h2 className="FooterTop_title">
               Begin your journey to recovery
             </h2>
-            <a className="ButtonPrimary FooterTop_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-              <div className="ButtonPrimary_wrapper">
-                <div className="ButtonPrimary_label">
-                  <span>
-                    Book appointment
-                  </span>
-                </div>
-                <div className="ButtonPrimary_border" aria-hidden="true"></div>
-              </div>
-            </a>
+            <AppointmentButton className="FooterTop_button" />
           </div>
         </section>
         <section className="FooterBottom" data-layout-theme="dark">

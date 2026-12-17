@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import ChromeTop, { ChromeBottom } from '../components/Chrome';
+import AppointmentDialog from '../components/AppointmentDialog';
 import Animations from '../components/Animations';
 import './globals.css';
 
@@ -31,7 +32,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </main>
           <ChromeBottom />
         </div>
+        <AppointmentDialog />
         <Animations />
+        <script
+          src="https://chitra-ai-backend-p6ex.onrender.com/widget.js?org=02d926ed-059c-4871-a36d-da2d0339acac"
+          defer
+        />
       </body>
     </html>
   );

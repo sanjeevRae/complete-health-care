@@ -1,0 +1,184 @@
+.Appointment {
+  --ink: #173d36;
+  --subtle: #4c625c;
+  --paper: var(--color-white);
+  --gutter: clamp(32px, 5.3vw, 108px);
+  position: fixed;
+  inset: 0 0 0 auto;
+  width: 50%;
+  max-width: none;
+  height: 100vh;
+  height: 100dvh;
+  max-height: none;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.4 var(--font-primary);
+}
+.Appointment::backdrop {
+  background: rgb(13 33 29 / 24%);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  animation: appointment-blur .45s ease-out;
+}
+.Appointment.is-closing::backdrop {
+  animation: appointment-clear .4s ease-in forwards;
+}
+@keyframes appointment-blur {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes appointment-clear {
+  to { opacity: 0; }
+}
+.Appointment_panel {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scroll-padding-block: 90px 30px;
+}
+.Appointment_top {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex: none;
+  background: var(--paper);
+  padding: clamp(20px, 4vh, 48px) var(--gutter) 16px;
+  z-index: 1;
+}
+.Appointment_brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font: 500 clamp(16px, 1.35vw, 23px)/1.2 var(--font-secondary);
+}
+.Appointment_brand img {
+  width: 42px;
+  height: auto;
+}
+.Appointment_close {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgb(23 61 54 / 32%);
+  border-radius: 50%;
+  transition: background-color .25s, color .25s;
+}
+.Appointment_close svg {
+  width: 19px;
+  transition: transform .4s var(--o6);
+}
+.Appointment_form {
+  width: 100%;
+  max-width: calc(640px + 2 * var(--gutter));
+  margin: auto;
+  padding: clamp(24px, 4vh, 64px) var(--gutter) clamp(32px, 7vh, 100px);
+}
+.Appointment_form h2 {
+  font: 500 clamp(30px, 3.4vw, 62px)/1.1 var(--font-secondary);
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+.Appointment_form p {
+  margin-top: 12px;
+  color: var(--subtle);
+}
+.Appointment_fields {
+  display: grid;
+  gap: clamp(18px, 2.7vh, 32px);
+  margin: clamp(30px, 5vh, 62px) 0 clamp(26px, 4vh, 48px);
+}
+.Appointment_fields label {
+  display: block;
+  font-size: 15px;
+}
+.Appointment_fields span {
+  color: var(--subtle);
+  font-size: 14px;
+}
+.Appointment_fields input,
+.Appointment_fields textarea {
+  width: 100%;
+  padding: 8px 0;
+  border: 0;
+  border-radius: 0;
+  border-bottom: 1px solid #9faea6;
+  font: 16px/1.45 var(--font-primary);
+  transition: border-color .25s, box-shadow .25s;
+}
+.Appointment_fields textarea {
+  min-height: 76px;
+  max-height: 30vh;
+  resize: vertical;
+}
+.Appointment_fields textarea::placeholder {
+  color: #697973;
+  opacity: 1;
+}
+.Appointment_fields :is(input, textarea):focus {
+  border-color: var(--ink);
+  box-shadow: 0 1px 0 var(--ink);
+}
+.Appointment_fields input:user-invalid {
+  border-color: #9d3722;
+}
+.Appointment_send {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  color: var(--paper);
+  background: var(--ink);
+  font: 500 21px/1.25 var(--font-secondary);
+  transition: background-color .25s;
+}
+.Appointment_send svg {
+  width: 26px;
+  transition: transform .4s var(--o6);
+}
+.Appointment_form .Appointment_note {
+  font-size: 14px;
+  min-height: 1.4em;
+  overflow-wrap: anywhere;
+}
+.Appointment button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
+@media (hover: hover) {
+  .Appointment_close:hover { background: var(--ink); color: var(--paper); }
+  .Appointment_close:hover svg { transform: rotate(90deg); }
+  .Appointment_send:hover { background: #235b51; }
+  .Appointment_send:hover svg { transform: translateX(5px); }
+}
+@media (max-width: 767px) {
+  .Appointment {
+    width: 100%;
+    --gutter: clamp(20px, 6vw, 36px);
+  }
+  .Appointment_top {
+    padding-top: max(16px, env(safe-area-inset-top));
+    padding-bottom: 12px;
+  }
+  .Appointment_brand img { width: 36px; }
+  .Appointment_form {
+    padding-top: 24px;
+    padding-bottom: max(24px, env(safe-area-inset-bottom));
+  }
+  .Appointment_form h2 { font-size: clamp(28px, 8.2vw, 42px); }
+  .Appointment_fields { gap: 16px; margin: 28px 0; }
+  .Appointment_fields textarea { height: 80px; }
+  .Appointment_send { padding: 14px 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .Appointment::backdrop { animation: none; }
+}

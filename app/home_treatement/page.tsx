@@ -1,3 +1,4 @@
+import AppointmentButton from '../../components/AppointmentButton';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -55,16 +56,7 @@ export default function Page() {
                   Our home treatment covers assessment and safety, movement and rehabilitation, and daily living support for you and your family. Every visit is planned around your condition, your home and your recovery goals, with clear follow-up care.
                 </p>
               </div>
-              <a className="ButtonPrimary TextCenter_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                <div className="ButtonPrimary_wrapper">
-                  <div className="ButtonPrimary_label">
-                    <span>
-                      Book a home visit
-                    </span>
-                  </div>
-                  <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                </div>
-              </a>
+              <AppointmentButton className="TextCenter_button" label="Book a home visit" />
             </div>
           </div>
           <div className="Accordions" data-animation-out="next" style={{"--accordions-length":"3"} as React.CSSProperties}>
@@ -363,16 +355,7 @@ export default function Page() {
                   </li>
                 </ul>
               </div>
-              <a className="ButtonPrimary TextMedia_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                <div className="ButtonPrimary_wrapper">
-                  <div className="ButtonPrimary_label">
-                    <span>
-                      Book an assessment
-                    </span>
-                  </div>
-                  <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                </div>
-              </a>
+              <AppointmentButton className="TextMedia_button" label="Book an assessment" />
             </div>
             <figure className="TextMedia_media">
               <img className="Image" src="/images/care-plan.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A physiotherapist takes notes while discussing a home care plan with an older couple" />
@@ -409,16 +392,7 @@ export default function Page() {
                   </li>
                 </ul>
               </div>
-              <a className="ButtonPrimary TextMedia_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                <div className="ButtonPrimary_wrapper">
-                  <div className="ButtonPrimary_label">
-                    <span>
-                      Book a home visit
-                    </span>
-                  </div>
-                  <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                </div>
-              </a>
+              <AppointmentButton className="TextMedia_button" label="Book a home visit" />
             </div>
             <figure className="TextMedia_media">
               <img className="Image" src="/images/supportive-care.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A therapist gently holds an older patient’s hand" />
@@ -439,16 +413,7 @@ export default function Page() {
                   Complete Healthcare and Rehabilitation Center Pvt. Ltd. brings physiotherapy, rehabilitation, OPD consultation and lab support together in Kathmandu-16, Bypass, and brings the same care to your home when travelling is hard.
                 </p>
               </div>
-              <a className="ButtonPrimary TextCenter_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                <div className="ButtonPrimary_wrapper">
-                  <div className="ButtonPrimary_label">
-                    <span>
-                      Book a home visit
-                    </span>
-                  </div>
-                  <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                </div>
-              </a>
+              <AppointmentButton className="TextCenter_button" label="Book a home visit" />
             </div>
           </div>
           <ul className="BlockTextList_list">
@@ -501,16 +466,7 @@ export default function Page() {
                   From the first assessment to family training, our home visits in Kathmandu support elderly patients, stroke survivors and people recovering from surgery. Same-day appointments are available, open daily 8 AM to 7 PM.
                 </p>
               </div>
-              <a className="ButtonPrimary TextCenter_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                <div className="ButtonPrimary_wrapper">
-                  <div className="ButtonPrimary_label">
-                    <span>
-                      Book a home visit
-                    </span>
-                  </div>
-                  <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                </div>
-              </a>
+              <AppointmentButton className="TextCenter_button" label="Book a home visit" />
             </div>
           </div>
           <div className="Events">
@@ -529,16 +485,7 @@ export default function Page() {
                         A first visit to understand your condition, check mobility and home safety, and agree a personalised recovery plan with clear next steps for you and your family.
                       </p>
                     </div>
-                    <a className="ButtonPrimary EventItem_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                      <div className="ButtonPrimary_wrapper">
-                        <div className="ButtonPrimary_label">
-                          <span>
-                            Book this visit
-                          </span>
-                        </div>
-                        <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                      </div>
-                    </a>
+                    <AppointmentButton className="EventItem_button" label="Book this visit" />
                   </div>
                 </article>
               </li>
@@ -556,16 +503,7 @@ export default function Page() {
                         Consistent rehabilitation at home after a stroke, with range-of-motion exercises, balance and walking practice, and support to relearn daily movements in a familiar place.
                       </p>
                     </div>
-                    <a className="ButtonPrimary EventItem_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                      <div className="ButtonPrimary_wrapper">
-                        <div className="ButtonPrimary_label">
-                          <span>
-                            Book this visit
-                          </span>
-                        </div>
-                        <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                      </div>
-                    </a>
+                    <AppointmentButton className="EventItem_button" label="Book this visit" />
                   </div>
                 </article>
               </li>
@@ -583,16 +521,7 @@ export default function Page() {
                         Guided rehabilitation at home after orthopaedic surgery, helping manage swelling and stiffness while safely restoring movement, strength and confidence step by step.
                       </p>
                     </div>
-                    <a className="ButtonPrimary EventItem_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                      <div className="ButtonPrimary_wrapper">
-                        <div className="ButtonPrimary_label">
-                          <span>
-                            Book this visit
-                          </span>
-                        </div>
-                        <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                      </div>
-                    </a>
+                    <AppointmentButton className="EventItem_button" label="Book this visit" />
                   </div>
                 </article>
               </li>
@@ -610,16 +539,7 @@ export default function Page() {
                         Gentle strengthening, balance training and fall-risk assessment for elderly patients, supporting safer walking and more confident daily living at home.
                       </p>
                     </div>
-                    <a className="ButtonPrimary EventItem_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                      <div className="ButtonPrimary_wrapper">
-                        <div className="ButtonPrimary_label">
-                          <span>
-                            Book this visit
-                          </span>
-                        </div>
-                        <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                      </div>
-                    </a>
+                    <AppointmentButton className="EventItem_button" label="Book this visit" />
                   </div>
                 </article>
               </li>
@@ -637,16 +557,7 @@ export default function Page() {
                         Practical training for family members on safe transfers, assisted exercises and daily care, so you can support your loved one safely between physiotherapy visits.
                       </p>
                     </div>
-                    <a className="ButtonPrimary EventItem_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                      <div className="ButtonPrimary_wrapper">
-                        <div className="ButtonPrimary_label">
-                          <span>
-                            Book this visit
-                          </span>
-                        </div>
-                        <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                      </div>
-                    </a>
+                    <AppointmentButton className="EventItem_button" label="Book this visit" />
                   </div>
                 </article>
               </li>

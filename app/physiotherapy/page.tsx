@@ -1,3 +1,4 @@
+import AppointmentButton from '../../components/AppointmentButton';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -439,16 +440,7 @@ export default function Page() {
                     Hands-on muscle relief and relaxation therapy for stiffness, strain and stress. Massage supports your physiotherapy plan by easing tight muscles so movement work can progress.
                   </p>
                 </div>
-                <a className="ButtonPrimary DualCards_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                  <div className="ButtonPrimary_wrapper">
-                    <div className="ButtonPrimary_label">
-                      <span>
-                        Book appointment
-                      </span>
-                    </div>
-                    <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                  </div>
-                </a>
+                <AppointmentButton className="DualCards_button" />
               </div>
             </article>
             <article className="DualCards_item">
@@ -467,16 +459,7 @@ export default function Page() {
                     Focused treatment for muscle tension and trigger points. Dry needling releases tight knots, while cupping increases blood flow and helps tissue recover, relieving stubborn neck, shoulder and back tension.
                   </p>
                 </div>
-                <a className="ButtonPrimary DualCards_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                  <div className="ButtonPrimary_wrapper">
-                    <div className="ButtonPrimary_label">
-                      <span>
-                        Book appointment
-                      </span>
-                    </div>
-                    <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                  </div>
-                </a>
+                <AppointmentButton className="DualCards_button" />
               </div>
             </article>
           </div>

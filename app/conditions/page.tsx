@@ -1,3 +1,4 @@
+import AppointmentButton from '../../components/AppointmentButton';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -35,16 +36,7 @@ export default function Page() {
                   Whether you have back pain and sciatica, neck pain, knee pain, headaches, a sports injury or post-surgical stiffness, your plan starts with a hands-on assessment and practical next steps.
                 </p>
               </div>
-              <a className="ButtonPrimary TextCenter_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                <div className="ButtonPrimary_wrapper">
-                  <div className="ButtonPrimary_label">
-                    <span>
-                      Book appointment
-                    </span>
-                  </div>
-                  <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                </div>
-              </a>
+              <AppointmentButton className="TextCenter_button" />
             </div>
           </div>
         </section>
@@ -242,16 +234,7 @@ export default function Page() {
                   Posture and desk-work guidance
                 </p>
               </div>
-              <a className="ButtonPrimary TextMedia_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                <div className="ButtonPrimary_wrapper">
-                  <div className="ButtonPrimary_label">
-                    <span>
-                      Book appointment
-                    </span>
-                  </div>
-                  <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                </div>
-              </a>
+              <AppointmentButton className="TextMedia_button" />
             </div>
             <figure className="TextMedia_media">
               <img className="Image" src="/images/headache.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A woman rests her fingertips on her temple" />
@@ -271,16 +254,7 @@ export default function Page() {
                   Strengthening and home exercises
                 </p>
               </div>
-              <a className="ButtonPrimary TextMedia_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                <div className="ButtonPrimary_wrapper">
-                  <div className="ButtonPrimary_label">
-                    <span>
-                      Book appointment
-                    </span>
-                  </div>
-                  <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                </div>
-              </a>
+              <AppointmentButton className="TextMedia_button" />
             </div>
             <figure className="TextMedia_media">
               <img className="Image" src="/images/neck-pain.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A woman at a computer holds the back of her neck" />
@@ -300,16 +274,7 @@ export default function Page() {
                   Core stabilisation programme
                 </p>
               </div>
-              <a className="ButtonPrimary TextMedia_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                <div className="ButtonPrimary_wrapper">
-                  <div className="ButtonPrimary_label">
-                    <span>
-                      Book appointment
-                    </span>
-                  </div>
-                  <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                </div>
-              </a>
+              <AppointmentButton className="TextMedia_button" />
             </div>
             <figure className="TextMedia_media">
               <img className="Image" src="/images/back-assessment.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A physiotherapist checks a seated patient’s lower back" />
@@ -329,16 +294,7 @@ export default function Page() {
                   Movement rehabilitation plan
                 </p>
               </div>
-              <a className="ButtonPrimary TextMedia_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                <div className="ButtonPrimary_wrapper">
-                  <div className="ButtonPrimary_label">
-                    <span>
-                      Book appointment
-                    </span>
-                  </div>
-                  <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                </div>
-              </a>
+              <AppointmentButton className="TextMedia_button" />
             </div>
             <figure className="TextMedia_media">
               <img className="Image" src="/images/ankle-exam.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A therapist supports the heel while examining an ankle" />
@@ -360,16 +316,7 @@ export default function Page() {
                   Care includes home safety assessment, range-of-motion exercises, re-learning daily tasks like walking and dressing, and education for family members on safe transfers and assistance.
                 </p>
               </div>
-              <a className="ButtonPrimary TextMedia_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                <div className="ButtonPrimary_wrapper">
-                  <div className="ButtonPrimary_label">
-                    <span>
-                      Book home visit
-                    </span>
-                  </div>
-                  <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                </div>
-              </a>
+              <AppointmentButton className="TextMedia_button" label="Book home visit" />
             </div>
             <figure className="TextMedia_media">
               <img className="Image" src="/images/home-assessment.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A physiotherapist speaks with an older woman in her living room" />
@@ -414,16 +361,7 @@ export default function Page() {
                     Lead clinician at Complete Healthcare, supporting patients with practical physiotherapy, rehabilitation guidance, OPD consultation, home treatment planning, acupuncture, cupping, dry needling and follow-up care.
                   </p>
                 </div>
-                <a className="ButtonPrimary DualCards_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                  <div className="ButtonPrimary_wrapper">
-                    <div className="ButtonPrimary_label">
-                      <span>
-                        Book appointment
-                      </span>
-                    </div>
-                    <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                  </div>
-                </a>
+                <AppointmentButton className="DualCards_button" />
               </div>
             </article>
             <article className="DualCards_item">

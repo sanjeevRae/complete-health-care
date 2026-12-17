@@ -1,3 +1,4 @@
+import AppointmentButton from '../../components/AppointmentButton';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -54,16 +55,7 @@ export default function Page() {
                 A personalised rehabilitation session combining hands-on manual therapy, guided exercise and mobility work to ease pain, rebuild strength and restore confident movement in daily life.
               </p>
             </div>
-            <a className="ButtonPrimary BlockMediaCard_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-              <div className="ButtonPrimary_wrapper">
-                <div className="ButtonPrimary_label">
-                  <span>
-                    Book appointment
-                  </span>
-                </div>
-                <div className="ButtonPrimary_border" aria-hidden="true"></div>
-              </div>
-            </a>
+            <AppointmentButton className="BlockMediaCard_button" />
           </div>
         </section>
         <section className="BlockAccordions" data-layout-theme="dark" data-background="--color-black">
@@ -515,16 +507,7 @@ export default function Page() {
                   </div>
                 </div>
               </div>
-              <a className="ButtonPrimary TextMedia_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                <div className="ButtonPrimary_wrapper">
-                  <div className="ButtonPrimary_label">
-                    <span>
-                      Book appointment
-                    </span>
-                  </div>
-                  <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                </div>
-              </a>
+              <AppointmentButton className="TextMedia_button" />
             </div>
             <figure className="TextMedia_media">
               <img className="Image" src="/images/hand-exercise.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A therapist supports a patient’s wrist during a grip exercise with a small ball" />
@@ -599,16 +582,7 @@ export default function Page() {
                   </li>
                 </ul>
               </div>
-              <a className="ButtonPrimary TextMedia_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                <div className="ButtonPrimary_wrapper">
-                  <div className="ButtonPrimary_label">
-                    <span>
-                      Book appointment
-                    </span>
-                  </div>
-                  <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                </div>
-              </a>
+              <AppointmentButton className="TextMedia_button" />
             </div>
             <figure className="TextMedia_media">
               <img className="Image" src="/images/sports-injury.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A runner pauses on the track to check his knee" />
@@ -648,16 +622,7 @@ export default function Page() {
                     Assessment, manual therapy and guided exercise programmes built around your recovery goals, with clear follow-up at every step.
                   </p>
                 </div>
-                <a className="ButtonPrimary DualCards_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                  <div className="ButtonPrimary_wrapper">
-                    <div className="ButtonPrimary_label">
-                      <span>
-                        Book appointment
-                      </span>
-                    </div>
-                    <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                  </div>
-                </a>
+                <AppointmentButton className="DualCards_button" />
               </div>
             </article>
             <article className="DualCards_item">

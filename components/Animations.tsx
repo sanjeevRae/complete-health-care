@@ -158,7 +158,50 @@ export default function Animations() {
       }
     };
     q('.ButtonMenu').forEach((btn) => on(btn, 'click', () => setMenu(!menuOpen)));
-    on(window, 'keydown', ((e: KeyboardEvent) => { if (e.key === 'Escape' && menuOpen) setMenu(false); }) as EventListener);
+    const appointment = one<HTMLDialogElement>('#appointment-dialog');
+    on(window, 'keydown', ((e: KeyboardEvent) => {
+      if (e.key === 'Escape' && menuOpen && !appointment?.open) setMenu(false);
+    }) as EventListener);
+
+    /* ---------- Appointment panel ---------- */
+    if (appointment) {
+      const offscreen = () => window.matchMedia('(min-width: 768px)').matches
+        ? { xPercent: 100, yPercent: 0 }
+        : { xPercent: 0, yPercent: 100 };
+
+      const openPanel = () => {
+        lenis.stop();
+        appointment.classList.remove('is-closing');
+        appointment.showModal();
+        appointment.querySelector('.Appointment_panel')?.scrollTo(0, 0);
+        gsap.fromTo(appointment, offscreen(), {
+          xPercent: 0, yPercent: 0, duration: reduced ? 0 : 0.6, ease: 'power4.out',
+        });
+      };
+      const closePanel = () => {
+        if (appointment.classList.contains('is-closing')) return;
+        appointment.classList.add('is-closing');
+        gsap.to(appointment, {
+          ...offscreen(), duration: reduced ? 0 : 0.4, ease: 'power3.inOut', overwrite: true,
+          onComplete: () => appointment.close(),
+        });
+      };
+      q('[aria-controls="appointment-dialog"]').forEach(button => on(button, 'click', openPanel));
+      on(appointment, 'click', event => {
+        if (event.target === appointment || (event.target as Element).closest('.Appointment_close')) closePanel();
+      });
+      on(appointment, 'cancel', event => {
+        event.preventDefault();
+        closePanel();
+      });
+      on(appointment, 'close', () => {
+        if (!menuOpen) lenis.start();
+      });
+      cleanups.push(() => {
+        gsap.killTweensOf(appointment);
+        appointment.close();
+      });
+    }
 
     /* ---------- Page transitions ---------- */
     q<HTMLAnchorElement>('a[href^="/"]').forEach((a) => {

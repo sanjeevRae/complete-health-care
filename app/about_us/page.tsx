@@ -1,3 +1,4 @@
+import AppointmentButton from '../../components/AppointmentButton';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -88,16 +89,7 @@ export default function Page() {
                     We bring physiotherapy, wellness therapy, OPD consultation, home treatment and lab support together, so patients can move from pain to practical care without confusion. Every plan is guided with hands-on assessment and clear follow-up.
                   </p>
                 </div>
-                <a className="ButtonPrimary AccordionList_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noreferrer noopener">
-                  <div className="ButtonPrimary_wrapper">
-                    <div className="ButtonPrimary_label">
-                      <span>
-                        Book appointment
-                      </span>
-                    </div>
-                    <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                  </div>
-                </a>
+                <AppointmentButton className="AccordionList_button" />
                 <ul className="AccordionList_list">
                   <li className="AccordionList_item">
                     <article className="AccordionItem">
@@ -319,16 +311,7 @@ export default function Page() {
                   Starting care is simple. Book a visit, meet Sudeep Dhital for a hands-on assessment, and leave with a clear recovery plan and practical next steps.
                 </p>
               </div>
-              <a className="ButtonPrimary TextCenter_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noreferrer noopener">
-                <div className="ButtonPrimary_wrapper">
-                  <div className="ButtonPrimary_label">
-                    <span>
-                      Book appointment
-                    </span>
-                  </div>
-                  <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                </div>
-              </a>
+              <AppointmentButton className="TextCenter_button" />
             </div>
           </div>
           <ul className="BlockTextList_list">

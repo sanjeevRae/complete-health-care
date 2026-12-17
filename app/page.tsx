@@ -1,3 +1,4 @@
+import AppointmentButton from '../components/AppointmentButton';
 import type { Metadata } from 'next';
 import Conditions from '../components/Conditions';
 
@@ -44,11 +45,7 @@ export default function Page() {
               </button>
               <ul className="HeaderCta">
                 <li className="HeaderCta_item">
-                  <a className="HeaderCta_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                    <span>
-                      Book appointment
-                    </span>
-                  </a>
+                  <AppointmentButton header />
                 </li>
               </ul>
             </div>
@@ -109,16 +106,7 @@ export default function Page() {
                     Physiotherapy, massage and steam therapy, cupping, dry needling and acupuncture, with OPD consultation and lab support under one roof.
                   </p>
                 </div>
-                <a className="ButtonPrimary DualCards_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
-                  <div className="ButtonPrimary_wrapper">
-                    <div className="ButtonPrimary_label">
-                      <span>
-                        Book appointment
-                      </span>
-                    </div>
-                    <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                  </div>
-                </a>
+                <AppointmentButton className="DualCards_button" />
               </div>
             </article>
             <article className="DualCards_item">
@@ -137,16 +125,7 @@ export default function Page() {
                     Home treatment for elderly patients, stroke survivors and post-surgery recovery, with guided exercises, fall-risk assessment and family education.
                   </p>
                 </div>
-                <a className="ButtonPrimary DualCards_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20ask%20about%20home%20treatment." target="_blank" rel="noreferrer noopener">
-                  <div className="ButtonPrimary_wrapper">
-                    <div className="ButtonPrimary_label">
-                      <span>
-                        Book appointment
-                      </span>
-                    </div>
-                    <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                  </div>
-                </a>
+                <AppointmentButton className="DualCards_button" />
               </div>
             </article>
           </div>
