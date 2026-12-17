@@ -5,6 +5,7 @@ import { usePathname, useRouter } from 'next/navigation';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
+import { setupConditionScroll } from './conditionScroll';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -301,72 +302,8 @@ export default function Animations() {
       });
     });
 
-    /* ---------- Services beam ---------- */
-    q('.BlockServices').forEach((section) => {
-      const items = q('.BlockServices_item', section);
-      items.forEach((item) => {
-        const wrap = one('.BlockServices_item-wrapper', item);
-        if (!wrap) return;
-        const el = item as HTMLElement;
-        const top = () => (section as HTMLElement).offsetTop + el.offsetTop;
-        gsap.timeline({
-          scrollTrigger: {
-            start: () => top() - window.innerHeight * 0.35,
-            end: () => top() + window.innerHeight * 1.06,
-            scrub: 0.6,
-          },
-        })
-          .fromTo(wrap, { opacity: 0, y: 90 }, { opacity: 1, y: 0, duration: 0.31, ease: 'power1.out' })
-          .to(wrap, { opacity: 1, duration: 0.38 })
-          .to(wrap, { opacity: 0, y: -90, duration: 0.31, ease: 'power1.in' });
-      });
-      const path = one<SVGPathElement>('.BlockServices_svgPath', section);
-      const svg = one<SVGSVGElement>('.BlockServices_svg', section);
-      const glow = one('.BlockServices_glow', section);
-      const buildPath = () => {
-        if (!path || !svg) return;
-        const sec = section.getBoundingClientRect();
-        const W = section.clientWidth, H = section.clientHeight;
-        svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
-        const pts: Array<[number, number]> = [[W / 2, -40]];
-        items.forEach((item, i) => {
-          const wrap = one('.BlockServices_item-wrapper', item);
-          if (!wrap) return;
-          const r = wrap.getBoundingClientRect();
-          const y = r.top - sec.top + r.height / 2;
-          const x = W < 768 ? W / 2 : i % 2 === 0 ? r.left - sec.left - 90 : r.right - sec.left + 90;
-          pts.push([x, y]);
-        });
-        pts.push([W / 2, H + 40]);
-        let d = `M ${pts[0][0]} ${pts[0][1]}`;
-        for (let i = 1; i < pts.length; i++) {
-          const [x0, y0] = pts[i - 1]; const [x1, y1] = pts[i];
-          const my = (y0 + y1) / 2;
-          d += ` C ${x0} ${my}, ${x1} ${my}, ${x1} ${y1}`;
-        }
-        path.setAttribute('d', d);
-        const len = path.getTotalLength();
-        path.style.strokeDasharray = `${len}`;
-        gsap.fromTo(path, { strokeDashoffset: len }, {
-          strokeDashoffset: 0, ease: 'none',
-          scrollTrigger: { trigger: section, start: 'top 75%', end: 'bottom 90%', scrub: 0.6 },
-        });
-        if (glow) {
-          const proxy = { p: 0 };
-          gsap.to(proxy, {
-            p: 1, ease: 'none',
-            scrollTrigger: { trigger: section, start: 'top 75%', end: 'bottom 90%', scrub: 0.6 },
-            onUpdate: () => {
-              const pt = path.getPointAtLength(len * proxy.p);
-              glow.style.left = `${pt.x - 40}px`;
-              glow.style.top = `${pt.y - 40}px`;
-            },
-          });
-        }
-      };
-      buildPath();
-      on(window, 'resize', buildPath);
-    });
+    const services = one('.BlockServices');
+    if (services) cleanups.push(setupConditionScroll(services, lenis));
 
     /* ---------- TextSteps ---------- */
     q('.BlockTextSteps_item').forEach((item) => {
