@@ -1,14 +1,16 @@
 'use client';
 
-import { useEffect, useRef } from 'react';
+import { useEffect, useLayoutEffect, useRef } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
 import { setupConditionScroll } from './conditionScroll';
 
 gsap.registerPlugin(ScrollTrigger);
+
+let previousLocale: string | undefined;
 
 const q = <T extends Element = HTMLElement>(s: string, r: ParentNode = document) =>
   Array.from(r.querySelectorAll<T>(s));
@@ -18,8 +20,49 @@ const one = <T extends Element = HTMLElement>(s: string, r: ParentNode = documen
 export default function Animations() {
   const pathname = usePathname();
   const router = useRouter();
+  const locale = useLocale();
   const firstLoad = useRef(true);
   const t = useTranslations('common');
+
+  useLayoutEffect(() => {
+    const languageChanged = previousLocale !== undefined && previousLocale !== locale;
+    previousLocale = locale;
+    const playFirstIntro = firstLoad.current;
+    firstLoad.current = false;
+
+    const loaderBg = one('.Loader_background');
+    if (languageChanged) {
+      // The localized route remounts the loader. Hide it before the browser paints.
+      if (loaderBg) gsap.set(loaderBg, { opacity: 0 });
+      return;
+    }
+
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const intro = gsap.context(() => {
+      const loaderProgress = one('.Loader_progress');
+      const loaderBar = loaderProgress?.querySelector('div');
+      if (playFirstIntro) {
+        const tl = gsap.timeline();
+        if (loaderProgress && loaderBar) {
+          tl.set(loaderProgress, { opacity: 1 })
+            .fromTo(loaderBar, { scaleX: 0 }, { scaleX: 1, duration: reduced ? 0.1 : 0.9, ease: 'power2.inOut' })
+            .to(loaderProgress, { opacity: 0, duration: 0.3 }, '-=0.1');
+        }
+        if (loaderBg) tl.to(loaderBg, { opacity: 0, duration: reduced ? 0.1 : 0.9, ease: 'power2.inOut' }, '-=0.35');
+        const heroTitle = one('.BlockHero_title');
+        if (heroTitle) tl.from(heroTitle, { y: 60, opacity: 0, duration: 1.1, ease: 'power3.out' }, '-=0.55');
+        const welcomeImg = one('.BlockWelcome_image');
+        if (welcomeImg) tl.fromTo(welcomeImg, { scale: reduced ? 1 : 1.28 }, { scale: 1, duration: reduced ? 0.1 : 2.4, ease: 'power3.out' }, '-=0.75');
+        const welcomeHead = one('.BlockWelcome_head');
+        if (welcomeHead) tl.from(welcomeHead, { opacity: 0, duration: 1.2, ease: 'power2.out' }, '-=0.6');
+      } else {
+        if (loaderBg) gsap.to(loaderBg, { opacity: 0, duration: 0.7, ease: 'power2.inOut', delay: 0.05 });
+        const heroTitle = one('.BlockHero_title');
+        if (heroTitle) gsap.from(heroTitle, { y: 60, opacity: 0, duration: 1, ease: 'power3.out', delay: 0.25 });
+      }
+    });
+    return () => intro.kill();
+  }, [locale, pathname]);
 
   useEffect(() => {
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -47,30 +90,7 @@ export default function Animations() {
       else a.removeAttribute('aria-current');
     });
 
-    /* ---------- Loader / intro ---------- */
     const loaderBg = one('.Loader_background');
-    const loaderProgress = one('.Loader_progress');
-    const loaderBar = loaderProgress?.querySelector('div');
-    if (firstLoad.current) {
-      firstLoad.current = false;
-      const tl = gsap.timeline();
-      if (loaderProgress && loaderBar) {
-        tl.set(loaderProgress, { opacity: 1 })
-          .fromTo(loaderBar, { scaleX: 0 }, { scaleX: 1, duration: reduced ? 0.1 : 0.9, ease: 'power2.inOut' })
-          .to(loaderProgress, { opacity: 0, duration: 0.3 }, '-=0.1');
-      }
-      if (loaderBg) tl.to(loaderBg, { opacity: 0, duration: reduced ? 0.1 : 0.9, ease: 'power2.inOut' }, '-=0.35');
-      const heroTitle = one('.BlockHero_title');
-      if (heroTitle) tl.from(heroTitle, { y: 60, opacity: 0, duration: 1.1, ease: 'power3.out' }, '-=0.55');
-      const welcomeImg = one('.BlockWelcome_image');
-      if (welcomeImg) tl.fromTo(welcomeImg, { scale: reduced ? 1 : 1.28 }, { scale: 1, duration: reduced ? 0.1 : 2.4, ease: 'power3.out' }, '-=0.75');
-      const welcomeHead = one('.BlockWelcome_head');
-      if (welcomeHead) tl.from(welcomeHead, { opacity: 0, duration: 1.2, ease: 'power2.out' }, '-=0.6');
-    } else {
-      if (loaderBg) gsap.to(loaderBg, { opacity: 0, duration: 0.7, ease: 'power2.inOut', delay: 0.05 });
-      const heroTitle = one('.BlockHero_title');
-      if (heroTitle) gsap.from(heroTitle, { y: 60, opacity: 0, duration: 1, ease: 'power3.out', delay: 0.25 });
-    }
 
     /* ---------- Header theme + welcome header handoff ---------- */
     const header = one('.Header');
