@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
+import { useTranslations } from 'next-intl';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
@@ -18,6 +19,7 @@ export default function Animations() {
   const pathname = usePathname();
   const router = useRouter();
   const firstLoad = useRef(true);
+  const t = useTranslations('common');
 
   useEffect(() => {
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -76,18 +78,18 @@ export default function Animations() {
     const welcome = one('.BlockWelcome');
     const setHeaderColor = (c: string) => headerWrapper?.setAttribute('data-color', c);
     if (header && !welcome) {
-      gsap.set(header, { opacity: 1, clearProps: 'pointerEvents' });
+      gsap.set(header, { autoAlpha: 1, clearProps: 'pointerEvents' });
       header.style.pointerEvents = '';
     }
     if (welcome && header) {
-      gsap.set(header, { opacity: 0, pointerEvents: 'none' });
+      gsap.set(header, { autoAlpha: 0, pointerEvents: 'none' });
       ScrollTrigger.create({
         trigger: welcome,
         start: 'top top',
         end: '+=200%',
         onUpdate: (self) => {
           const show = self.progress > 0.8;
-          gsap.to(header, { opacity: show ? 1 : 0, duration: 0.4, overwrite: 'auto' });
+          gsap.to(header, { autoAlpha: show ? 1 : 0, duration: 0.4, overwrite: 'auto' });
           header.style.pointerEvents = show ? '' : 'none';
           if (show) setHeaderColor('black');
         },
@@ -125,7 +127,7 @@ export default function Animations() {
           gsap.to(label, {
             yPercent: -120, duration: 0.35, ease: 'power2.in',
             onComplete: () => {
-              label.textContent = open ? 'Close' : 'Menu';
+              label.textContent = open ? t('close_menu') : t('menu');
               gsap.fromTo(label, { yPercent: 120 }, { yPercent: 0, duration: 0.45, ease: 'power3.out' });
             },
           });
@@ -137,7 +139,7 @@ export default function Animations() {
         menu.classList.add('is-open');
         lenis.stop();
         setHeaderColor('white');
-        if (header) gsap.to(header, { opacity: 1, duration: 0.3 });
+        if (header) gsap.to(header, { autoAlpha: 1, duration: 0.3 });
         gsap.fromTo(menuBg, { opacity: 0 }, { opacity: 1, duration: 0.7, ease: 'power2.inOut' });
         gsap.fromTo('.Navigation_item', { y: 50, opacity: 0 },
           { y: 0, opacity: 1, duration: 0.9, stagger: 0.06, delay: 0.25, ease: 'power3.out', clearProps: 'transform' });
@@ -153,7 +155,7 @@ export default function Animations() {
         });
         if (active && !welcome) setHeaderColor(active.dataset.layoutTheme === 'dark' ? 'white' : 'black');
         if (welcome && window.scrollY < window.innerHeight) {
-          gsap.to(header, { opacity: 0, duration: 0.3 });
+          gsap.to(header, { autoAlpha: 0, duration: 0.3 });
         }
       }
     };
@@ -655,7 +657,7 @@ export default function Animations() {
           out.className = 'wpcf7-response-output';
           form.appendChild(out);
         }
-        out.textContent = 'Thank you for your message. It has been sent.';
+        out.textContent = t('contact_confirmation');
         form.reset();
       });
     });
@@ -670,7 +672,7 @@ export default function Animations() {
       lenis.destroy();
       document.body.classList.remove('menu-open');
     };
-  }, [pathname, router]);
+  }, [pathname, router, t]);
 
   return null;
 }

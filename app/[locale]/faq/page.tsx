@@ -1,11 +1,16 @@
+import { getTranslations } from 'next-intl/server';
+import { resolveLocale, type LocalizedRoute } from '@/i18n/locale';
 import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
-  title: "Frequently Asked Questions | Complete Healthcare",
-  description: "Answers about booking, first visits, physiotherapy, home treatment, conditions treated, hours and location at Complete Healthcare, Kathmandu-16, Bypass.",
-};
+export async function generateMetadata({ params }: LocalizedRoute): Promise<Metadata> {
+  const locale = await resolveLocale(params);
+  const t = await getTranslations({ locale, namespace: 'faq' });
+  return { title: t('meta_title'), description: t('meta_description') };
+}
 
-export default function Page() {
+export default async function Page({ params }: LocalizedRoute) {
+  const locale = await resolveLocale(params);
+  const t = await getTranslations({ locale, namespace: 'faq' });
   return (
     <>
       <div className="PageFaq">
@@ -13,18 +18,18 @@ export default function Page() {
           <div className="BlockHero_wrapper">
             <div className="BlockHero_content">
               <h1 className="BlockHero_title">
-                All FAQs
+                {t("all_faqs")}
               </h1>
             </div>
             <figure className="BlockHero_background" style={{"--media-opacity":"0.9"} as React.CSSProperties}>
-              <img className="Image" src="/images/spine-consultation.webp" loading="eager" decoding="async" fetchPriority="high" width={1173} height={665} draggable={false} alt="A clinician uses a model of the spine to explain the lower back to a patient" />
+              <img className="Image" src="/images/spine-consultation.webp" loading="eager" decoding="async" fetchPriority="high" width={1173} height={665} draggable={false} alt={t("a_clinician_uses_a_model_of")} />
             </figure>
           </div>
         </section>
         <section className="BlockFaq" data-layout-theme="dark" data-background="--color-black">
           <div className="BlockFaq_wrapper">
             <h2 className="BlockFaq_title">
-              Booking and First Visit
+              {t("booking_and_first_visit")}
             </h2>
             <ul className="FaqList">
               <li className="FaqList_item">
@@ -33,7 +38,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1655769965" aria-controls="faq-section-1655769965" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          How do I book an appointment?
+                          {t("how_do_i_book_an_appointment")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -44,7 +49,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1655769965" aria-labelledby="faq-1655769965" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        You can book by phone or WhatsApp on +977-9849762189, or send an appointment request through this website. The clinic team will contact you to confirm the next available visit. <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">Book on WhatsApp</a>.
+                        {t.rich("you_can_book_by_phone_or", { link1: chunks => <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">{chunks}</a> })}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -62,7 +67,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-231397200" aria-controls="faq-section-231397200" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Can I get a same-day appointment?
+                          {t("can_i_get_a_same_day")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -73,7 +78,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-231397200" aria-labelledby="faq-231397200" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Same-day appointments are available when the schedule allows. Call or message the clinic early in the day and we will do our best to fit you in.
+                        {t("same_day_appointments_are_available_when")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -91,7 +96,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1803071834" aria-controls="faq-section-1803071834" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Do I need a referral to see the physiotherapist?
+                          {t("do_i_need_a_referral_to")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -102,7 +107,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1803071834" aria-labelledby="faq-1803071834" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        No referral is needed. You can book directly for physiotherapy or an OPD consultation, and our lead clinician Sudeep Dhital will assess your condition and plan your care.
+                        {t("no_referral_is_needed_you_can")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -120,7 +125,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-369528590" aria-controls="faq-section-369528590" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What happens at my first visit?
+                          {t("what_happens_at_my_first_visit")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -131,7 +136,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-369528590" aria-labelledby="faq-369528590" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Your first visit starts with a hands-on assessment of your pain, movement, strength and daily activities. We then explain the likely cause, agree clear recovery goals with you, and begin treatment with a practical plan and follow-up guidance.
+                        {t("your_first_visit_starts_with_a")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -149,7 +154,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-2022642932" aria-controls="faq-section-2022642932" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What should I bring to my appointment?
+                          {t("what_should_i_bring_to_my")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -160,7 +165,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-2022642932" aria-labelledby="faq-2022642932" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Bring any recent medical reports, scans, prescriptions or discharge summaries you have, along with a list of medicines you take. Wear comfortable clothing that lets the treatment area move freely.
+                        {t("bring_any_recent_medical_reports_scans")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -178,7 +183,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-280598157" aria-controls="faq-section-280598157" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          How long is a treatment session?
+                          {t("how_long_is_a_treatment_session")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -189,7 +194,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-280598157" aria-labelledby="faq-280598157" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Session length depends on your condition and treatment plan. The clinic will confirm the expected duration when your appointment is booked, and adjust it as your recovery progresses.
+                        {t("session_length_depends_on_your_condition")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -207,7 +212,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1084893136" aria-controls="faq-section-1084893136" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What if I need to reschedule or cancel?
+                          {t("what_if_i_need_to_reschedule")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -218,7 +223,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1084893136" aria-labelledby="faq-1084893136" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Please call or message +977-9849762189 as early as you can. We will move your visit to another suitable time and offer your slot to another patient who needs care.
+                        {t("please_call_or_message_977_9849762189")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -236,7 +241,7 @@ export default function Page() {
         <section className="BlockFaq" data-layout-theme="dark" data-background="--color-black">
           <div className="BlockFaq_wrapper">
             <h2 className="BlockFaq_title">
-              Treatments
+              {t("treatments")}
             </h2>
             <ul className="FaqList">
               <li className="FaqList_item">
@@ -245,7 +250,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1255414961" aria-controls="faq-section-1255414961" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What treatments does Complete Healthcare offer?
+                          {t("what_treatments_does_complete_healthcare_offer")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -256,7 +261,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1255414961" aria-labelledby="faq-1255414961" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        We offer Physiotherapy, Massage Therapy, Steam Therapy, Home Treatment, Cupping and Dry Needling, Acupuncture, OPD Consultation and Lab support, combined into one practical recovery plan.
+                        {t("we_offer_physiotherapy_massage_therapy_steam")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -274,7 +279,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-758894596" aria-controls="faq-section-758894596" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What is physiotherapy treatment like?
+                          {t("what_is_physiotherapy_treatment_like")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -285,7 +290,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-758894596" aria-labelledby="faq-758894596" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Physiotherapy combines hands-on manual therapy, guided exercise, strengthening and mobility work. Treatment is focused on reducing pain, restoring movement and rebuilding the strength you need for daily life.
+                        {t("physiotherapy_combines_hands_on_manual_therapy")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -303,7 +308,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-977583768" aria-controls="faq-section-977583768" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What is cupping and dry needling?
+                          {t("what_is_cupping_and_dry_needling")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -314,7 +319,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-977583768" aria-labelledby="faq-977583768" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Dry needling uses fine, sterile needles at tight muscle trigger points to release tension. Cupping uses gentle suction to improve blood flow and ease stiff, knotted muscles. Both are used when they suit your condition.
+                        {t("dry_needling_uses_fine_sterile_needles")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -332,7 +337,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1804950551" aria-controls="faq-section-1804950551" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          How does acupuncture help?
+                          {t("how_does_acupuncture_help")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -343,7 +348,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1804950551" aria-labelledby="faq-1804950551" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Acupuncture is needle-based care used for pain relief, balance and therapeutic support. It can be combined with physiotherapy when it fits your treatment plan.
+                        {t("acupuncture_is_needle_based_care_used")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -361,7 +366,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-2128901251" aria-controls="faq-section-2128901251" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What are massage therapy and steam therapy for?
+                          {t("what_are_massage_therapy_and_steam")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -372,7 +377,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-2128901251" aria-labelledby="faq-2128901251" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Massage therapy gives hands-on relief for stiffness, strain and stress. Steam therapy uses warmth to ease tension and promote comfort. They often support a wider physiotherapy programme.
+                        {t("massage_therapy_gives_hands_on_relief")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -390,7 +395,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-2018025947" aria-controls="faq-section-2018025947" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What is an OPD consultation?
+                          {t("what_is_an_opd_consultation")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -401,7 +406,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-2018025947" aria-labelledby="faq-2018025947" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        An OPD consultation is a clinical visit to assess your symptoms, check movement and strength, and plan treatment and follow-up. It is the right first step if you are unsure which treatment you need.
+                        {t("an_opd_consultation_is_a_clinical")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -419,7 +424,7 @@ export default function Page() {
         <section className="BlockFaq" data-layout-theme="dark" data-background="--color-black">
           <div className="BlockFaq_wrapper">
             <h2 className="BlockFaq_title">
-              Conditions We Help
+              {t("conditions_we_help")}
             </h2>
             <ul className="FaqList">
               <li className="FaqList_item">
@@ -428,7 +433,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1052026609" aria-controls="faq-section-1052026609" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Can you help with back pain and sciatica?
+                          {t("can_you_help_with_back_pain")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -439,7 +444,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1052026609" aria-labelledby="faq-1052026609" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. Back pain and sciatica are among the most common problems we treat, with decompression exercises, core strengthening, manual therapy and posture guidance for work, travel and daily lifting.
+                        {t("yes_back_pain_and_sciatica_are")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -457,7 +462,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-2072369068" aria-controls="faq-section-2072369068" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Can you help with neck pain and headaches?
+                          {t("can_you_help_with_neck_pain")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -468,7 +473,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-2072369068" aria-labelledby="faq-2072369068" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. We treat neck stiffness, shoulder and upper back tension, tension headaches, migraines and cervical strain with hands-on therapy, movement correction and strengthening.
+                        {t("yes_we_treat_neck_stiffness_shoulder")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -486,7 +491,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-860689404" aria-controls="faq-section-860689404" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Do you treat sports injuries?
+                          {t("do_you_treat_sports_injuries")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -497,7 +502,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-860689404" aria-labelledby="faq-860689404" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. We support sports injury recovery, including sprains, strains, arm and leg pain, mobility work and graded strengthening so you can return to activity safely.
+                        {t("yes_we_support_sports_injury_recovery")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -515,7 +520,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1810290672" aria-controls="faq-section-1810290672" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Can you help with knee pain?
+                          {t("can_you_help_with_knee_pain")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -526,7 +531,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1810290672" aria-labelledby="faq-1810290672" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. Knee pain, leg weakness and movement problems are treated with assessment, strengthening, mobility rehabilitation and practical advice for stairs, walking and daily tasks.
+                        {t("yes_knee_pain_leg_weakness_and")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -544,7 +549,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-313988036" aria-controls="faq-section-313988036" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Do you treat feet and ankle pain?
+                          {t("do_you_treat_feet_and_ankle")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -555,7 +560,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-313988036" aria-labelledby="faq-313988036" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. We help with foot pain, ankle strain, walking discomfort and balance support, using hands-on treatment and progressive exercise.
+                        {t("yes_we_help_with_foot_pain")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -573,7 +578,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-334144330" aria-controls="faq-section-334144330" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          I have pain after surgery. Can physiotherapy help?
+                          {t("i_have_pain_after_surgery_can")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -584,7 +589,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-334144330" aria-labelledby="faq-334144330" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. Post-surgical rehabilitation restores movement, strength and range of motion after procedures such as ligament reconstruction or joint replacement. We follow your surgeon's guidance and progress exercises safely.
+                        {t("yes_post_surgical_rehabilitation_restores_movement")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -602,7 +607,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1518899513" aria-controls="faq-section-1518899513" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          When should I seek urgent medical care instead?
+                          {t("when_should_i_seek_urgent_medical")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -613,7 +618,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1518899513" aria-labelledby="faq-1518899513" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        This clinic is not an emergency service. For sudden weakness, loss of bladder or bowel control, severe trauma, chest pain or other urgent symptoms, go to the nearest emergency department straight away.
+                        {t("this_clinic_is_not_an_emergency")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -631,7 +636,7 @@ export default function Page() {
         <section className="BlockFaq" data-layout-theme="dark" data-background="--color-black">
           <div className="BlockFaq_wrapper">
             <h2 className="BlockFaq_title">
-              Home Treatment and Recovery
+              {t("home_treatment_and_recovery")}
             </h2>
             <ul className="FaqList">
               <li className="FaqList_item">
@@ -640,7 +645,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-2073339452" aria-controls="faq-section-2073339452" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Do you offer treatment at home?
+                          {t("do_you_offer_treatment_at_home")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -651,7 +656,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-2073339452" aria-labelledby="faq-2073339452" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. Home Treatment is available for patients who find travel difficult, including elderly patients, stroke survivors and people recovering from major surgery. Call +977-9849762189 to arrange a visit.
+                        {t("yes_home_treatment_is_available_for")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -669,7 +674,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1357426941" aria-controls="faq-section-1357426941" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Who is home treatment suitable for?
+                          {t("who_is_home_treatment_suitable_for")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -680,7 +685,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1357426941" aria-labelledby="faq-1357426941" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Home treatment suits elderly patients, stroke survivors, post-surgical patients and anyone with limited mobility. The therapist brings the needed equipment and also advises on home safety.
+                        {t("home_treatment_suits_elderly_patients_stroke")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -698,7 +703,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-299826100" aria-controls="faq-section-299826100" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Can you support stroke recovery at home?
+                          {t("can_you_support_stroke_recovery_at")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -709,7 +714,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-299826100" aria-labelledby="faq-299826100" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. Home-based rehabilitation after stroke focuses on range-of-motion exercises, rebuilding strength and balance, and re-learning daily tasks such as walking, sitting and dressing, with family guidance included.
+                        {t("yes_home_based_rehabilitation_after_stroke")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -727,7 +732,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-2019122043" aria-controls="faq-section-2019122043" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Will my family be involved in home treatment?
+                          {t("will_my_family_be_involved_in")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -738,7 +743,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-2019122043" aria-labelledby="faq-2019122043" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. We teach family members safe transfers, assistance techniques and simple exercises, so recovery continues between visits and everyone feels confident helping.
+                        {t("yes_we_teach_family_members_safe")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -756,7 +761,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1310766752" aria-controls="faq-section-1310766752" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          How many sessions will I need?
+                          {t("how_many_sessions_will_i_need")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -767,7 +772,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1310766752" aria-labelledby="faq-1310766752" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        It depends on your condition, how long you have had it and how you respond to treatment. After assessment we explain the expected plan and review progress at each follow-up, adjusting as you improve.
+                        {t("it_depends_on_your_condition_how")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -785,7 +790,7 @@ export default function Page() {
         <section className="BlockFaq" data-layout-theme="dark" data-background="--color-black">
           <div className="BlockFaq_wrapper">
             <h2 className="BlockFaq_title">
-              Clinic Information
+              {t("clinic_information")}
             </h2>
             <ul className="FaqList">
               <li className="FaqList_item">
@@ -794,7 +799,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1755630254" aria-controls="faq-section-1755630254" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Where is Complete Healthcare located?
+                          {t("where_is_complete_healthcare_located")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -805,7 +810,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1755630254" aria-labelledby="faq-1755630254" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        We are at Kathmandu-16, Bypass, Kathmandu, Nepal. Call +977-9849762189 if you need directions, and we will guide you to the clinic.
+                        {t("we_are_at_kathmandu_16_bypass")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -823,7 +828,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-117528133" aria-controls="faq-section-117528133" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What are the clinic opening hours?
+                          {t("what_are_the_clinic_opening_hours")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -834,7 +839,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-117528133" aria-labelledby="faq-117528133" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        The clinic is open daily from 8 AM to 7 PM, including weekends, with same-day appointments when the schedule allows.
+                        {t("the_clinic_is_open_daily_from")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -852,7 +857,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-240114525" aria-controls="faq-section-240114525" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Who will treat me?
+                          {t("who_will_treat_me")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -863,7 +868,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-240114525" aria-labelledby="faq-240114525" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Care is led by our lead clinician Sudeep Dhital, who guides assessment, treatment planning and follow-up for physiotherapy and rehabilitation patients.
+                        {t("care_is_led_by_our_lead")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -881,7 +886,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1406596079" aria-controls="faq-section-1406596079" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          How much does treatment cost?
+                          {t("how_much_does_treatment_cost")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -892,7 +897,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1406596079" aria-labelledby="faq-1406596079" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Cost depends on the treatment and plan you need, so please ask the clinic for current charges. Call or WhatsApp +977-9849762189 and we will explain the options clearly before you book.
+                        {t("cost_depends_on_the_treatment_and")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -910,7 +915,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-2020473300" aria-controls="faq-section-2020473300" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Do you provide lab support?
+                          {t("do_you_provide_lab_support")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -921,7 +926,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-2020473300" aria-labelledby="faq-2020473300" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. Lab support is available to help patients move from consultation to care with confidence. Ask the clinic which tests can be arranged for your condition.
+                        {t("yes_lab_support_is_available_to")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -939,7 +944,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-699847390" aria-controls="faq-section-699847390" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Can children and elderly patients be treated?
+                          {t("can_children_and_elderly_patients_be")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -950,7 +955,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-699847390" aria-labelledby="faq-699847390" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. We treat patients across age groups, including elderly patients at the clinic or at home. For children, a parent or guardian should attend the visit.
+                        {t("yes_we_treat_patients_across_age")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -968,7 +973,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1958849728" aria-controls="faq-section-1958849728" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What should I wear for treatment?
+                          {t("what_should_i_wear_for_treatment")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -979,7 +984,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1958849728" aria-labelledby="faq-1958849728" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Wear loose, comfortable clothing that allows the painful area to be assessed and treated easily. For knee or ankle treatment, shorts or trousers that roll up are helpful.
+                        {t("wear_loose_comfortable_clothing_that_allows")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -997,7 +1002,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1683332932" aria-controls="faq-section-1683332932" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          How do I contact the clinic?
+                          {t("how_do_i_contact_the_clinic")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -1008,7 +1013,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1683332932" aria-labelledby="faq-1683332932" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Call or WhatsApp +977-9849762189, or email completehealthcare20@gmail.com. We are open daily from 8 AM to 7 PM at Kathmandu-16, Bypass, Kathmandu. <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">Book on WhatsApp</a>.
+                        {t.rich("call_or_whatsapp_977_9849762189_or", { link1: chunks => <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">{chunks}</a> })}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">

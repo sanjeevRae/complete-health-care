@@ -547,3 +547,60 @@ section.BlockAccordions[data-layout-theme="light"] .AccordionList{background:var
 .AccordionList_list{will-change:transform}
 
 @media(max-width:767px){.FooterInformation_block:nth-child(2){order:-1}}
+
+/* Language switch */
+html[lang="ne"] {
+  --font-primary: "Noto Sans Devanagari Variable", sans-serif;
+  --font-secondary: "Noto Sans Devanagari Variable", sans-serif;
+}
+.HeaderActions {
+  display: flex;
+  grid-column: 5/11;
+  grid-row: 1;
+  align-items: center;
+  justify-self: end;
+  gap: clamp(12px, 1.4vw, 24px);
+}
+.LanguageSwitch {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  pointer-events: auto;
+  font-family: "Lettera Text LL", sans-serif;
+  font-size: clamp(12px, .92vw, 16px);
+}
+.LanguageSwitch_option {
+  position: relative;
+  min-height: 44px;
+  padding-inline: 7px;
+  opacity: .75;
+}
+.LanguageSwitch_option-separated::before {
+  position: absolute;
+  inset-inline-start: 0;
+  top: 34%;
+  bottom: 34%;
+  width: 1px;
+  background: currentColor;
+  content: "";
+}
+.LanguageSwitch_option:is([aria-pressed="true"], :hover, :focus-visible) {
+  opacity: 1;
+}
+.LanguageSwitch_option[aria-pressed="true"] {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 767px) {
+  .Header .ButtonMenu,
+  .BlockWelcome_head .ButtonMenu {
+    grid-column: 11/-1;
+    grid-row: 1;
+  }
+}
+@media (min-width: 768px) {
+  .HeaderActions { grid-column: 8/-1; }
+}
+html[lang="ne"] .BlockWelcome_line {
+  white-space: normal;
+}

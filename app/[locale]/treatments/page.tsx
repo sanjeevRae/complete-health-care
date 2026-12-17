@@ -1,12 +1,18 @@
-import AppointmentButton from '../../components/AppointmentButton';
+import { getTranslations } from 'next-intl/server';
+import { resolveLocale, type LocalizedRoute } from '@/i18n/locale';
+import { getPathname } from '@/i18n/navigation';
+import AppointmentButton from '@/components/AppointmentButton';
 import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
-  title: "Treatments | Complete Healthcare Kathmandu",
-  description: "Physiotherapy, massage and steam therapy, cupping, dry needling, acupuncture, OPD consultation, lab support and home treatment at Complete Healthcare, Kathmandu-16, Bypass. Open daily 8 AM to 7 PM.",
-};
+export async function generateMetadata({ params }: LocalizedRoute): Promise<Metadata> {
+  const locale = await resolveLocale(params);
+  const t = await getTranslations({ locale, namespace: 'treatments' });
+  return { title: t('meta_title'), description: t('meta_description') };
+}
 
-export default function Page() {
+export default async function Page({ params }: LocalizedRoute) {
+  const locale = await resolveLocale(params);
+  const t = await getTranslations({ locale, namespace: 'treatments' });
   return (
     <>
       <div className="PageTreatments">
@@ -14,11 +20,11 @@ export default function Page() {
           <div className="BlockHero_wrapper">
             <div className="BlockHero_content">
               <h1 className="BlockHero_title">
-                Treatments
+                {t("treatments")}
               </h1>
             </div>
             <figure className="BlockHero_background" style={{"--media-opacity":"0.9"} as React.CSSProperties}>
-              <img className="Image" src="/images/shoulder-assessment.webp" loading="eager" decoding="async" fetchPriority="high" width={1173} height={665} draggable={false} alt="A physiotherapist checks a seated patient’s shoulder" />
+              <img className="Image" src="/images/shoulder-assessment.webp" loading="eager" decoding="async" fetchPriority="high" width={1173} height={665} draggable={false} alt={t("a_physiotherapist_checks_a_seated_patient")} />
             </figure>
           </div>
         </section>
@@ -26,14 +32,14 @@ export default function Page() {
           <div className="TextCenter TextCenter-dark">
             <div className="TextCenter_wrapper TextCenter_wrapper-large TextCenter_wrapper-spacing-small">
               <p className="TextCenter_text TextCenter_text-surtitle">
-                Complete Healthcare
+                {t("complete_healthcare")}
               </p>
               <h2 className="TextCenter_text TextCenter_text-title">
-                Explore our treatments
+                {t("explore_our_treatments")}
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  With hands-on assessment and practical follow-up, you are in capable hands. Your treatment begins with a consultation with Sudeep Dhital at our clinic in Kathmandu-16, Bypass, or through home treatment if travel is difficult.
+                  {t("with_hands_on_assessment_and_practical")}
                 </p>
               </div>
             </div>
@@ -42,17 +48,17 @@ export default function Page() {
         <section className="BlockMediaCard" data-layout-theme="light" data-background="--color-white">
           <div className="BlockMediaCard_wrapper">
             <figure className="BlockMediaCard_media">
-              <img className="Image" src="/images/back-assessment.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A physiotherapist checks a seated patient’s lower back" />
+              <img className="Image" src="/images/back-assessment.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_physiotherapist_checks_a_seated_patient_2")} />
             </figure>
             <p className="BlockMediaCard_text BlockMediaCard_text-surtitle">
-              Patient favourite
+              {t("patient_favourite")}
             </p>
             <h2 className="BlockMediaCard_text BlockMediaCard_text-title">
-              Physiotherapy for back, neck and shoulder pain
+              {t("physiotherapy_for_back_neck_and_shoulder")}
             </h2>
             <div className="BlockMediaCard_text BlockMediaCard_text-description">
               <p>
-                A personalised rehabilitation session combining hands-on manual therapy, guided exercise and mobility work to ease pain, rebuild strength and restore confident movement in daily life.
+                {t("a_personalised_rehabilitation_session_combining_hands")}
               </p>
             </div>
             <AppointmentButton className="BlockMediaCard_button" />
@@ -69,7 +75,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-443863450" aria-controls="accordion-section-443863450" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Physiotherapy
+                              {t("physiotherapy")}
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -80,23 +86,19 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-443863450" aria-labelledby="accordion-443863450" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            <b>
-                              Movement recovery and strengthening:
-                            </b>
+                            {t.rich("movement_recovery_and_strengthening", { b1: chunks => <b>{chunks}</b> })}
                           </p>
                           <ul>
                             <li>
-                              Hands-on clinical assessment, manual therapy, guided exercise programmes and neuromuscular training to decrease pain, increase joint mobility and restore full range of motion.
+                              {t("hands_on_clinical_assessment_manual_therapy")}
                             </li>
                           </ul>
                           <p>
-                            <b>
-                              Guided stretching and mobility:
-                            </b>
+                            {t.rich("guided_stretching_and_mobility", { b1: chunks => <b>{chunks}</b> })}
                           </p>
                           <ul>
                             <li>
-                              Assisted stretching, joint mobilisation and posture correction for stiffness from desk work, long commutes and old injuries, leaving you moving more freely.
+                              {t("assisted_stretching_joint_mobilisation_and_posture")}
                             </li>
                           </ul>
                           <div>
@@ -118,7 +120,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-651557691" aria-controls="accordion-section-651557691" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Massage & Steam Therapy
+                              {t("massage_steam_therapy")}
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -129,78 +131,72 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-651557691" aria-labelledby="accordion-651557691" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            <strong>
-                              Massage Therapy
-                            </strong>
+                            {t.rich("massage_therapy", { strong1: chunks => <strong>{chunks}</strong> })}
                           </p>
                           <ul>
                             <li>
                               <p dir="ltr">
-                                Deep tissue massage: Firm, focused work to release deep-seated muscle knots and tension in the back, neck and shoulders.
+                                {t("deep_tissue_massage_firm_focused_work")}
                               </p>
                             </li>
                             <li>
                               <p dir="ltr">
-                                Relaxation massage: Gentle hands-on therapy to ease stiffness, strain and stress after long working days.
+                                {t("relaxation_massage_gentle_hands_on_therapy")}
                               </p>
                             </li>
                             <li>
                               <p dir="ltr">
-                                Sports massage: Targeted muscle relief for training soreness, tight legs and recovery between sessions.
+                                {t("sports_massage_targeted_muscle_relief_for")}
                               </p>
                             </li>
                             <li>
                               <p dir="ltr">
-                                Posture relief: Focused work for neck, shoulder and upper back tension from desk work and phone use.
+                                {t("posture_relief_focused_work_for_neck")}
                               </p>
                             </li>
                           </ul>
                           <p>
-                            <strong>
-                              Steam Therapy
-                            </strong>
+                            {t.rich("steam_therapy", { strong1: chunks => <strong>{chunks}</strong> })}
                           </p>
                           <ul>
                             <li>
                               <p dir="ltr">
-                                Steam for stiffness: Warmth-based therapy to ease muscle tension, improve comfort and prepare tight areas for treatment.
+                                {t("steam_for_stiffness_warmth_based_therapy")}
                               </p>
                             </li>
                             <li>
                               <p dir="ltr">
-                                Steam with massage: A combined session where warmth relaxes the muscles before hands-on massage work.
+                                {t("steam_with_massage_a_combined_session")}
                               </p>
                             </li>
                           </ul>
                           <p dir="ltr">
-                            <b>
-                              Who it helps
-                            </b>
+                            {t.rich("who_it_helps", { b1: chunks => <b>{chunks}</b> })}
                           </p>
                           <ul>
                             <li>
                               <p dir="ltr">
-                                Neck and shoulder tension from desk work and long hours sitting.
+                                {t("neck_and_shoulder_tension_from_desk")}
                               </p>
                             </li>
                             <li>
                               <p dir="ltr">
-                                Lower back stiffness from commuting, lifting and weak core muscles.
+                                {t("lower_back_stiffness_from_commuting_lifting")}
                               </p>
                             </li>
                             <li>
                               <p dir="ltr">
-                                Stress, poor sleep and general muscle tightness.
+                                {t("stress_poor_sleep_and_general_muscle")}
                               </p>
                             </li>
                             <li>
                               <p dir="ltr">
-                                Muscle soreness and tightness after sports and training.
+                                {t("muscle_soreness_and_tightness_after_sports")}
                               </p>
                             </li>
                             <li>
                               <p dir="ltr">
-                                Desk workers with postural strain, headaches and upper back pain.
+                                {t("desk_workers_with_postural_strain_headaches")}
                               </p>
                             </li>
                           </ul>
@@ -220,7 +216,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-194688261" aria-controls="accordion-section-194688261" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Cupping, Dry Needling & Acupuncture
+                              {t("cupping_dry_needling_acupuncture")}
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -231,44 +227,40 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-194688261" aria-labelledby="accordion-194688261" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            <strong>
-                              Cupping & Dry Needling
-                            </strong>
+                            {t.rich("cupping_dry_needling", { strong1: chunks => <strong>{chunks}</strong> })}
                           </p>
                           <ul>
                             <li>
                               <p dir="ltr">
-                                Dry needling: Fine sterile needles into trigger points to release tight muscle knots and relieve stubborn tension.
+                                {t("dry_needling_fine_sterile_needles_into")}
                               </p>
                             </li>
                             <li>
                               <p dir="ltr">
-                                Cupping therapy: Suction cups increase blood flow, stretch tight fascia and support myofascial release and healing.
+                                {t("cupping_therapy_suction_cups_increase_blood")}
                               </p>
                             </li>
                             <li>
                               <p dir="ltr">
-                                Combined treatment: Dry needling and cupping planned together for chronic neck, shoulder and back tension.
+                                {t("combined_treatment_dry_needling_and_cupping")}
                               </p>
                             </li>
                           </ul>
                           <p>
-                            <b>
-                              Acupuncture
-                            </b>
+                            {t.rich("acupuncture", { b1: chunks => <b>{chunks}</b> })}
                           </p>
                           <ul>
                             <li dir="ltr">
-                              Acupuncture for pain relief: Needle-based care to support relief from back, neck and joint pain.
+                              {t("acupuncture_for_pain_relief_needle_based")}
                             </li>
                             <li dir="ltr">
-                              Acupuncture for headaches: Treatment support for tension headaches, migraines and cervical strain.
+                              {t("acupuncture_for_headaches_treatment_support_for")}
                             </li>
                             <li dir="ltr">
-                              Acupuncture for balance: Gentle therapeutic care to support relaxation, sleep and general wellbeing.
+                              {t("acupuncture_for_balance_gentle_therapeutic_care")}
                             </li>
                             <li dir="ltr">
-                              Clear guidance: Every session is explained first, so you know what to expect before treatment begins.
+                              {t("clear_guidance_every_session_is_explained")}
                             </li>
                           </ul>
                         </div>
@@ -287,7 +279,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-1054997036" aria-controls="accordion-section-1054997036" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              OPD Consultation & Lab
+                              {t("opd_consultation_lab")}
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -298,39 +290,33 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-1054997036" aria-labelledby="accordion-1054997036" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p dir="ltr">
-                            <strong>
-                              OPD Consultation
-                            </strong>
+                            {t.rich("opd_consultation", { strong1: chunks => <strong>{chunks}</strong> })}
                           </p>
                           <ul>
                             <li dir="ltr">
-                              Clinical consultation for symptoms, movement assessment, treatment planning and follow-up guidance with Sudeep Dhital.
+                              {t("clinical_consultation_for_symptoms_movement_assessment")}
                             </li>
                             <li dir="ltr">
-                              Follow-up planning: Progress checks, updated exercise plans and clear next steps at every visit.
+                              {t("follow_up_planning_progress_checks_updated")}
                             </li>
                           </ul>
                           <p dir="ltr">
-                            <strong>
-                              Lab Support
-                            </strong>
+                            {t.rich("lab_support", { strong1: chunks => <strong>{chunks}</strong> })}
                           </p>
                           <ul>
                             <li dir="ltr">
-                              Diagnostic support to help patients move from consultation to care with confidence.
+                              {t("diagnostic_support_to_help_patients_move")}
                             </li>
                             <li dir="ltr">
-                              From consultation to care: Results are explained in simple language and linked directly to your treatment plan.
+                              {t("from_consultation_to_care_results_are")}
                             </li>
                           </ul>
                           <p dir="ltr">
-                            <strong>
-                              Home Treatment
-                            </strong>
+                            {t.rich("home_treatment", { strong1: chunks => <strong>{chunks}</strong> })}
                           </p>
                           <ul>
                             <li dir="ltr">
-                              Care at home for elderly patients, stroke survivors and people recovering from major surgery who find travel difficult or painful.
+                              {t("care_at_home_for_elderly_patients")}
                             </li>
                           </ul>
                         </div>
@@ -349,22 +335,22 @@ export default function Page() {
                 <ul className="AccordionCarousel_list">
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/shoulder-mobility.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A woman reaches up along wooden wall bars to stretch her shoulder" />
+                      <img className="Image" src="/images/shoulder-mobility.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_woman_reaches_up_along_wooden")} />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/calf-massage.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A physiotherapist massages a patient’s calf on a treatment table" />
+                      <img className="Image" src="/images/calf-massage.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_physiotherapist_massages_a_patient_s")} />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/cupping.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="Glass cupping vessels and individually packaged needles on a treatment tray" />
+                      <img className="Image" src="/images/cupping.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("glass_cupping_vessels_and_individually_packaged")} />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/outpatient-consultation.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A doctor speaks with a patient during an outpatient consultation" />
+                      <img className="Image" src="/images/outpatient-consultation.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_doctor_speaks_with_a_patient")} />
                     </figure>
                   </li>
                 </ul>
@@ -372,7 +358,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="0" aria-disabled="true">
                       <span className="AccordionCarousel_buttonLabel">
-                        Physiotherapy
+                        {t("physiotherapy")}
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -383,7 +369,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="1" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Massage & Steam Therapy
+                        {t("massage_steam_therapy")}
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -394,7 +380,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="2" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Cupping, Dry Needling & Acupuncture
+                        {t("cupping_dry_needling_acupuncture")}
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -405,7 +391,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="3" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        OPD Consultation & Lab
+                        {t("opd_consultation_lab")}
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -422,14 +408,14 @@ export default function Page() {
           <div className="TextCenter TextCenter-dark">
             <div className="TextCenter_wrapper TextCenter_wrapper-large TextCenter_wrapper-spacing-small">
               <p className="TextCenter_text TextCenter_text-surtitle">
-                Care at clinic or home
+                {t("care_at_clinic_or_home")}
               </p>
               <h2 className="TextCenter_text TextCenter_text-title">
-                Treatment plans shaped around your recovery
+                {t("treatment_plans_shaped_around_your_recovery")}
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  Every plan starts with assessment. Visit our clinic in Kathmandu-16, Bypass, open daily 8 AM to 7 PM with same-day appointments, or arrange home treatment. Move gradually from pain relief to strength and confident daily movement, following guidance from Sudeep Dhital.
+                  {t("every_plan_starts_with_assessment_visit")}
                 </p>
               </div>
             </div>
@@ -437,36 +423,36 @@ export default function Page() {
           <div className="DualCards">
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/first-consultation.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A physiotherapist listens as a patient describes his symptoms" />
+                <img className="Image" src="/images/first-consultation.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_physiotherapist_listens_as_a_patient")} />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
                   <img className="Image" src="/images/appointment-desk.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="" />
                 </figure>
                 <h3 className="DualCards_title">
-                  Your first visit
+                  {t("your_first_visit")}
                 </h3>
                 <div className="DualCards_description">
                   <p>
-                    Consultation, assessment and a clear recovery plan. We check joint mobility, muscle strength and movement patterns to find the root cause of your pain, then agree practical treatment and home exercise steps together.
+                    {t("consultation_assessment_and_a_clear_recovery")}
                   </p>
                 </div>
               </div>
             </article>
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/parallel-bars.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="An older man practices walking between parallel bars with a therapist beside him" />
+                <img className="Image" src="/images/parallel-bars.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("an_older_man_practices_walking_between")} />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
                   <img className="Image" src="/images/rehab-equipment.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="" />
                 </figure>
                 <h3 className="DualCards_title">
-                  Follow-up care
+                  {t("follow_up_care")}
                 </h3>
                 <div className="DualCards_description">
                   <p>
-                    Progress is reviewed at each visit. Your plan is adjusted as pain eases and strength returns, with clear home guidance so recovery continues between sessions.
+                    {t("progress_is_reviewed_at_each_visit")}
                   </p>
                 </div>
               </div>
@@ -477,31 +463,31 @@ export default function Page() {
           <article className="TextMedia TextMedia-row-reverse">
             <div className="TextMedia_wrapper">
               <p className="TextMedia_surtitle">
-                Home Treatment
+                {t("home_treatment_2")}
               </p>
               <h2 className="TextMedia_title">
-                Recovery care at home
+                {t("recovery_care_at_home")}
               </h2>
               <div className="TextMedia_content">
                 <p>
-                  Designed for elderly patients, stroke survivors and individuals recovering from major surgery. Our therapist visits you with the necessary equipment and provides guided care and home safety advice:
+                  {t("designed_for_elderly_patients_stroke_survivors")}
                 </p>
                 <div>
-                  <div role="feed" aria-label="Chat messages" aria-describedby="_r_1pc_">
-                    <div tabIndex={0} role="article" aria-setsize={410} aria-posinset={410} aria-label="Message 410 of 410">
+                  <div role="feed" aria-label={t("chat_messages")} aria-describedby="_r_1pc_">
+                    <div tabIndex={0} role="article" aria-setsize={410} aria-posinset={410} aria-label={t("message_410_of_410")}>
                       <ul>
                         <li dir="ltr">
-                          We assess your home environment to prevent slip and fall risks.
+                          {t("we_assess_your_home_environment_to")}
                         </li>
                         <li dir="ltr">
-                          Passive and active range-of-motion exercises rebuild movement safely.
+                          {t("passive_and_active_range_of_motion")}
                         </li>
                         <li dir="ltr">
-                          Re-learn daily functional tasks such as walking, sitting and dressing.
+                          {t("re_learn_daily_functional_tasks_such")}
                         </li>
                       </ul>
                       <p>
-                        Family members learn safe transfers and how to assist with confidence.
+                        {t("family_members_learn_safe_transfers_and")}
                       </p>
                     </div>
                   </div>
@@ -510,30 +496,30 @@ export default function Page() {
               <AppointmentButton className="TextMedia_button" />
             </div>
             <figure className="TextMedia_media">
-              <img className="Image" src="/images/hand-exercise.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A therapist supports a patient’s wrist during a grip exercise with a small ball" />
+              <img className="Image" src="/images/hand-exercise.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_therapist_supports_a_patient_s")} />
             </figure>
           </article>
           <article className="TextMedia TextMedia-row">
             <div className="TextMedia_wrapper">
               <p className="TextMedia_surtitle">
-                Conditions
+                {t("conditions")}
               </p>
               <h2 className="TextMedia_title">
-                Conditions we treat
+                {t("conditions_we_treat")}
               </h2>
               <div className="TextMedia_content">
                 <p dir="ltr">
-                  From back pain and sciatica to neck pain, knee pain, headaches, sports injuries and post-surgical recovery, treatment is matched to your symptoms and goals after a hands-on assessment.
+                  {t("from_back_pain_and_sciatica_to")}
                 </p>
                 <p dir="ltr">
-                  Common reasons patients visit us:
+                  {t("common_reasons_patients_visit_us")}
                 </p>
                 <ul>
                   <li dir="ltr">
-                    Headaches, migraines and neck pain from posture and desk work.
+                    {t("headaches_migraines_and_neck_pain_from")}
                   </li>
                   <li dir="ltr">
-                    Back pain, sciatica, knee pain, sports injuries and recovery after surgery.
+                    {t("back_pain_sciatica_knee_pain_sports")}
                   </li>
                 </ul>
               </div>
@@ -541,7 +527,7 @@ export default function Page() {
                 <div className="ButtonPrimary_wrapper">
                   <div className="ButtonPrimary_label">
                     <span>
-                      See conditions
+                      {t("see_conditions")}
                     </span>
                   </div>
                   <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -549,43 +535,43 @@ export default function Page() {
               </a>
             </div>
             <figure className="TextMedia_media">
-              <img className="Image" src="/images/neck-pain.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A woman at a computer holds the back of her neck" />
+              <img className="Image" src="/images/neck-pain.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_woman_at_a_computer_holds")} />
             </figure>
           </article>
           <article className="TextMedia TextMedia-row-reverse">
             <div className="TextMedia_wrapper">
               <h2 className="TextMedia_title">
-                Conditions Treated
+                {t("conditions_treated")}
               </h2>
               <div className="TextMedia_content">
                 <p dir="ltr">
-                  Everyday pain is common in Kathmandu, from bumpy road commutes and long sitting hours to incorrect lifting. Active, guided recovery works better than rest alone.
+                  {t("everyday_pain_is_common_in_kathmandu")}
                 </p>
                 <p dir="ltr">
-                  Each plan is built around your symptoms, your work and your daily routine.
+                  {t("each_plan_is_built_around_your")}
                 </p>
                 <ul dir="ltr">
                   <li>
-                    Hands-on assessment before treatment begins
+                    {t("hands_on_assessment_before_treatment_begins")}
                   </li>
                   <li>
-                    Clinic care or home treatment available
+                    {t("clinic_care_or_home_treatment_available")}
                   </li>
                   <li>
-                    Same-day appointments, open daily
+                    {t("same_day_appointments_open_daily")}
                   </li>
                   <li>
-                    Clear home exercise guidance at every visit
+                    {t("clear_home_exercise_guidance_at_every")}
                   </li>
                   <li>
-                    Open daily from 8 AM to 7 PM
+                    {t("open_daily_from_8_am_to")}
                   </li>
                 </ul>
               </div>
               <AppointmentButton className="TextMedia_button" />
             </div>
             <figure className="TextMedia_media">
-              <img className="Image" src="/images/sports-injury.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A runner pauses on the track to check his knee" />
+              <img className="Image" src="/images/sports-injury.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_runner_pauses_on_the_track")} />
             </figure>
           </article>
         </section>
@@ -593,14 +579,14 @@ export default function Page() {
           <div className="TextCenter TextCenter-dark">
             <div className="TextCenter_wrapper TextCenter_wrapper-large TextCenter_wrapper-spacing-small">
               <p className="TextCenter_text TextCenter_text-surtitle">
-                Why choose us
+                {t("why_choose_us")}
               </p>
               <h2 className="TextCenter_text TextCenter_text-title">
-                Care led by Sudeep Dhital
+                {t("care_led_by_sudeep_dhital")}
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  Complete Healthcare and Rehabilitation Center brings physiotherapy, massage and steam therapy, acupuncture, cupping, dry needling, OPD consultation, home treatment and lab support together, so patients can move from pain to practical care without confusion.
+                  {t("complete_healthcare_and_rehabilitation_center_brings")}
                 </p>
               </div>
             </div>
@@ -608,18 +594,18 @@ export default function Page() {
           <div className="DualCards">
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/knee-check.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A physiotherapist examines a seated patient’s knee" />
+                <img className="Image" src="/images/knee-check.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_physiotherapist_examines_a_seated_patient")} />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
                   <img className="Image" src="/images/treatment-room.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="" />
                 </figure>
                 <h3 className="DualCards_title">
-                  Hands-on physiotherapy
+                  {t("hands_on_physiotherapy")}
                 </h3>
                 <div className="DualCards_description">
                   <p>
-                    Assessment, manual therapy and guided exercise programmes built around your recovery goals, with clear follow-up at every step.
+                    {t("assessment_manual_therapy_and_guided_exercise")}
                   </p>
                 </div>
                 <AppointmentButton className="DualCards_button" />
@@ -627,25 +613,25 @@ export default function Page() {
             </article>
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/home-visit-kit.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A home physiotherapy kit with a resistance band, exercise ball and blood pressure cuff" />
+                <img className="Image" src="/images/home-visit-kit.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_home_physiotherapy_kit_with_a")} />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
                   <img className="Image" src="/images/home-assessment.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="" />
                 </figure>
                 <h3 className="DualCards_title">
-                  Home treatment available
+                  {t("home_treatment_available")}
                 </h3>
                 <div className="DualCards_description">
                   <p>
-                    Physiotherapy at home for elderly patients, stroke survivors and post-surgical recovery, with family guidance included.
+                    {t("physiotherapy_at_home_for_elderly_patients")}
                   </p>
                 </div>
                 <a className="ButtonPrimary DualCards_button" href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer noopener">
                   <div className="ButtonPrimary_wrapper">
                     <div className="ButtonPrimary_label">
                       <span>
-                        Call the clinic
+                        {t("call_the_clinic")}
                       </span>
                     </div>
                     <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -658,7 +644,7 @@ export default function Page() {
         <section className="BlockFaq" data-layout-theme="dark" data-background="--color-black">
           <div className="BlockFaq_wrapper">
             <h2 className="BlockFaq_title">
-              Treatment FAQ
+              {t("treatment_faq")}
             </h2>
             <ul className="FaqList">
               <li className="FaqList_item">
@@ -667,7 +653,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-565363292" aria-controls="faq-section-565363292" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What treatments are available at Complete Healthcare?
+                          {t("what_treatments_are_available_at_complete")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -678,25 +664,13 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-565363292" aria-labelledby="faq-565363292" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Complete Healthcare offers physiotherapy, massage and steam therapy, cupping, dry needling, acupuncture, OPD consultation, lab support and home treatment, led by
-                        <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
-                          Sudeep Dhital
-                        </a>
-                        in
-                        <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
-                          Kathmandu-16, Bypass
-                        </a>
-                        .
+                        {t.rich("complete_healthcare_offers_physiotherapy_massage_and", { link1: chunks => <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">{chunks}</a>, link2: chunks => <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">{chunks}</a> })}
                       </p>
                       <p dir="ltr">
-                        Treatments help back pain, sciatica, neck pain, knee pain, headaches, sports injuries and post-surgical recovery.
+                        {t("treatments_help_back_pain_sciatica_neck")}
                       </p>
                       <p dir="ltr">
-                        You can book
-                        <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
-                          on WhatsApp
-                        </a>
-                        .
+                        {t.rich("you_can_book_on_whatsapp", { link1: chunks => <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">{chunks}</a> })}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -714,7 +688,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1492300538" aria-controls="faq-section-1492300538" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Do I need a referral to start treatment?
+                          {t("do_i_need_a_referral_to")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -725,20 +699,14 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1492300538" aria-labelledby="faq-1492300538" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        No referral is needed for most visits. Book an OPD consultation and
+                        {t("no_referral_is_needed_for_most")}
                       </p>
                       <ul>
                         <li dir="ltr">
-                          <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
-                            Sudeep Dhital
-                          </a>
-                          will assess your symptoms, movement and strength before recommending the right treatment for you.
+                          {t.rich("sudeep_dhital_will_assess_your_symptoms", { link1: chunks => <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">{chunks}</a> })}
                         </li>
                         <li dir="ltr">
-                          <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
-                            Home treatment
-                          </a>
-                          is available for patients who find travel difficult, including elderly, stroke and post-surgical patients across Kathmandu.
+                          {t.rich("home_treatment_is_available_for_patients", { link1: chunks => <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">{chunks}</a> })}
                         </li>
                       </ul>
                     </div>
@@ -757,7 +725,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-922064136" aria-controls="faq-section-922064136" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Do I need to book treatments in advance?
+                          {t("do_i_need_to_book_treatments")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -768,11 +736,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-922064136" aria-labelledby="faq-922064136" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Same-day appointments are often available, and booking ahead helps secure your preferred time. You can book
-                        <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
-                          on WhatsApp
-                        </a>
-                        or by calling +977-9849762189.
+                        {t.rich("same_day_appointments_are_often_available", { link1: chunks => <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">{chunks}</a> })}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -790,7 +754,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1696234798" aria-controls="faq-section-1696234798" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Is home treatment available?
+                          {t("is_home_treatment_available")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -801,7 +765,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1696234798" aria-labelledby="faq-1696234798" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. Home treatment is available in Kathmandu for elderly patients, stroke survivors and people recovering from surgery. Call the clinic to check availability in your area.
+                        {t("yes_home_treatment_is_available_in")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -819,7 +783,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-314231862" aria-controls="faq-section-314231862" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What should I do before my treatment?
+                          {t("what_should_i_do_before_my")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -830,7 +794,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-314231862" aria-labelledby="faq-314231862" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <div>
-                        <div tabIndex={0} role="article" aria-setsize={348} aria-posinset={340} aria-label="Message 340 of 348">
+                        <div tabIndex={0} role="article" aria-setsize={348} aria-posinset={340} aria-label={t("message_340_of_348")}>
                           <div>
                             <div>
                               <div>
@@ -840,7 +804,7 @@ export default function Page() {
                                       <div>
                                         <div>
                                           <p dir="ltr">
-                                            Wear comfortable clothing and bring any reports or scans you have. Tell us about injuries, medication or health concerns before your session begins. Please give us notice if you need to reschedule your visit.
+                                            {t("wear_comfortable_clothing_and_bring_any")}
                                           </p>
                                         </div>
                                       </div>
@@ -865,10 +829,10 @@ export default function Page() {
               <li className="FaqList_item">
                 <article className="FaqItem">
                   <h3 className="FaqItem_title">
-                    <a className="FaqItem_button" href="/faq/">
+                    <a className="FaqItem_button" href={getPathname({ locale, href: "/faq/" })}>
                       <span className="FaqItem_label">
                         <span>
-                          View all FAQs
+                          {t("view_all_faqs")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">

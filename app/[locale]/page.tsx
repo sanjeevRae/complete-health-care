@@ -1,13 +1,20 @@
-import AppointmentButton from '../components/AppointmentButton';
+import LanguageSwitch from '@/components/LanguageSwitch';
+import { getTranslations } from 'next-intl/server';
+import { resolveLocale, type LocalizedRoute } from '@/i18n/locale';
+import { getPathname } from '@/i18n/navigation';
+import AppointmentButton from '@/components/AppointmentButton';
 import type { Metadata } from 'next';
-import Conditions from '../components/Conditions';
+import Conditions from '@/components/Conditions';
 
-export const metadata: Metadata = {
-  title: "Complete Healthcare | Physiotherapy & Rehabilitation in Kathmandu",
-  description: "Complete Healthcare and Rehabilitation Center in Kathmandu-16, Bypass. Physiotherapy, pain relief, home treatment, acupuncture, cupping, OPD consultation and lab support. Book an appointment.",
-};
+export async function generateMetadata({ params }: LocalizedRoute): Promise<Metadata> {
+  const locale = await resolveLocale(params);
+  const t = await getTranslations({ locale, namespace: 'home' });
+  return { title: t('meta_title'), description: t('meta_description') };
+}
 
-export default function Page() {
+export default async function Page({ params }: LocalizedRoute) {
+  const locale = await resolveLocale(params);
+  const t = await getTranslations({ locale, namespace: 'home' });
   return (
     <>
       <div className="PageHome">
@@ -15,14 +22,14 @@ export default function Page() {
           <div className="BlockWelcome_media BlockWelcome_media-foreground">
             <picture className="BlockWelcome_image">
               <source media="(orientation: portrait)" srcSet="/images/guided-shoulder-exercise-portrait.webp" width={941} height={1672} />
-              <img className="Image" src="/images/guided-shoulder-exercise.webp" loading="eager" decoding="async" fetchPriority="high" width={1536} height={1024} draggable={false} alt="A physiotherapist supports a seated woman as she raises her arm" />
+              <img className="Image" src="/images/guided-shoulder-exercise.webp" loading="eager" decoding="async" fetchPriority="high" width={1536} height={1024} draggable={false} alt={t("a_physiotherapist_supports_a_seated_woman")} />
             </picture>
             <div className="BlockWelcome_head">
               <h1 className="BlockWelcome_title">
                 <img className="LogoImg LogoImg-white" src="/logo-white.png" alt="" width={512} height={512} />
-                <span className="LogoText">Complete Health Care And Rehabitation Centre</span>
+                <span className="LogoText">{t("complete_health_care_and_rehabitation_centre")}</span>
                 <span>
-                  Complete Healthcare
+                  {t("complete_healthcare")}
                 </span>
               </h1>
               <button className="ButtonMenu" id="button-menu" aria-expanded="false" aria-controls="menu">
@@ -39,25 +46,28 @@ export default function Page() {
                 </div>
                 <div className="ButtonMenu_text">
                   <span className="ButtonMenu_label">
-                    Menu
+                    {t("menu")}
                   </span>
                 </div>
               </button>
-              <ul className="HeaderCta">
-                <li className="HeaderCta_item">
-                  <AppointmentButton header />
-                </li>
-              </ul>
+              <div className="HeaderActions">
+                <LanguageSwitch />
+                <ul className="HeaderCta">
+                  <li className="HeaderCta_item">
+                    <AppointmentButton header />
+                  </li>
+                </ul>
+              </div>
             </div>
           </div>
           <div className="BlockWelcome_wrapper">
             <p className="BlockWelcome_text">
               <span className="BlockWelcome_words">
-                <span className="BlockWelcome_line">A trusted physiotherapy and rehabilitation clinic in</span>
-                <span className="BlockWelcome_line">Kathmandu. Complete Healthcare - from ‘complete’,</span>
-                <span className="BlockWelcome_line">meaning whole or total - is rooted in hands-on healing</span>
-                <span className="BlockWelcome_line">customs and a deep connection to movement, recovery</span>
-                <span className="BlockWelcome_line">and wellbeing.</span>
+                <span className="BlockWelcome_line">{t("a_trusted_physiotherapy_and_rehabilitation_clinic")}</span>
+                <span className="BlockWelcome_line">{t("kathmandu_complete_healthcare_from_complete")}</span>
+                <span className="BlockWelcome_line">{t("meaning_whole_or_total_is_rooted")}</span>
+                <span className="BlockWelcome_line">{t("customs_and_a_deep_connection_to")}</span>
+                <span className="BlockWelcome_line">{t("and_wellbeing")}</span>
               </span>
             </p>
           </div>
@@ -67,21 +77,21 @@ export default function Page() {
           <div className="TextCenter TextCenter-dark">
             <div className="TextCenter_wrapper TextCenter_wrapper-large TextCenter_wrapper-spacing-small">
               <p className="TextCenter_text TextCenter_text-surtitle">
-                Complete Healthcare
+                {t("complete_healthcare")}
               </p>
               <h2 className="TextCenter_text TextCenter_text-title">
-                Care that moves you forward
+                {t("care_that_moves_you_forward")}
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  Clinic-based care or home treatment, with hands-on assessment, clear follow-up and practical next steps. Same-day appointments, open daily 8 AM to 7 PM in Kathmandu-16, Bypass.
+                  {t("clinic_based_care_or_home_treatment")}
                 </p>
               </div>
-              <a className="ButtonPrimary TextCenter_button" href="/about_us/">
+              <a className="ButtonPrimary TextCenter_button" href={getPathname({ locale, href: "/about_us/" })}>
                 <div className="ButtonPrimary_wrapper">
                   <div className="ButtonPrimary_label">
                     <span>
-                      About us
+                      {t("about_us")}
                     </span>
                   </div>
                   <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -92,18 +102,18 @@ export default function Page() {
           <div className="DualCards">
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/treatment-room.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="Treatment table, exercise balls and resistance bands in a physiotherapy room" />
+                <img className="Image" src="/images/treatment-room.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("treatment_table_exercise_balls_and_resistance")} />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
                   <img className="Image" src="/images/knee-check.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="" />
                 </figure>
                 <h3 className="DualCards_title">
-                  Care at the clinic
+                  {t("care_at_the_clinic")}
                 </h3>
                 <div className="DualCards_description">
                   <p>
-                    Physiotherapy, massage and steam therapy, cupping, dry needling and acupuncture, with OPD consultation and lab support under one roof.
+                    {t("physiotherapy_massage_and_steam_therapy_cupping")}
                   </p>
                 </div>
                 <AppointmentButton className="DualCards_button" />
@@ -111,18 +121,18 @@ export default function Page() {
             </article>
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/home-assessment.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A physiotherapist speaks with an older woman in her living room" />
+                <img className="Image" src="/images/home-assessment.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_physiotherapist_speaks_with_an_older")} />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
                   <img className="Image" src="/images/hand-exercise.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="" />
                 </figure>
                 <h3 className="DualCards_title">
-                  Care at your home
+                  {t("care_at_your_home")}
                 </h3>
                 <div className="DualCards_description">
                   <p>
-                    Home treatment for elderly patients, stroke survivors and post-surgery recovery, with guided exercises, fall-risk assessment and family education.
+                    {t("home_treatment_for_elderly_patients_stroke")}
                   </p>
                 </div>
                 <AppointmentButton className="DualCards_button" />
@@ -133,28 +143,26 @@ export default function Page() {
         <section className="BlockMediaCard" data-layout-theme="light" data-background="--color-white">
           <div className="BlockMediaCard_wrapper">
             <figure className="BlockMediaCard_media">
-              <img className="Image" src="/images/phone-booking.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A receptionist takes a call at the appointment desk" />
+              <img className="Image" src="/images/phone-booking.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_receptionist_takes_a_call_at")} />
             </figure>
             <h2 className="BlockMediaCard_text BlockMediaCard_text-title">
-              Visit Complete Healthcare
+              {t("visit_complete_healthcare")}
             </h2>
             <div className="BlockMediaCard_text BlockMediaCard_text-description">
               <p>
-                Find us at Kathmandu-16, Bypass. Call or WhatsApp +977-9849762189, or email completehealthcare20@gmail.com to request your visit.
+                {t("find_us_at_kathmandu_16_bypass")}
               </p>
             </div>
             <div className="BlockMediaCard_text BlockMediaCard_text-more-description">
               <p>
-                Open 8 am - 7 pm daily
-                <br />
-                Same-day appointments available
+                {t.rich("open_8_am_7_pm_dailysame", { br: () => <br /> })}
               </p>
             </div>
-            <a className="ButtonPrimary BlockMediaCard_button" href="/contact/">
+            <a className="ButtonPrimary BlockMediaCard_button" href={getPathname({ locale, href: "/contact/" })}>
               <div className="ButtonPrimary_wrapper">
                 <div className="ButtonPrimary_label">
                   <span>
-                    Learn more
+                    {t("learn_more")}
                   </span>
                 </div>
                 <div className="ButtonPrimary_border" aria-hidden="true"></div>

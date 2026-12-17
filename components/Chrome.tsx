@@ -1,20 +1,25 @@
+import { getLocale, getTranslations } from 'next-intl/server';
+import { getPathname } from '@/i18n/navigation';
+import LanguageSwitch from './LanguageSwitch';
 import AppointmentButton from './AppointmentButton';
 import FooterLight from './FooterLight';
 
-export default function ChromeTop() {
+export default async function ChromeTop() {
+  const locale = await getLocale();
+  const t = await getTranslations('chrome');
   return (
     <>
       <a className="App_skipLink" href="#main-content">
-        Skip to main content
+        {t("skip_to_main_content")}
       </a>
       <header className="Header">
         <div className="Header_wrapper">
-          <a className="HeaderLogo" href="/">
+          <a className="HeaderLogo" href={getPathname({ locale, href: "/" })}>
             <img className="LogoImg LogoImg-color" src="/logo.png" alt="" width={512} height={512} />
             <img className="LogoImg LogoImg-white" src="/logo-white.png" alt="" width={512} height={512} />
-            <span className="LogoText">Complete Health Care And Rehabitation Centre</span>
+            <span className="LogoText">{t("complete_health_care_and_rehabitation_centre")}</span>
             <span>
-              Complete Healthcare
+              {t("complete_healthcare")}
             </span>
           </a>
           <button className="ButtonMenu" id="button-menu" aria-expanded="false" aria-controls="menu">
@@ -31,15 +36,18 @@ export default function ChromeTop() {
             </div>
             <div className="ButtonMenu_text">
               <span className="ButtonMenu_label">
-                Menu
+                {t("menu")}
               </span>
             </div>
           </button>
-          <ul className="HeaderCta">
-            <li className="HeaderCta_item">
-              <AppointmentButton header />
-            </li>
-          </ul>
+          <div className="HeaderActions">
+            <LanguageSwitch />
+            <ul className="HeaderCta">
+              <li className="HeaderCta_item">
+                <AppointmentButton header />
+              </li>
+            </ul>
+          </div>
         </div>
         <div className="Menu" id="menu" aria-labelledby="button-menu" aria-hidden="true" data-lenis-prevent="">
           <div className="Menu_background" aria-hidden="true"></div>
@@ -47,39 +55,25 @@ export default function ChromeTop() {
             <nav className="Navigation">
               <ul className="Navigation_list">
                 <li className="Navigation_item">
-                  <a className="Navigation_link" href="/">
-                    Home
-                  </a>
+                  {t.rich("home", { link1: chunks => <a className="Navigation_link" href={getPathname({ locale, href: "/" })}>{chunks}</a> })}
                 </li>
                 <li className="Navigation_item">
-                  <a className="Navigation_link" href="/physiotherapy/">
-                    Physiotherapy
-                  </a>
+                  {t.rich("physiotherapy", { link1: chunks => <a className="Navigation_link" href={getPathname({ locale, href: "/physiotherapy/" })}>{chunks}</a> })}
                 </li>
                 <li className="Navigation_item">
-                  <a className="Navigation_link" href="/home_treatement/">
-                    Home Treatment
-                  </a>
+                  {t.rich("home_treatment", { link1: chunks => <a className="Navigation_link" href={getPathname({ locale, href: "/home_treatement/" })}>{chunks}</a> })}
                 </li>
                 <li className="Navigation_item">
-                  <a className="Navigation_link" href="/treatments/">
-                    Treatments
-                  </a>
+                  {t.rich("treatments", { link1: chunks => <a className="Navigation_link" href={getPathname({ locale, href: "/treatments/" })}>{chunks}</a> })}
                 </li>
                 <li className="Navigation_item">
-                  <a className="Navigation_link" href="/conditions/">
-                    Conditions
-                  </a>
+                  {t.rich("conditions", { link1: chunks => <a className="Navigation_link" href={getPathname({ locale, href: "/conditions/" })}>{chunks}</a> })}
                 </li>
                 <li className="Navigation_item">
-                  <a className="Navigation_link" href="/about_us/">
-                    About Us
-                  </a>
+                  {t.rich("about_us", { link1: chunks => <a className="Navigation_link" href={getPathname({ locale, href: "/about_us/" })}>{chunks}</a> })}
                 </li>
                 <li className="Navigation_item">
-                  <a className="Navigation_link" href="/contact/">
-                    Contact
-                  </a>
+                  {t.rich("contact", { link1: chunks => <a className="Navigation_link" href={getPathname({ locale, href: "/contact/" })}>{chunks}</a> })}
                 </li>
               </ul>
             </nav>
@@ -94,20 +88,12 @@ export default function ChromeTop() {
               <div className="MenuInformation_wrapper">
                 <div className="MenuInformation_block">
                   <address className="MenuInformation_address">
-                    <a className="MenuInformation_text" href="https://maps.app.goo.gl/iALWfJoM2KaxyRMJ9" target="_blank" rel="noreferrer noopener">
-                      Kathmandu-16, Bypass
-                    </a>
-                    <a className="MenuInformation_text" href="mailto:completehealthcare20@gmail.com">
-                      completehealthcare20@gmail.com
-                    </a>
-                    <a className="MenuInformation_text" href="tel:+9779849762189">
-                      +977-9849762189
-                    </a>
+                    {t.rich("kathmandu_16_bypass_completehealthcare20_gmail_com", { link1: chunks => <a className="MenuInformation_text" href="https://maps.app.goo.gl/iALWfJoM2KaxyRMJ9" target="_blank" rel="noreferrer noopener">{chunks}</a>, link2: chunks => <a className="MenuInformation_text" href="mailto:completehealthcare20@gmail.com">{chunks}</a>, link3: chunks => <a className="MenuInformation_text" href="tel:+9779849762189">{chunks}</a> })}
                   </address>
                 </div>
                 <div className="MenuInformation_block">
                   <p className="MenuInformation_text MenuInformation_text-uppercase">
-                    Open daily: 8 AM - 7 PM (Mon - Sun)
+                    {t("open_daily_8_am_7_pm")}
                   </p>
                 </div>
               </div>
@@ -119,7 +105,9 @@ export default function ChromeTop() {
   );
 }
 
-export function ChromeBottom() {
+export async function ChromeBottom() {
+  const locale = await getLocale();
+  const t = await getTranslations('chrome');
   return (
     <>
       <footer className="Footer">
@@ -127,7 +115,7 @@ export function ChromeBottom() {
           <FooterLight />
           <div className="FooterTop_wrapper">
             <h2 className="FooterTop_title">
-              Begin your journey to recovery
+              {t("begin_your_journey_to_recovery")}
             </h2>
             <AppointmentButton className="FooterTop_button" />
           </div>
@@ -141,55 +129,35 @@ export function ChromeBottom() {
               <div className="FooterInformation">
                 <div className="FooterInformation_block">
                   <address className="FooterInformation_address">
-                    <a className="FooterInformation_text" href="https://maps.app.goo.gl/iALWfJoM2KaxyRMJ9" target="_blank" rel="noreferrer noopener">
-                      Kathmandu-16, Bypass, Kathmandu, Nepal
-                    </a>
-                    <a className="FooterInformation_text" href="mailto:completehealthcare20@gmail.com">
-                      completehealthcare20@gmail.com
-                    </a>
-                    <a className="FooterInformation_text" href="tel:+9779849762189">
-                      +977-9849762189
-                    </a>
+                    {t.rich("kathmandu_16_bypass_kathmandu_nepal_completehealthcare20", { link1: chunks => <a className="FooterInformation_text" href="https://maps.app.goo.gl/iALWfJoM2KaxyRMJ9" target="_blank" rel="noreferrer noopener">{chunks}</a>, link2: chunks => <a className="FooterInformation_text" href="mailto:completehealthcare20@gmail.com">{chunks}</a>, link3: chunks => <a className="FooterInformation_text" href="tel:+9779849762189">{chunks}</a> })}
                   </address>
                 </div>
                 <div className="FooterInformation_block">
                   <p className="FooterInformation_text FooterInformation_text-uppercase">
-                    Opening hours
+                    {t("opening_hours")}
                   </p>
                   <p className="FooterInformation_text">
-                    Monday to Sunday: 8 AM - 7 PM
-                    <br />
-                    Same-day appointments available
-                    <br />
-                    Home treatment available
+                    {t.rich("monday_to_sunday_8_am_7", { br: () => <br /> })}
                   </p>
                 </div>
               </div>
               <ul className="FooterLegal">
                 <li className="FooterLegal_item">
-                  <a className="FooterLegal_link" href="/faq/">
-                    FAQ
-                  </a>
+                  {t.rich("faq", { link1: chunks => <a className="FooterLegal_link" href={getPathname({ locale, href: "/faq/" })}>{chunks}</a> })}
                 </li>
                 <li className="FooterLegal_item">
-                  <a className="FooterLegal_link" href="/privacy-policy/">
-                    Privacy policy
-                  </a>
+                  {t.rich("privacy_policy", { link1: chunks => <a className="FooterLegal_link" href={getPathname({ locale, href: "/privacy-policy/" })}>{chunks}</a> })}
                 </li>
                 <li className="FooterLegal_item">
-                  <a className="FooterLegal_link" href="/cookies-policy/">
-                    Cookies policy
-                  </a>
+                  {t.rich("cookies_policy", { link1: chunks => <a className="FooterLegal_link" href={getPathname({ locale, href: "/cookies-policy/" })}>{chunks}</a> })}
                 </li>
                 <li className="FooterLegal_item">
-                  <a className="FooterLegal_link" href="#cookies">
-                    Manage Cookies
-                  </a>
+                  {t.rich("manage_cookies", { link1: chunks => <a className="FooterLegal_link" href="#cookies">{chunks}</a> })}
                 </li>
               </ul>
             </div>
             <p className="FooterBottom_copyright">
-              © 2026 Complete Healthcare and Rehabilitation Center Pvt. Ltd. All rights reserved.
+              {t("2026_complete_healthcare_and_rehabilitation_center")}
             </p>
           </div>
         </section>
@@ -198,26 +166,18 @@ export function ChromeBottom() {
         <div className="CookiesBanner_wrapper">
           <div className="CookiesBanner_message">
             <p>
-              By clicking “Accept,” you consent to the use of cookies to enhance your experience on our website. For more information, please see our
-              <a href="/privacy-policy/">
-                Privacy Policy
-              </a>
-              and
-              <a href="/cookies-policy/">
-                Cookie Policy
-              </a>
-              .
+              {t.rich("by_clicking_accept_you_consent_to", { link1: chunks => <a href={getPathname({ locale, href: "/privacy-policy/" })}>{chunks}</a>, link2: chunks => <a href={getPathname({ locale, href: "/cookies-policy/" })}>{chunks}</a> })}
             </p>
           </div>
           <ul className="CookiesBanner_buttons">
             <li>
               <button className="CookiesBanner_button CookiesBanner_button-decline">
-                Decline
+                {t("decline")}
               </button>
             </li>
             <li>
               <button className="CookiesBanner_button CookiesBanner_button-accept">
-                Accept
+                {t("accept")}
               </button>
             </li>
           </ul>

@@ -1,12 +1,18 @@
-import AppointmentButton from '../../components/AppointmentButton';
+import { getTranslations } from 'next-intl/server';
+import { resolveLocale, type LocalizedRoute } from '@/i18n/locale';
+import { getPathname } from '@/i18n/navigation';
+import AppointmentButton from '@/components/AppointmentButton';
 import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
-  title: "Physiotherapy in Kathmandu | Complete Healthcare",
-  description: "Physiotherapy and rehabilitation care in Kathmandu-16, Bypass. Hands-on treatment for back pain, neck pain, sports injuries and post-surgical recovery, with home treatment available. Open daily 8 AM to 7 PM.",
-};
+export async function generateMetadata({ params }: LocalizedRoute): Promise<Metadata> {
+  const locale = await resolveLocale(params);
+  const t = await getTranslations({ locale, namespace: 'physiotherapy' });
+  return { title: t('meta_title'), description: t('meta_description') };
+}
 
-export default function Page() {
+export default async function Page({ params }: LocalizedRoute) {
+  const locale = await resolveLocale(params);
+  const t = await getTranslations({ locale, namespace: 'physiotherapy' });
   return (
     <>
       <div className="PageBathhouse">
@@ -14,11 +20,11 @@ export default function Page() {
           <div className="BlockHero_wrapper">
             <div className="BlockHero_content">
               <h1 className="BlockHero_title">
-                Move better, live stronger, recover with care
+                {t("move_better_live_stronger_recover_with")}
               </h1>
             </div>
             <figure className="BlockHero_background" style={{"--media-opacity":"0.9"} as React.CSSProperties}>
-              <img className="Image" src="/images/resistance-training.webp" loading="eager" decoding="async" fetchPriority="high" width={1173} height={665} draggable={false} alt="A patient practices a resistance band exercise with a physiotherapist" />
+              <img className="Image" src="/images/resistance-training.webp" loading="eager" decoding="async" fetchPriority="high" width={1173} height={665} draggable={false} alt={t("a_patient_practices_a_resistance_band")} />
             </figure>
           </div>
         </section>
@@ -26,17 +32,15 @@ export default function Page() {
           <div className="BlockTextSteps_wrapper">
             <article className="BlockTextSteps_item">
               <p className="BlockTextSteps_text BlockTextSteps_text-description">
-                From pain and stiffness to strength and movement, guided step by step.
+                {t("from_pain_and_stiffness_to_strength")}
               </p>
             </article>
             <article className="BlockTextSteps_item">
               <p className="BlockTextSteps_text BlockTextSteps_text-description">
-                Complete Healthcare and Rehabilitation Center brings physiotherapy, massage therapy, acupuncture, cupping and dry needling, OPD consultation and lab support together in Kathmandu-16, Bypass.
+                {t("complete_healthcare_and_rehabilitation_center_brings")}
               </p>
               <p className="BlockTextSteps_text BlockTextSteps_text-more-description">
-                Open daily: 8 am - 7 pm
-                <br />
-                Same-day appointments available
+                {t.rich("open_daily_8_am_7_pmsame", { br: () => <br /> })}
               </p>
             </article>
             <div className="BlockTextSteps_item" aria-hidden="true"></div>
@@ -45,7 +49,7 @@ export default function Page() {
         <section className="BlockMedia" data-layout-theme="dark">
           <div className="BlockMedia_wrapper">
             <figure className="BlockMedia_media">
-              <img className="Image" src="/images/rehab-studio.webp" loading="lazy" decoding="async" width={1173} height={665} draggable={false} alt="A rehabilitation room with walking rails, exercise bands and a treatment table" />
+              <img className="Image" src="/images/rehab-studio.webp" loading="lazy" decoding="async" width={1173} height={665} draggable={false} alt={t("a_rehabilitation_room_with_walking_rails")} />
             </figure>
           </div>
         </section>
@@ -53,14 +57,14 @@ export default function Page() {
           <div className="TextCenter TextCenter-dark">
             <div className="TextCenter_wrapper TextCenter_wrapper-large TextCenter_wrapper-spacing-small">
               <p className="TextCenter_text TextCenter_text-surtitle">
-                Physiotherapy treatments
+                {t("physiotherapy_treatments")}
               </p>
               <h2 className="TextCenter_text TextCenter_text-title">
-                Care for pain, injury and recovery
+                {t("care_for_pain_injury_and_recovery")}
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  Hands-on assessment and a clear recovery plan from Sudeep Dhital, with treatment options that fit everyday Nepali patients and families.
+                  {t("hands_on_assessment_and_a_clear")}
                 </p>
               </div>
             </div>
@@ -75,7 +79,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-334290918" aria-controls="accordion-section-334290918" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Back pain & sciatica
+                              {t("back_pain_sciatica")}
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -86,7 +90,7 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-334290918" aria-labelledby="accordion-334290918" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            Lower back pain, sciatica, nerve irritation and stiffness are assessed hands-on, then treated with manual therapy, decompression and core strengthening exercises that support the spine and ease pressure on the nerve.
+                            {t("lower_back_pain_sciatica_nerve_irritation")}
                             <span className="Apple-converted-space"></span>
                           </p>
                         </div>
@@ -105,7 +109,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-1701773847" aria-controls="accordion-section-1701773847" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Neck pain & headaches
+                              {t("neck_pain_headaches")}
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -116,7 +120,7 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-1701773847" aria-labelledby="accordion-1701773847" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            Neck stiffness, shoulder pain, postural strain, tension headaches and migraines are treated with manual therapy, mobility work and posture correction, so daily work and travel stop reloading the same painful areas.
+                            {t("neck_stiffness_shoulder_pain_postural_strain")}
                           </p>
                         </div>
                         <div className="AccordionItem_content-placeholder" aria-hidden="true">
@@ -134,7 +138,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-229461652" aria-controls="accordion-section-229461652" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Sports injuries
+                              {t("sports_injuries")}
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -145,7 +149,7 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-229461652" aria-labelledby="accordion-229461652" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            Sprains, strains and sports injuries are assessed early, before altered movement turns a minor injury into a chronic problem. Treatment rebuilds strength, balance and confidence for a safe return to activity.
+                            {t("sprains_strains_and_sports_injuries_are")}
                             <span className="Apple-converted-space"></span>
                           </p>
                         </div>
@@ -164,7 +168,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-1791589958" aria-controls="accordion-section-1791589958" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Knee, feet & ankle pain
+                              {t("knee_feet_ankle_pain")}
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -175,13 +179,13 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-1791589958" aria-labelledby="accordion-1791589958" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            Knee pain, leg weakness, foot pain and ankle strain are treated with strengthening, movement rehabilitation and balance support, helping you walk, climb stairs and stand with less pain.
+                            {t("knee_pain_leg_weakness_foot_pain")}
                             <em>
                               <span className="Apple-converted-space"></span>
                             </em>
                           </p>
                           <p>
-                            (Home visits available)
+                            {t("home_visits_available")}
                           </p>
                         </div>
                         <div className="AccordionItem_content-placeholder" aria-hidden="true">
@@ -199,7 +203,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-511774664" aria-controls="accordion-section-511774664" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Post-surgical recovery
+                              {t("post_surgical_recovery")}
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -210,12 +214,12 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-511774664" aria-labelledby="accordion-511774664" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            After surgery such as ligament reconstruction or joint replacement, guided rehabilitation restores range of motion, muscle strength and safe daily movement, at the clinic or at home when travel is difficult.
+                            {t("after_surgery_such_as_ligament_reconstruction")}
                           </p>
                           <p>
                             <em>
                               <span className="Apple-converted-space">
-                                (Home visits available)
+                                {t("home_visits_available")}
                               </span>
                             </em>
                           </p>
@@ -235,7 +239,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-146164566" aria-controls="accordion-section-146164566" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Frozen shoulder & stiffness
+                              {t("frozen_shoulder_stiffness")}
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -246,12 +250,12 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-146164566" aria-labelledby="accordion-146164566" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            Frozen shoulder, joint stiffness and stubborn muscle tension respond to manual therapy, cupping and dry needling for trigger points, plus a home exercise plan that keeps progress going between visits.
+                            {t("frozen_shoulder_joint_stiffness_and_stubborn")}
                           </p>
                           <p>
                             <em>
                               <span className="Apple-converted-space">
-                                (Home visits available)
+                                {t("home_visits_available")}
                               </span>
                             </em>
                           </p>
@@ -271,32 +275,32 @@ export default function Page() {
                 <ul className="AccordionCarousel_list">
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/lower-back-pain.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A man holds his lower back near the waist" />
+                      <img className="Image" src="/images/lower-back-pain.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_man_holds_his_lower_back")} />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/neck-pain.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A woman at a computer holds the back of her neck" />
+                      <img className="Image" src="/images/neck-pain.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_woman_at_a_computer_holds")} />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/sports-injury.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A runner pauses on the track to check his knee" />
+                      <img className="Image" src="/images/sports-injury.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_runner_pauses_on_the_track")} />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/ankle-exam.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A therapist supports the heel while examining an ankle" />
+                      <img className="Image" src="/images/ankle-exam.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_therapist_supports_the_heel_while")} />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/parallel-bars.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="An older man practices walking between parallel bars with a therapist beside him" />
+                      <img className="Image" src="/images/parallel-bars.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("an_older_man_practices_walking_between")} />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/shoulder-mobility.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A woman reaches up along wooden wall bars to stretch her shoulder" />
+                      <img className="Image" src="/images/shoulder-mobility.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_woman_reaches_up_along_wooden")} />
                     </figure>
                   </li>
                 </ul>
@@ -304,7 +308,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="0" aria-disabled="true">
                       <span className="AccordionCarousel_buttonLabel">
-                        Back pain & sciatica
+                        {t("back_pain_sciatica")}
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -315,7 +319,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="1" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Neck pain & headaches
+                        {t("neck_pain_headaches")}
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -326,7 +330,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="2" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Sports injuries
+                        {t("sports_injuries")}
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -337,7 +341,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="3" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Knee, feet & ankle pain
+                        {t("knee_feet_ankle_pain")}
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -348,7 +352,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="4" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Post-surgical recovery
+                        {t("post_surgical_recovery")}
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -359,7 +363,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="5" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Frozen shoulder & stiffness
+                        {t("frozen_shoulder_stiffness")}
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -375,24 +379,24 @@ export default function Page() {
         <section className="BlockMediaCard" data-layout-theme="light" data-background="--color-white">
           <div className="BlockMediaCard_wrapper">
             <figure className="BlockMediaCard_media">
-              <img className="Image" src="/images/knee-check.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A physiotherapist examines a seated patient’s knee" />
+              <img className="Image" src="/images/knee-check.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_physiotherapist_examines_a_seated_patient")} />
             </figure>
             <p className="BlockMediaCard_text BlockMediaCard_text-surtitle">
-              Physiotherapy care
+              {t("physiotherapy_care")}
             </p>
             <h2 className="BlockMediaCard_text BlockMediaCard_text-title">
-              Hands-on recovery, guided by Sudeep Dhital
+              {t("hands_on_recovery_guided_by_sudeep")}
             </h2>
             <div className="BlockMediaCard_text BlockMediaCard_text-description">
               <p>
-                Every plan starts with a hands-on assessment of how you move, where it hurts and what your day demands. Treatment combines manual therapy, guided exercise and clear follow-up, so you always know the next step in your recovery.
+                {t("every_plan_starts_with_a_hands")}
               </p>
             </div>
-            <a className="ButtonPrimary BlockMediaCard_button" href="/treatments/">
+            <a className="ButtonPrimary BlockMediaCard_button" href={getPathname({ locale, href: "/treatments/" })}>
               <div className="ButtonPrimary_wrapper">
                 <div className="ButtonPrimary_label">
                   <span>
-                    Explore treatments
+                    {t("explore_treatments")}
                   </span>
                 </div>
                 <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -403,7 +407,7 @@ export default function Page() {
         <section className="BlockMedia" data-layout-theme="dark">
           <div className="BlockMedia_wrapper">
             <figure className="BlockMedia_media">
-              <img className="Image" src="/images/walking-practice.webp" loading="lazy" decoding="async" width={1173} height={665} draggable={false} alt="A therapist guides a man as he walks between parallel bars" />
+              <img className="Image" src="/images/walking-practice.webp" loading="lazy" decoding="async" width={1173} height={665} draggable={false} alt={t("a_therapist_guides_a_man_as")} />
             </figure>
           </div>
         </section>
@@ -411,14 +415,14 @@ export default function Page() {
           <div className="TextCenter TextCenter-dark">
             <div className="TextCenter_wrapper TextCenter_wrapper-large TextCenter_wrapper-spacing-small">
               <p className="TextCenter_text TextCenter_text-surtitle">
-                More ways we help
+                {t("more_ways_we_help")}
               </p>
               <h2 className="TextCenter_text TextCenter_text-title">
-                Therapies that support recovery
+                {t("therapies_that_support_recovery")}
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  Alongside physiotherapy, the clinic offers massage therapy, steam therapy, acupuncture, cupping and dry needling, OPD consultation and lab support, so care stays joined up in one place.
+                  {t("alongside_physiotherapy_the_clinic_offers_massage")}
                 </p>
               </div>
             </div>
@@ -426,18 +430,18 @@ export default function Page() {
           <div className="DualCards">
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/calf-massage.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A physiotherapist massages a patient’s calf on a treatment table" />
+                <img className="Image" src="/images/calf-massage.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_physiotherapist_massages_a_patient_s")} />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
                   <img className="Image" src="/images/treatment-room.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="" />
                 </figure>
                 <h3 className="DualCards_title">
-                  Massage Therapy
+                  {t("massage_therapy")}
                 </h3>
                 <div className="DualCards_description">
                   <p>
-                    Hands-on muscle relief and relaxation therapy for stiffness, strain and stress. Massage supports your physiotherapy plan by easing tight muscles so movement work can progress.
+                    {t("hands_on_muscle_relief_and_relaxation")}
                   </p>
                 </div>
                 <AppointmentButton className="DualCards_button" />
@@ -445,18 +449,18 @@ export default function Page() {
             </article>
             <article className="DualCards_item">
               <figure className="DualCards_background" style={{"--background-opacity":"1"} as React.CSSProperties}>
-                <img className="Image" src="/images/cupping.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="Glass cupping vessels and individually packaged needles on a treatment tray" />
+                <img className="Image" src="/images/cupping.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("glass_cupping_vessels_and_individually_packaged")} />
               </figure>
               <div className="DualCards_content">
                 <figure className="DualCards_media">
                   <img className="Image" src="/images/acupuncture.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="" />
                 </figure>
                 <h3 className="DualCards_title">
-                  Cupping & Dry Needling
+                  {t("cupping_dry_needling")}
                 </h3>
                 <div className="DualCards_description">
                   <p>
-                    Focused treatment for muscle tension and trigger points. Dry needling releases tight knots, while cupping increases blood flow and helps tissue recover, relieving stubborn neck, shoulder and back tension.
+                    {t("focused_treatment_for_muscle_tension_and")}
                   </p>
                 </div>
                 <AppointmentButton className="DualCards_button" />
@@ -467,30 +471,26 @@ export default function Page() {
         <section className="BlockTextTrail" data-layout-theme="dark" data-background="--color-brown">
           <div className="BlockTextTrail_wrapper">
             <p className="BlockTextTrail_text BlockTextTrail_text-surtitle">
-              Home treatment
+              {t("home_treatment")}
             </p>
             <h2 className="BlockTextTrail_text BlockTextTrail_text-title">
-              Care that comes to your home
+              {t("care_that_comes_to_your_home")}
             </h2>
             <div className="BlockTextTrail_text BlockTextTrail_text-description">
               <p>
-                For elderly patients, stroke survivors and anyone recovering from major surgery, our therapist visits you at home with guided exercises, fall-risk assessment and support for your family.
+                {t("for_elderly_patients_stroke_survivors_and")}
               </p>
             </div>
             <div className="BlockTextTrail_text BlockTextTrail_text-more-description">
               <p>
-                Same-day appointments
-                <br />
-                Home treatment available
-                <br />
-                Clear follow-up care
+                {t.rich("same_day_appointmentshome_treatment_availableclear_follow", { br: () => <br /> })}
               </p>
             </div>
-            <a className="ButtonPrimary BlockTextTrail_button" href="/about_us/">
+            <a className="ButtonPrimary BlockTextTrail_button" href={getPathname({ locale, href: "/about_us/" })}>
               <div className="ButtonPrimary_wrapper">
                 <div className="ButtonPrimary_label">
                   <span>
-                    See home care
+                    {t("see_home_care")}
                   </span>
                 </div>
                 <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -501,7 +501,7 @@ export default function Page() {
         <section className="BlockFaq" data-layout-theme="dark" data-background="--color-black">
           <div className="BlockFaq_wrapper">
             <h2 className="BlockFaq_title">
-              Physiotherapy FAQ
+              {t("physiotherapy_faq")}
             </h2>
             <ul className="FaqList">
               <li className="FaqList_item">
@@ -510,7 +510,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1441782130" aria-controls="faq-section-1441782130" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What happens at my first physiotherapy visit?
+                          {t("what_happens_at_my_first_physiotherapy")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -521,7 +521,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1441782130" aria-labelledby="faq-1441782130" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Your first visit includes an OPD consultation and hands-on assessment of your pain, joint mobility, muscle strength and movement patterns. Sudeep Dhital then explains the likely cause and agrees a clear recovery plan with you.
+                        {t("your_first_visit_includes_an_opd")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -539,7 +539,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1962625810" aria-controls="faq-section-1962625810" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Which conditions do you treat?
+                          {t("which_conditions_do_you_treat")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -550,10 +550,10 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1962625810" aria-labelledby="faq-1962625810" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <div>
-                        <div role="feed" aria-label="Chat messages" aria-describedby="_r_2tm_">
+                        <div role="feed" aria-label={t("chat_messages")} aria-describedby="_r_2tm_">
                           <div>
                             <div>
-                              <div tabIndex={0} role="article" aria-setsize={326} aria-posinset={326} aria-label="Message 326 of 326">
+                              <div tabIndex={0} role="article" aria-setsize={326} aria-posinset={326} aria-label={t("message_326_of_326")}>
                                 <div>
                                   <div>
                                     <div>
@@ -563,7 +563,7 @@ export default function Page() {
                                             <div>
                                               <div>
                                                 <p dir="ltr">
-                                                  We help with back pain and sciatica, neck pain, headaches and migraines, knee, feet and ankle pain, sports injuries, frozen shoulder, and recovery after surgery or stroke. If you are unsure, message us on WhatsApp and ask.
+                                                  {t("we_help_with_back_pain_and")}
                                                 </p>
                                               </div>
                                             </div>
@@ -594,7 +594,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1704790152" aria-controls="faq-section-1704790152" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Do I need to book in advance?
+                          {t("do_i_need_to_book_in")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -605,7 +605,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1704790152" aria-labelledby="faq-1704790152" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Same-day appointments are available, and the clinic is open daily from 8 AM to 7 PM. Booking ahead by phone or WhatsApp on +977-9849762189 helps us keep your preferred time.
+                        {t("same_day_appointments_are_available_and")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -623,7 +623,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1473313910" aria-controls="faq-section-1473313910" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What should I bring to my appointment?
+                          {t("what_should_i_bring_to_my")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -634,7 +634,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1473313910" aria-labelledby="faq-1473313910" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Wear comfortable clothing you can move in, and bring any recent reports, scans or lab results you have. If you take regular medication, bring the list so your plan fits your full health picture.
+                        {t("wear_comfortable_clothing_you_can_move")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -652,7 +652,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1088519303" aria-controls="faq-section-1088519303" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Do you offer treatment at home?
+                          {t("do_you_offer_treatment_at_home")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -663,7 +663,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1088519303" aria-labelledby="faq-1088519303" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. Home treatment is arranged for patients who find travel difficult, including elderly patients, stroke survivors and people recovering from major surgery. Visits include guided exercises and advice for family members.
+                        {t("yes_home_treatment_is_arranged_for")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -681,7 +681,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1551019726" aria-controls="faq-section-1551019726" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What is cupping and dry needling?
+                          {t("what_is_cupping_and_dry_needling")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -692,7 +692,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1551019726" aria-labelledby="faq-1551019726" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Dry needling uses fine, sterile needles in tight muscle trigger points to release knots and improve blood flow. Cupping uses suction to lift tissue and support healing. Both are used for stubborn muscle tension when massage alone is not enough.
+                        {t("dry_needling_uses_fine_sterile_needles")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -710,7 +710,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1832766360" aria-controls="faq-section-1832766360" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Where is the clinic and how do I reach you?
+                          {t("where_is_the_clinic_and_how")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -721,7 +721,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1832766360" aria-labelledby="faq-1832766360" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Complete Healthcare and Rehabilitation Center Pvt. Ltd. is at Kathmandu-16, Bypass, Kathmandu, Nepal. Call or WhatsApp +977-9849762189, or email completehealthcare20@gmail.com. We are open daily, 8 AM to 7 PM.
+                        {t("complete_healthcare_and_rehabilitation_center_pvt")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -736,10 +736,10 @@ export default function Page() {
               <li className="FaqList_item">
                 <article className="FaqItem">
                   <h3 className="FaqItem_title">
-                    <a className="FaqItem_button" href="/faq/">
+                    <a className="FaqItem_button" href={getPathname({ locale, href: "/faq/" })}>
                       <span className="FaqItem_label">
                         <span>
-                          View all FAQs
+                          {t("view_all_faqs")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">

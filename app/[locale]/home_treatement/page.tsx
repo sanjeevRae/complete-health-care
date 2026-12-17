@@ -1,12 +1,18 @@
-import AppointmentButton from '../../components/AppointmentButton';
+import { getTranslations } from 'next-intl/server';
+import { resolveLocale, type LocalizedRoute } from '@/i18n/locale';
+import { getPathname } from '@/i18n/navigation';
+import AppointmentButton from '@/components/AppointmentButton';
 import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
-  title: "Home Treatment Physiotherapy in Kathmandu | Complete Healthcare",
-  description: "Home treatment physiotherapy in Kathmandu from Complete Healthcare and Rehabilitation Center. Care at home for elderly patients, stroke survivors and post-surgery recovery, led by Sudeep Dhital.",
-};
+export async function generateMetadata({ params }: LocalizedRoute): Promise<Metadata> {
+  const locale = await resolveLocale(params);
+  const t = await getTranslations({ locale, namespace: 'home_treatement' });
+  return { title: t('meta_title'), description: t('meta_description') };
+}
 
-export default function Page() {
+export default async function Page({ params }: LocalizedRoute) {
+  const locale = await resolveLocale(params);
+  const t = await getTranslations({ locale, namespace: 'home_treatement' });
   return (
     <>
       <div className="PageFitness">
@@ -14,11 +20,11 @@ export default function Page() {
           <div className="BlockHero_wrapper">
             <div className="BlockHero_content">
               <h1 className="BlockHero_title">
-                Home Treatment
+                {t("home_treatment")}
               </h1>
             </div>
             <figure className="BlockHero_background" style={{"--media-opacity":"0.9"} as React.CSSProperties}>
-              <img className="Image" src="/images/home-therapy.webp" loading="eager" decoding="async" fetchPriority="high" width={1173} height={665} draggable={false} alt="A physiotherapist guides an older woman through an arm exercise in her living room" />
+              <img className="Image" src="/images/home-therapy.webp" loading="eager" decoding="async" fetchPriority="high" width={1173} height={665} draggable={false} alt={t("a_physiotherapist_guides_an_older_woman")} />
             </figure>
           </div>
         </section>
@@ -26,17 +32,15 @@ export default function Page() {
           <div className="BlockTextSteps_wrapper">
             <article className="BlockTextSteps_item">
               <p className="BlockTextSteps_text BlockTextSteps_text-description">
-                Complete Healthcare brings physiotherapy and rehabilitation care to your home in Kathmandu, guided by lead clinician Sudeep Dhital.
+                {t("complete_healthcare_brings_physiotherapy_and_rehabilitation")}
               </p>
             </article>
             <article className="BlockTextSteps_item">
               <p className="BlockTextSteps_text BlockTextSteps_text-description">
-                Designed for elderly patients, stroke survivors and people recovering from surgery who find travelling to a clinic difficult or painful.
+                {t("designed_for_elderly_patients_stroke_survivors")}
               </p>
               <p className="BlockTextSteps_text BlockTextSteps_text-more-description">
-                Open daily: 8 AM - 7 PM
-                <br />
-                Same-day appointments available
+                {t.rich("open_daily_8_am_7_pmsame", { br: () => <br /> })}
               </p>
             </article>
             <div className="BlockTextSteps_item" aria-hidden="true"></div>
@@ -46,17 +50,17 @@ export default function Page() {
           <div className="TextCenter TextCenter-dark">
             <div className="TextCenter_wrapper TextCenter_wrapper-large TextCenter_wrapper-spacing-small">
               <p className="TextCenter_text TextCenter_text-surtitle">
-                Home Treatment
+                {t("home_treatment")}
               </p>
               <h2 className="TextCenter_text TextCenter_text-title">
-                Three Areas of Home Care
+                {t("three_areas_of_home_care")}
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  Our home treatment covers assessment and safety, movement and rehabilitation, and daily living support for you and your family. Every visit is planned around your condition, your home and your recovery goals, with clear follow-up care.
+                  {t("our_home_treatment_covers_assessment_and")}
                 </p>
               </div>
-              <AppointmentButton className="TextCenter_button" label="Book a home visit" />
+              <AppointmentButton className="TextCenter_button" label={t("book_a_home_visit")} />
             </div>
           </div>
           <div className="Accordions" data-animation-out="next" style={{"--accordions-length":"3"} as React.CSSProperties}>
@@ -69,7 +73,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-1712407615" aria-controls="accordion-section-1712407615" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Area 1: Home Assessment & Safety
+                              {t("area_1_home_assessment_safety")}
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -80,35 +84,33 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-1712407615" aria-labelledby="accordion-1712407615" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            We begin by understanding your condition, your mobility and your home environment. A careful assessment helps us plan safe, practical treatment and reduce the risk of slips and falls at home.
+                            {t("we_begin_by_understanding_your_condition")}
                             <span className="Apple-converted-space"></span>
                           </p>
                           <p>
-                            <em>
-                              What we check
-                            </em>
+                            {t.rich("what_we_check", { em1: chunks => <em>{chunks}</em> })}
                           </p>
                           <ul>
                             <li>
-                              Your pain, stiffness, strength and range of motion
+                              {t("your_pain_stiffness_strength_and_range")}
                             </li>
                             <li>
-                              Balance, walking and safe movement around the home
+                              {t("balance_walking_and_safe_movement_around")}
                             </li>
                             <li>
-                              Slip and fall risks in the bedroom, bathroom and stairs
+                              {t("slip_and_fall_risks_in_the")}
                             </li>
                             <li>
-                              Bed, chair and toilet transfers
+                              {t("bed_chair_and_toilet_transfers")}
                             </li>
                             <li>
-                              Daily routines and the support available from family
+                              {t("daily_routines_and_the_support_available")}
                             </li>
                             <li>
-                              Recovery goals that matter to you
+                              {t("recovery_goals_that_matter_to_you")}
                             </li>
                             <li>
-                              A clear home exercise and follow-up plan
+                              {t("a_clear_home_exercise_and_follow")}
                             </li>
                           </ul>
                         </div>
@@ -127,7 +129,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-114894596" aria-controls="accordion-section-114894596" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Area 2: Movement & Rehabilitation
+                              {t("area_2_movement_rehabilitation")}
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -138,51 +140,47 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-114894596" aria-labelledby="accordion-114894596" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            Guided physiotherapy at home to rebuild strength, mobility and confidence after stroke, surgery, injury or a long period of rest.
+                            {t("guided_physiotherapy_at_home_to_rebuild")}
                           </p>
                           <p>
-                            <em>
-                              What care includes
-                            </em>
+                            {t.rich("what_care_includes", { em1: chunks => <em>{chunks}</em> })}
                           </p>
                           <ul>
                             <li>
-                              Passive and active range-of-motion exercises
+                              {t("passive_and_active_range_of_motion")}
                             </li>
                             <li>
-                              Strengthening and mobility training
+                              {t("strengthening_and_mobility_training")}
                             </li>
                             <li>
-                              Balance and walking practice
+                              {t("balance_and_walking_practice")}
                             </li>
                             <li>
-                              Pain and stiffness management
+                              {t("pain_and_stiffness_management")}
                             </li>
                             <li>
-                              Breathing and circulation exercises
+                              {t("breathing_and_circulation_exercises")}
                             </li>
                             <li>
-                              Progress review and plan updates at every visit
+                              {t("progress_review_and_plan_updates_at")}
                             </li>
                             <li></li>
                           </ul>
                           <p>
-                            <em>
-                              Our approach
-                            </em>
+                            {t.rich("our_approach", { em1: chunks => <em>{chunks}</em> })}
                           </p>
                           <ul>
                             <li>
-                              Hands-on, one-to-one physiotherapy care
+                              {t("hands_on_one_to_one_physiotherapy")}
                             </li>
                             <li>
-                              Exercises matched to your ability on the day
+                              {t("exercises_matched_to_your_ability_on")}
                             </li>
                             <li>
-                              Focus on safe technique and steady consistency
+                              {t("focus_on_safe_technique_and_steady")}
                             </li>
                             <li>
-                              Clear follow-up so recovery keeps moving
+                              {t("clear_follow_up_so_recovery_keeps")}
                             </li>
                           </ul>
                         </div>
@@ -201,7 +199,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-1974555578" aria-controls="accordion-section-1974555578" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Area 3: Daily Living & Family Support
+                              {t("area_3_daily_living_family_support")}
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -212,30 +210,28 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-1974555578" aria-labelledby="accordion-1974555578" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            Recovery is also about everyday life. We help you relearn daily tasks step by step, and we teach family members how to support you safely between visits.
+                            {t("recovery_is_also_about_everyday_life")}
                             <span className="Apple-converted-space"></span>
                           </p>
                           <p>
-                            <em>
-                              What we support
-                            </em>
+                            {t.rich("what_we_support", { em1: chunks => <em>{chunks}</em> })}
                           </p>
                           <ul>
                             <li>
-                              Walking, sitting and standing with confidence
+                              {t("walking_sitting_and_standing_with_confidence")}
                             </li>
                             <li>
-                              Dressing, bathing and personal care routines
+                              {t("dressing_bathing_and_personal_care_routines")}
                             </li>
                             <li>
-                              Safe transfers between bed, chair and toilet
+                              {t("safe_transfers_between_bed_chair_and")}
                               <span className="Apple-converted-space"></span>
                             </li>
                             <li>
-                              Family education on safe assistance
+                              {t("family_education_on_safe_assistance")}
                             </li>
                             <li>
-                              Home safety advice for daily living
+                              {t("home_safety_advice_for_daily_living")}
                             </li>
                           </ul>
                         </div>
@@ -254,17 +250,17 @@ export default function Page() {
                 <ul className="AccordionCarousel_list">
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/stair-practice.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A therapist supports an older woman as she practices climbing stairs at home" />
+                      <img className="Image" src="/images/stair-practice.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_therapist_supports_an_older_woman")} />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/seated-exercise.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="An older man practices a seated leg exercise with a resistance band at home" />
+                      <img className="Image" src="/images/seated-exercise.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("an_older_man_practices_a_seated")} />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/assisted-walking.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A family member supports an older woman as she walks at home" />
+                      <img className="Image" src="/images/assisted-walking.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_family_member_supports_an_older")} />
                     </figure>
                   </li>
                 </ul>
@@ -272,7 +268,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="0" aria-disabled="true">
                       <span className="AccordionCarousel_buttonLabel">
-                        Area 1: Home Assessment & Safety
+                        {t("area_1_home_assessment_safety")}
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -283,7 +279,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="1" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Area 2: Movement & Rehabilitation
+                        {t("area_2_movement_rehabilitation")}
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -294,7 +290,7 @@ export default function Page() {
                   <li>
                     <button className="AccordionCarousel_button" data-index="2" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Area 3: Daily Living & Family Support
+                        {t("area_3_daily_living_family_support")}
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -311,91 +307,91 @@ export default function Page() {
           <article className="TextMedia TextMedia-row-reverse">
             <div className="TextMedia_wrapper">
               <p className="TextMedia_surtitle">
-                Assessment
+                {t("assessment")}
               </p>
               <h2 className="TextMedia_title">
-                Assessment and Personalised Home Care Plan
+                {t("assessment_and_personalised_home_care_plan")}
               </h2>
               <div className="TextMedia_content">
                 <p>
-                  Good home treatment starts with a clear picture of where you are today. During assessment we look at:
+                  {t("good_home_treatment_starts_with_a")}
                 </p>
                 <ul>
                   <li>
-                    Mobility and joint function
+                    {t("mobility_and_joint_function")}
                   </li>
                   <li>
-                    Balance and walking safety
+                    {t("balance_and_walking_safety")}
                   </li>
                   <li>
-                    Muscle strength
+                    {t("muscle_strength")}
                   </li>
                   <li>
-                    Pain and stiffness
+                    {t("pain_and_stiffness")}
                   </li>
                   <li>
-                    Daily living ability
+                    {t("daily_living_ability")}
                   </li>
                 </ul>
                 <p>
-                  From there, Sudeep Dhital builds a personalised home care plan that may include:
+                  {t("from_there_sudeep_dhital_builds_a")}
                 </p>
                 <ul>
                   <li>
-                    Guided physiotherapy sessions at home
+                    {t("guided_physiotherapy_sessions_at_home")}
                   </li>
                   <li>
-                    A simple home exercise programme
+                    {t("a_simple_home_exercise_programme")}
                   </li>
                   <li>
-                    Family training and safety guidance
+                    {t("family_training_and_safety_guidance")}
                   </li>
                   <li>
-                    Follow-up visits to review progress
+                    {t("follow_up_visits_to_review_progress")}
                   </li>
                 </ul>
               </div>
-              <AppointmentButton className="TextMedia_button" label="Book an assessment" />
+              <AppointmentButton className="TextMedia_button" label={t("book_an_assessment")} />
             </div>
             <figure className="TextMedia_media">
-              <img className="Image" src="/images/care-plan.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A physiotherapist takes notes while discussing a home care plan with an older couple" />
+              <img className="Image" src="/images/care-plan.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_physiotherapist_takes_notes_while_discussing")} />
             </figure>
           </article>
           <article className="TextMedia TextMedia-row">
             <div className="TextMedia_wrapper">
               <p className="TextMedia_surtitle">
-                Our care
+                {t("our_care")}
               </p>
               <h2 className="TextMedia_title">
-                Sudeep Dhital’s care philosophy
+                {t("sudeep_dhital_s_care_philosophy")}
               </h2>
               <div className="TextMedia_content">
                 <p>
-                  Our care philosophy centres on hands-on assessment, honest guidance and steady follow-up, so patients and families always know the next step.
+                  {t("our_care_philosophy_centres_on_hands")}
                 </p>
                 <ul>
                   <li>
-                    One-to-one physiotherapy at home
+                    {t("one_to_one_physiotherapy_at_home")}
                   </li>
                   <li>
-                    Care for elderly, stroke and post-surgery patients
+                    {t("care_for_elderly_stroke_and_post")}
                   </li>
                   <li>
-                    Clear home exercise plans and guidance
+                    {t("clear_home_exercise_plans_and_guidance")}
                   </li>
                   <li>
-                    Family education on safe transfers
+                    {t("family_education_on_safe_transfers")}
                     <span className="Apple-converted-space"></span>
                   </li>
                   <li>
-                    Regular reassessment as you recover
+                    {t("regular_reassessment_as_you_recover")}
                   </li>
                 </ul>
               </div>
-              <AppointmentButton className="TextMedia_button" label="Book a home visit" />
+              <AppointmentButton className="TextMedia_button" label={t("book_a_home_visit")} />
             </div>
             <figure className="TextMedia_media">
-              <img className="Image" src="/images/supportive-care.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A therapist gently holds an older patient’s hand" />
+              <img className="Image" src="/images/supportive-care.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_therapist_gently_holds_an_older")} />
             </figure>
           </article>
         </section>
@@ -403,17 +399,17 @@ export default function Page() {
           <div className="TextCenter TextCenter-dark">
             <div className="TextCenter_wrapper TextCenter_wrapper-small TextCenter_wrapper-spacing-none">
               <p className="TextCenter_text TextCenter_text-surtitle">
-                Why choose us?
+                {t("why_choose_us")}
               </p>
               <h2 className="TextCenter_text TextCenter_text-title">
-                The Complete Healthcare difference
+                {t("the_complete_healthcare_difference")}
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  Complete Healthcare and Rehabilitation Center Pvt. Ltd. brings physiotherapy, rehabilitation, OPD consultation and lab support together in Kathmandu-16, Bypass, and brings the same care to your home when travelling is hard.
+                  {t("complete_healthcare_and_rehabilitation_center_pvt")}
                 </p>
               </div>
-              <AppointmentButton className="TextCenter_button" label="Book a home visit" />
+              <AppointmentButton className="TextCenter_button" label={t("book_a_home_visit")} />
             </div>
           </div>
           <ul className="BlockTextList_list">
@@ -422,10 +418,10 @@ export default function Page() {
                 01
               </div>
               <h3 className="BlockTextList_text BlockTextList_text-title">
-                Personalised
+                {t("personalised")}
               </h3>
               <p className="BlockTextList_text BlockTextList_text-description">
-                No two recoveries are the same. Your home care plan is built around your condition, your home and your goals, and it changes as you get stronger.
+                {t("no_two_recoveries_are_the_same")}
               </p>
             </li>
             <li className="BlockTextList_item">
@@ -433,10 +429,10 @@ export default function Page() {
                 02
               </div>
               <h3 className="BlockTextList_text BlockTextList_text-title">
-                Hands-on care
+                {t("hands_on_care")}
               </h3>
               <p className="BlockTextList_text BlockTextList_text-description">
-                Treatment is led by Sudeep Dhital with practical, hands-on physiotherapy and clear guidance at every visit, in the clinic or at home.
+                {t("treatment_is_led_by_sudeep_dhital")}
               </p>
             </li>
             <li className="BlockTextList_item">
@@ -444,10 +440,10 @@ export default function Page() {
                 03
               </div>
               <h3 className="BlockTextList_text BlockTextList_text-title">
-                Family involved
+                {t("family_involved")}
               </h3>
               <p className="BlockTextList_text BlockTextList_text-description">
-                Family members learn safe transfers, home exercises and daily support, so recovery continues confidently between visits.
+                {t("family_members_learn_safe_transfers_home")}
               </p>
             </li>
           </ul>
@@ -456,17 +452,17 @@ export default function Page() {
           <div className="TextCenter TextCenter-light">
             <div className="TextCenter_wrapper TextCenter_wrapper-small TextCenter_wrapper-spacing-none">
               <p className="TextCenter_text TextCenter_text-surtitle">
-                Home visits
+                {t("home_visits")}
               </p>
               <h2 className="TextCenter_text TextCenter_text-title">
-                Types of Home Care Visits
+                {t("types_of_home_care_visits")}
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  From the first assessment to family training, our home visits in Kathmandu support elderly patients, stroke survivors and people recovering from surgery. Same-day appointments are available, open daily 8 AM to 7 PM.
+                  {t("from_the_first_assessment_to_family")}
                 </p>
               </div>
-              <AppointmentButton className="TextCenter_button" label="Book a home visit" />
+              <AppointmentButton className="TextCenter_button" label={t("book_a_home_visit")} />
             </div>
           </div>
           <div className="Events">
@@ -474,90 +470,90 @@ export default function Page() {
               <li className="Events_item">
                 <article className="EventItem">
                   <figure className="EventItem_media">
-                    <img className="Image" src="/images/home-assessment.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A physiotherapist speaks with an older woman in her living room" />
+                    <img className="Image" src="/images/home-assessment.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_physiotherapist_speaks_with_an_older")} />
                   </figure>
                   <div className="EventItem_content EventItem_content-even">
                     <h3 className="EventItem_text EventItem_text-title">
-                      First Home Assessment
+                      {t("first_home_assessment")}
                     </h3>
                     <div className="EventItem_text EventItem_text-description">
                       <p>
-                        A first visit to understand your condition, check mobility and home safety, and agree a personalised recovery plan with clear next steps for you and your family.
+                        {t("a_first_visit_to_understand_your")}
                       </p>
                     </div>
-                    <AppointmentButton className="EventItem_button" label="Book this visit" />
+                    <AppointmentButton className="EventItem_button" label={t("book_this_visit")} />
                   </div>
                 </article>
               </li>
               <li className="Events_item">
                 <article className="EventItem">
                   <figure className="EventItem_media">
-                    <img className="Image" src="/images/daily-activities.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="An older man practices lifting a cup with his therapist nearby" />
+                    <img className="Image" src="/images/daily-activities.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("an_older_man_practices_lifting_a")} />
                   </figure>
                   <div className="EventItem_content EventItem_content-odd">
                     <h3 className="EventItem_text EventItem_text-title">
-                      Stroke Recovery at Home
+                      {t("stroke_recovery_at_home")}
                     </h3>
                     <div className="EventItem_text EventItem_text-description">
                       <p>
-                        Consistent rehabilitation at home after a stroke, with range-of-motion exercises, balance and walking practice, and support to relearn daily movements in a familiar place.
+                        {t("consistent_rehabilitation_at_home_after_a")}
                       </p>
                     </div>
-                    <AppointmentButton className="EventItem_button" label="Book this visit" />
+                    <AppointmentButton className="EventItem_button" label={t("book_this_visit")} />
                   </div>
                 </article>
               </li>
               <li className="Events_item">
                 <article className="EventItem">
                   <figure className="EventItem_media">
-                    <img className="Image" src="/images/knee-brace.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A therapist checks the fit of a knee brace during a home visit" />
+                    <img className="Image" src="/images/knee-brace.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_therapist_checks_the_fit_of")} />
                   </figure>
                   <div className="EventItem_content EventItem_content-even">
                     <h3 className="EventItem_text EventItem_text-title">
-                      Post-Surgery Recovery
+                      {t("post_surgery_recovery")}
                     </h3>
                     <div className="EventItem_text EventItem_text-description">
                       <p>
-                        Guided rehabilitation at home after orthopaedic surgery, helping manage swelling and stiffness while safely restoring movement, strength and confidence step by step.
+                        {t("guided_rehabilitation_at_home_after_orthopaedic")}
                       </p>
                     </div>
-                    <AppointmentButton className="EventItem_button" label="Book this visit" />
+                    <AppointmentButton className="EventItem_button" label={t("book_this_visit")} />
                   </div>
                 </article>
               </li>
               <li className="Events_item">
                 <article className="EventItem">
                   <figure className="EventItem_media">
-                    <img className="Image" src="/images/walker-support.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A therapist helps an older man stand with a walking frame at home" />
+                    <img className="Image" src="/images/walker-support.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_therapist_helps_an_older_man")} />
                   </figure>
                   <div className="EventItem_content EventItem_content-odd">
                     <h3 className="EventItem_text EventItem_text-title">
-                      Elderly Mobility & Balance
+                      {t("elderly_mobility_balance")}
                     </h3>
                     <div className="EventItem_text EventItem_text-description">
                       <p>
-                        Gentle strengthening, balance training and fall-risk assessment for elderly patients, supporting safer walking and more confident daily living at home.
+                        {t("gentle_strengthening_balance_training_and_fall")}
                       </p>
                     </div>
-                    <AppointmentButton className="EventItem_button" label="Book this visit" />
+                    <AppointmentButton className="EventItem_button" label={t("book_this_visit")} />
                   </div>
                 </article>
               </li>
               <li className="Events_item">
                 <article className="EventItem">
                   <figure className="EventItem_media">
-                    <img className="Image" src="/images/family-training.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A physiotherapist demonstrates an arm exercise to an older woman and her family member" />
+                    <img className="Image" src="/images/family-training.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_physiotherapist_demonstrates_an_arm_exercise")} />
                   </figure>
                   <div className="EventItem_content EventItem_content-even">
                     <h3 className="EventItem_text EventItem_text-title">
-                      Family Training Visit
+                      {t("family_training_visit")}
                     </h3>
                     <div className="EventItem_text EventItem_text-description">
                       <p>
-                        Practical training for family members on safe transfers, assisted exercises and daily care, so you can support your loved one safely between physiotherapy visits.
+                        {t("practical_training_for_family_members_on")}
                       </p>
                     </div>
-                    <AppointmentButton className="EventItem_button" label="Book this visit" />
+                    <AppointmentButton className="EventItem_button" label={t("book_this_visit")} />
                   </div>
                 </article>
               </li>
@@ -567,27 +563,23 @@ export default function Page() {
         <section className="BlockTextTrail" data-layout-theme="dark" data-background="--color-brown">
           <div className="BlockTextTrail_wrapper">
             <h2 className="BlockTextTrail_text BlockTextTrail_text-title">
-              Care at home, without the journey
+              {t("care_at_home_without_the_journey")}
             </h2>
             <div className="BlockTextTrail_text BlockTextTrail_text-description">
               <p>
-                If travelling to the clinic is difficult, Complete Healthcare can come to you. Book a home visit and start recovery where you feel most comfortable.
+                {t("if_travelling_to_the_clinic_is")}
               </p>
             </div>
             <div className="BlockTextTrail_text BlockTextTrail_text-more-description">
               <p>
-                home treatment available
-                <br />
-                same-day appointments
-                <br />
-                clear follow-up care
+                {t.rich("home_treatment_availablesame_day_appointmentsclear_follow", { br: () => <br /> })}
               </p>
             </div>
-            <a className="ButtonPrimary BlockTextTrail_button" href="/about_us/">
+            <a className="ButtonPrimary BlockTextTrail_button" href={getPathname({ locale, href: "/about_us/" })}>
               <div className="ButtonPrimary_wrapper">
                 <div className="ButtonPrimary_label">
                   <span>
-                    Book a home visit
+                    {t("book_a_home_visit")}
                   </span>
                 </div>
                 <div className="ButtonPrimary_border" aria-hidden="true"></div>
@@ -598,7 +590,7 @@ export default function Page() {
         <section className="BlockFaq" data-layout-theme="dark" data-background="--color-black">
           <div className="BlockFaq_wrapper">
             <h2 className="BlockFaq_title">
-              Home Treatment FAQ
+              {t("home_treatment_faq")}
             </h2>
             <ul className="FaqList">
               <li className="FaqList_item">
@@ -607,7 +599,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1782633938" aria-controls="faq-section-1782633938" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Who is home treatment for?
+                          {t("who_is_home_treatment_for")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -618,17 +610,17 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1782633938" aria-labelledby="faq-1782633938" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Home treatment is designed for:
+                        {t("home_treatment_is_designed_for")}
                       </p>
                       <ul>
                         <li dir="ltr">
-                          Elderly patients who need mobility and balance support,
+                          {t("elderly_patients_who_need_mobility_and")}
                         </li>
                         <li dir="ltr">
-                          Stroke survivors rebuilding movement and daily skills, and
+                          {t("stroke_survivors_rebuilding_movement_and_daily")}
                         </li>
                         <li dir="ltr">
-                          People recovering from surgery or injury at home.
+                          {t("people_recovering_from_surgery_or_injury")}
                         </li>
                       </ul>
                     </div>
@@ -647,7 +639,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-162828749" aria-controls="faq-section-162828749" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          How do I book a home visit?
+                          {t("how_do_i_book_a_home")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -658,11 +650,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-162828749" aria-labelledby="faq-162828749" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Call or message us on WhatsApp at +977-9849762189, or book
-                        <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
-                          on WhatsApp
-                        </a>
-                        .
+                        {t.rich("call_or_message_us_on_whatsapp", { link1: chunks => <a href="https://wa.me/9779849762189?text=Hello%20Complete%20Healthcare%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">{chunks}</a> })}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -680,7 +668,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-2051192159" aria-controls="faq-section-2051192159" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Do I need a referral for home treatment?
+                          {t("do_i_need_a_referral_for")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -691,10 +679,10 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-2051192159" aria-labelledby="faq-2051192159" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <div>
-                        <div role="feed" aria-label="Chat messages" aria-describedby="_r_4a9_">
+                        <div role="feed" aria-label={t("chat_messages")} aria-describedby="_r_4a9_">
                           <div>
                             <div>
-                              <div tabIndex={0} role="article" aria-setsize={498} aria-posinset={498} aria-label="Message 498 of 498">
+                              <div tabIndex={0} role="article" aria-setsize={498} aria-posinset={498} aria-label={t("message_498_of_498")}>
                                 <div>
                                   <div>
                                     <div>
@@ -704,10 +692,10 @@ export default function Page() {
                                             <div>
                                               <div>
                                                 <p dir="ltr">
-                                                  No referral is needed. You can contact Complete Healthcare directly to discuss your condition and arrange a home visit in Kathmandu.
+                                                  {t("no_referral_is_needed_you_can")}
                                                 </p>
                                                 <p dir="ltr">
-                                                  If you have hospital discharge notes or reports, keeping them ready helps us plan your care.
+                                                  {t("if_you_have_hospital_discharge_notes")}
                                                 </p>
                                               </div>
                                             </div>
@@ -738,7 +726,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-609287635" aria-controls="faq-section-609287635" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What happens during the first home visit?
+                          {t("what_happens_during_the_first_home")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -749,7 +737,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-609287635" aria-labelledby="faq-609287635" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        We assess your pain, mobility, strength and home safety, discuss your recovery goals, and agree a personalised treatment and home exercise plan with clear follow-up.
+                        {t("we_assess_your_pain_mobility_strength")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -767,7 +755,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-2089567223" aria-controls="faq-section-2089567223" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          Can family members be involved in the care?
+                          {t("can_family_members_be_involved_in")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -778,7 +766,7 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-2089567223" aria-labelledby="faq-2089567223" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <p dir="ltr">
-                        Yes. We encourage family involvement and teach safe transfers, assisted exercises and daily support, so recovery continues confidently between visits.
+                        {t("yes_we_encourage_family_involvement_and")}
                       </p>
                     </div>
                     <div className="FaqItem_content-placeholder" aria-hidden="true">
@@ -796,7 +784,7 @@ export default function Page() {
                     <button className="FaqItem_button" id="faq-1827030668" aria-controls="faq-section-1827030668" aria-expanded="false">
                       <span className="FaqItem_label">
                         <span>
-                          What are the three areas of home care?
+                          {t("what_are_the_three_areas_of")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">
@@ -807,10 +795,10 @@ export default function Page() {
                   <div className="FaqItem_content" id="faq-section-1827030668" aria-labelledby="faq-1827030668" aria-hidden="true" role="region">
                     <div className="FaqItem_content-wrapper">
                       <div>
-                        <div role="feed" aria-label="Chat messages" aria-describedby="_r_2tm_">
+                        <div role="feed" aria-label={t("chat_messages")} aria-describedby="_r_2tm_">
                           <div>
                             <div>
-                              <div tabIndex={0} role="article" aria-setsize={330} aria-posinset={330} aria-label="Message 330 of 330">
+                              <div tabIndex={0} role="article" aria-setsize={330} aria-posinset={330} aria-label={t("message_330_of_330")}>
                                 <div>
                                   <div>
                                     <div>
@@ -820,13 +808,13 @@ export default function Page() {
                                             <div>
                                               <div>
                                                 <p dir="ltr">
-                                                  Home Assessment & Safety checks your condition and fall risks at home.
+                                                  {t("home_assessment_safety_checks_your_condition")}
                                                 </p>
                                                 <p dir="ltr">
-                                                  Movement & Rehabilitation rebuilds strength, mobility and walking.
+                                                  {t("movement_rehabilitation_rebuilds_strength_mobility_and")}
                                                 </p>
                                                 <p dir="ltr">
-                                                  Daily Living & Family Support helps with everyday tasks and family training.
+                                                  {t("daily_living_family_support_helps_with")}
                                                 </p>
                                               </div>
                                             </div>
@@ -854,10 +842,10 @@ export default function Page() {
               <li className="FaqList_item">
                 <article className="FaqItem">
                   <h3 className="FaqItem_title">
-                    <a className="FaqItem_button" href="/faq/">
+                    <a className="FaqItem_button" href={getPathname({ locale, href: "/faq/" })}>
                       <span className="FaqItem_label">
                         <span>
-                          View all FAQs
+                          {t("view_all_faqs")}
                         </span>
                       </span>
                       <span className="FaqItem_icon" aria-hidden="true">

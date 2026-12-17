@@ -1,11 +1,16 @@
+import { getTranslations } from 'next-intl/server';
+import { resolveLocale, type LocalizedRoute } from '@/i18n/locale';
 import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
-  title: "Contact Complete Healthcare | Physiotherapy Clinic in Kathmandu",
-  description: "Contact Complete Healthcare and Rehabilitation Center in Kathmandu-16, Bypass. Call or WhatsApp +977-9849762189, open daily 8 AM to 7 PM, same-day appointments.",
-};
+export async function generateMetadata({ params }: LocalizedRoute): Promise<Metadata> {
+  const locale = await resolveLocale(params);
+  const t = await getTranslations({ locale, namespace: 'contact' });
+  return { title: t('meta_title'), description: t('meta_description') };
+}
 
-export default function Page() {
+export default async function Page({ params }: LocalizedRoute) {
+  const locale = await resolveLocale(params);
+  const t = await getTranslations({ locale, namespace: 'contact' });
   return (
     <>
       <div className="PageCafe">
@@ -13,11 +18,11 @@ export default function Page() {
           <div className="BlockHero_wrapper">
             <div className="BlockHero_content">
               <h1 className="BlockHero_title">
-                Visit Complete Healthcare in Kathmandu
+                {t("visit_complete_healthcare_in_kathmandu")}
               </h1>
             </div>
             <figure className="BlockHero_background" style={{"--media-opacity":"0.9"} as React.CSSProperties}>
-              <img className="Image" src="/images/reception.webp" loading="eager" decoding="async" fetchPriority="high" width={1173} height={665} draggable={false} alt="A member of the clinic team welcomes a visitor at reception" />
+              <img className="Image" src="/images/reception.webp" loading="eager" decoding="async" fetchPriority="high" width={1173} height={665} draggable={false} alt={t("a_member_of_the_clinic_team")} />
             </figure>
           </div>
         </section>
@@ -25,18 +30,16 @@ export default function Page() {
           <div className="TextCenter TextCenter-light">
             <div className="TextCenter_wrapper TextCenter_wrapper-small TextCenter_wrapper-spacing-large">
               <h2 className="TextCenter_text TextCenter_text-title">
-                Contact Complete Healthcare
+                {t("contact_complete_healthcare")}
               </h2>
               <div className="TextCenter_text TextCenter_text-description">
                 <p>
-                  Complete Healthcare and Rehabilitation Center Pvt. Ltd. is a physiotherapy and rehabilitation clinic in Kathmandu-16, Bypass, led by Sudeep Dhital. Visit us for physiotherapy, massage therapy, steam therapy, home treatment, cupping and dry needling, acupuncture, OPD consultation and lab support.
+                  {t("complete_healthcare_and_rehabilitation_center_pvt")}
                 </p>
               </div>
               <div className="TextCenter_text TextCenter_text-more-description">
                 <p>
-                  Open daily 8 AM - 7 PM
-                  <br />
-                  Same-day appointments available
+                  {t.rich("open_daily_8_am_7_pmsame", { br: () => <br /> })}
                 </p>
               </div>
             </div>
@@ -53,7 +56,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-1618830283" aria-controls="accordion-section-1618830283" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Visit Us
+                              {t("visit_us")}
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -64,7 +67,7 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-1618830283" aria-labelledby="accordion-1618830283" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            You are welcome at our clinic in Kathmandu-16, Bypass, Kathmandu, Nepal. Complete Healthcare and Rehabilitation Center Pvt. Ltd. offers hands-on physiotherapy and rehabilitation care led by Sudeep Dhital, with clear assessment, treatment planning and follow-up for every patient.
+                            {t("you_are_welcome_at_our_clinic")}
                           </p>
                         </div>
                         <div className="AccordionItem_content-placeholder" aria-hidden="true">
@@ -82,7 +85,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-1949645373" aria-controls="accordion-section-1949645373" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Opening Hours
+                              {t("opening_hours")}
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -93,23 +96,23 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-1949645373" aria-labelledby="accordion-1949645373" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            We are open every day of the week, with same-day appointments available.
+                            {t("we_are_open_every_day_of")}
                           </p>
                           <ul>
                             <li>
-                              Open daily: 8 AM - 7 PM
+                              {t("open_daily_8_am_7_pm")}
                             </li>
                             <li>
-                              Same-day appointments available
+                              {t("same_day_appointments_available")}
                             </li>
                             <li>
-                              Clinic care and home treatment
+                              {t("clinic_care_and_home_treatment")}
                             </li>
                             <li>
-                              OPD consultation and lab support
+                              {t("opd_consultation_and_lab_support")}
                             </li>
                             <li>
-                              Call +977-9849762189 to book
+                              {t("call_977_9849762189_to_book")}
                             </li>
                           </ul>
                         </div>
@@ -128,7 +131,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-1480552488" aria-controls="accordion-section-1480552488" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Location & Directions
+                              {t("location_directions")}
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -139,35 +142,31 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-1480552488" aria-labelledby="accordion-1480552488" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            <em>
-                              Find the clinic
-                            </em>
+                            {t.rich("find_the_clinic", { em1: chunks => <em>{chunks}</em> })}
                           </p>
                           <ul>
                             <li>
-                              Complete Healthcare and Rehabilitation Center Pvt. Ltd.
+                              {t("complete_healthcare_and_rehabilitation_center_pvt_2")}
                             </li>
                             <li>
-                              Kathmandu-16, Bypass, Kathmandu, Nepal
+                              {t("kathmandu_16_bypass_kathmandu_nepal")}
                             </li>
                             <li>
-                              Open daily 8 AM - 7 PM
+                              {t("open_daily_8_am_7_pm_2")}
                             </li>
                           </ul>
                           <p>
-                            <em>
-                              Get directions
-                            </em>
+                            {t.rich("get_directions", { em1: chunks => <em>{chunks}</em> })}
                           </p>
                           <ul>
                             <li>
-                              See the clinic on Google Maps: https://maps.app.goo.gl/iALWfJoM2KaxyRMJ9
+                              {t("see_the_clinic_on_google_maps")}
                             </li>
                             <li>
-                              Call us on +977-9849762189 if you need help finding us
+                              {t("call_us_on_977_9849762189_if")}
                             </li>
                             <li>
-                              Home treatment is also available if travelling to the clinic is difficult
+                              {t("home_treatment_is_also_available_if")}
                               <span className="Apple-converted-space"></span>
                             </li>
                           </ul>
@@ -187,7 +186,7 @@ export default function Page() {
                         <button className="AccordionItem_button" id="accordion-789147070" aria-controls="accordion-section-789147070" aria-expanded="false">
                           <span className="AccordionItem_label">
                             <span>
-                              Call, WhatsApp & Book an Appointment
+                              {t("call_whatsapp_book_an_appointment")}
                             </span>
                           </span>
                           <span className="AccordionItem_icon" aria-hidden="true">
@@ -198,27 +197,27 @@ export default function Page() {
                       <div className="AccordionItem_content" id="accordion-section-789147070" aria-labelledby="accordion-789147070" aria-hidden="true" role="region">
                         <div className="AccordionItem_content-wrapper">
                           <p>
-                            The fastest way to reach us is by phone or WhatsApp. Message us to book an appointment, ask about home treatment, or discuss your symptoms with our team.
+                            {t("the_fastest_way_to_reach_us")}
                           </p>
                           <ul>
                             <li>
-                              Call: +977-9849762189
+                              {t("call_977_9849762189")}
                             </li>
                             <li>
-                              WhatsApp: +977-9849762189
+                              {t("whatsapp_977_9849762189")}
                               <span className="Apple-converted-space"></span>
                             </li>
                             <li>
-                              Email: completehealthcare20@gmail.com
+                              {t("email_completehealthcare20_gmail_com")}
                             </li>
                             <li>
-                              Open daily: 8 AM - 7 PM
+                              {t("open_daily_8_am_7_pm")}
                             </li>
                             <li>
-                              Same-day appointments available
+                              {t("same_day_appointments_available")}
                             </li>
                             <li>
-Book on WhatsApp: +977-9849762189
+{t("book_on_whatsapp_977_9849762189")}
                             </li>
                           </ul>
                         </div>
@@ -237,22 +236,22 @@ Book on WhatsApp: +977-9849762189
                 <ul className="AccordionCarousel_list">
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/treatment-room.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="Treatment table, exercise balls and resistance bands in a physiotherapy room" />
+                      <img className="Image" src="/images/treatment-room.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("treatment_table_exercise_balls_and_resistance")} />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/clinic-hours.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A clock beside the entrance to a physiotherapy room" />
+                      <img className="Image" src="/images/clinic-hours.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_clock_beside_the_entrance_to")} />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/kathmandu.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A tree-lined street in Kathmandu with green hills beyond the rooftops" />
+                      <img className="Image" src="/images/kathmandu.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_tree_lined_street_in_kathmandu")} />
                     </figure>
                   </li>
                   <li className="AccordionCarousel_item">
                     <figure className="AccordionCarousel_media">
-                      <img className="Image" src="/images/phone-booking.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt="A receptionist takes a call at the appointment desk" />
+                      <img className="Image" src="/images/phone-booking.webp" loading="lazy" decoding="async" width={556} height={696} draggable={false} alt={t("a_receptionist_takes_a_call_at")} />
                     </figure>
                   </li>
                 </ul>
@@ -260,7 +259,7 @@ Book on WhatsApp: +977-9849762189
                   <li>
                     <button className="AccordionCarousel_button" data-index="0" aria-disabled="true">
                       <span className="AccordionCarousel_buttonLabel">
-                        Visit Us
+                        {t("visit_us")}
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -271,7 +270,7 @@ Book on WhatsApp: +977-9849762189
                   <li>
                     <button className="AccordionCarousel_button" data-index="1" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Opening Hours
+                        {t("opening_hours")}
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -282,7 +281,7 @@ Book on WhatsApp: +977-9849762189
                   <li>
                     <button className="AccordionCarousel_button" data-index="2" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Location & Directions
+                        {t("location_directions")}
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
@@ -293,7 +292,7 @@ Book on WhatsApp: +977-9849762189
                   <li>
                     <button className="AccordionCarousel_button" data-index="3" aria-disabled="false">
                       <span className="AccordionCarousel_buttonLabel">
-                        Call, WhatsApp & Book an Appointment
+                        {t("call_whatsapp_book_an_appointment")}
                       </span>
                       <svg className="AccordionCarousel_buttonBorder" width={10} height={10} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="5" cy="5" r="4.625" stroke="currentColor" strokeWidth="0.75" strokeOpacity="0.4" />
