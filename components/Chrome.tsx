@@ -1,3 +1,5 @@
+import FooterLight from './FooterLight';
+
 export default function ChromeTop() {
   return (
     <>
@@ -134,7 +136,7 @@ export function ChromeBottom() {
     <>
       <footer className="Footer">
         <section className="FooterTop" data-layout-theme="dark">
-          <canvas className="FooterTop_canvas" aria-hidden="true"></canvas>
+          <FooterLight />
           <div className="FooterTop_wrapper">
             <h2 className="FooterTop_title">
               Begin your journey to recovery

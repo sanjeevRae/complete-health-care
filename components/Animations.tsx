@@ -5,6 +5,7 @@ import { usePathname, useRouter } from 'next/navigation';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
+import { setupConditionScroll } from './conditionScroll';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -301,72 +302,8 @@ export default function Animations() {
       });
     });
 
-    /* ---------- Services beam ---------- */
-    q('.BlockServices').forEach((section) => {
-      const items = q('.BlockServices_item', section);
-      items.forEach((item) => {
-        const wrap = one('.BlockServices_item-wrapper', item);
-        if (!wrap) return;
-        const el = item as HTMLElement;
-        const top = () => (section as HTMLElement).offsetTop + el.offsetTop;
-        gsap.timeline({
-          scrollTrigger: {
-            start: () => top() - window.innerHeight * 0.35,
-            end: () => top() + window.innerHeight * 1.06,
-            scrub: 0.6,
-          },
-        })
-          .fromTo(wrap, { opacity: 0, y: 90 }, { opacity: 1, y: 0, duration: 0.31, ease: 'power1.out' })
-          .to(wrap, { opacity: 1, duration: 0.38 })
-          .to(wrap, { opacity: 0, y: -90, duration: 0.31, ease: 'power1.in' });
-      });
-      const path = one<SVGPathElement>('.BlockServices_svgPath', section);
-      const svg = one<SVGSVGElement>('.BlockServices_svg', section);
-      const glow = one('.BlockServices_glow', section);
-      const buildPath = () => {
-        if (!path || !svg) return;
-        const sec = section.getBoundingClientRect();
-        const W = section.clientWidth, H = section.clientHeight;
-        svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
-        const pts: Array<[number, number]> = [[W / 2, -40]];
-        items.forEach((item, i) => {
-          const wrap = one('.BlockServices_item-wrapper', item);
-          if (!wrap) return;
-          const r = wrap.getBoundingClientRect();
-          const y = r.top - sec.top + r.height / 2;
-          const x = W < 768 ? W / 2 : i % 2 === 0 ? r.left - sec.left - 90 : r.right - sec.left + 90;
-          pts.push([x, y]);
-        });
-        pts.push([W / 2, H + 40]);
-        let d = `M ${pts[0][0]} ${pts[0][1]}`;
-        for (let i = 1; i < pts.length; i++) {
-          const [x0, y0] = pts[i - 1]; const [x1, y1] = pts[i];
-          const my = (y0 + y1) / 2;
-          d += ` C ${x0} ${my}, ${x1} ${my}, ${x1} ${y1}`;
-        }
-        path.setAttribute('d', d);
-        const len = path.getTotalLength();
-        path.style.strokeDasharray = `${len}`;
-        gsap.fromTo(path, { strokeDashoffset: len }, {
-          strokeDashoffset: 0, ease: 'none',
-          scrollTrigger: { trigger: section, start: 'top 75%', end: 'bottom 90%', scrub: 0.6 },
-        });
-        if (glow) {
-          const proxy = { p: 0 };
-          gsap.to(proxy, {
-            p: 1, ease: 'none',
-            scrollTrigger: { trigger: section, start: 'top 75%', end: 'bottom 90%', scrub: 0.6 },
-            onUpdate: () => {
-              const pt = path.getPointAtLength(len * proxy.p);
-              glow.style.left = `${pt.x - 40}px`;
-              glow.style.top = `${pt.y - 40}px`;
-            },
-          });
-        }
-      };
-      buildPath();
-      on(window, 'resize', buildPath);
-    });
+    const services = one('.BlockServices');
+    if (services) cleanups.push(setupConditionScroll(services, lenis));
 
     /* ---------- TextSteps ---------- */
     q('.BlockTextSteps_item').forEach((item) => {
@@ -490,53 +427,6 @@ export default function Animations() {
         scrollTrigger: { trigger: el, start: 'top 85%', once: true },
       });
     });
-
-    /* ---------- Footer canvases ---------- */
-    const drawDapple = (ctx: CanvasRenderingContext2D, w: number, h: number, t: number, base: boolean) => {
-      if (base) {
-        const g = ctx.createLinearGradient(0, 0, w, h);
-        g.addColorStop(0, '#c47a12'); g.addColorStop(0.45, '#e79a1e'); g.addColorStop(1, '#b96a00');
-        ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
-      }
-      ctx.save();
-      ctx.globalCompositeOperation = base ? 'source-over' : 'source-atop';
-      for (let i = 0; i < 70; i++) {
-        const seed = i * 137.5;
-        const x = ((seed * 7.13) % w) + Math.sin(t / 2600 + i) * 26;
-        const y = ((seed * 3.71) % h) + Math.cos(t / 3200 + i * 1.7) * 16;
-        const rx = 90 + ((seed * 11) % 240);
-        const ry = rx * 0.34;
-        const grad = ctx.createRadialGradient(x, y, 0, x, y, rx);
-        const light = i % 3 !== 0;
-        grad.addColorStop(0, light ? 'rgba(255,220,150,0.34)' : 'rgba(146,79,0,0.26)');
-        grad.addColorStop(1, 'rgba(255,214,130,0)');
-        ctx.fillStyle = grad;
-        ctx.beginPath();
-        ctx.ellipse(x, y, rx, ry, -0.6, 0, Math.PI * 2);
-        ctx.fill();
-      }
-      ctx.restore();
-    };
-    let raf = 0;
-    const canvases = q<HTMLCanvasElement>('.FooterTop_canvas');
-    const paint = (t: number) => {
-      canvases.forEach((canvas) => {
-        const rect = canvas.getBoundingClientRect();
-        if (rect.bottom < -100 || rect.top > window.innerHeight + 100) return;
-        const dpr = Math.min(window.devicePixelRatio || 1, 2);
-        const w = Math.max(2, Math.round(rect.width * dpr));
-        const h = Math.max(2, Math.round(rect.height * dpr));
-        if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
-        const ctx = canvas.getContext('2d');
-        if (!ctx) return;
-        ctx.clearRect(0, 0, w, h);
-        drawDapple(ctx, w, h, t, true);
-      });
-      raf = requestAnimationFrame(paint);
-    };
-    if (canvases.length && !reduced) raf = requestAnimationFrame(paint);
-    else if (canvases.length) paint(0);
-    cleanups.push(() => cancelAnimationFrame(raf));
 
     // Only the base of the second line of the footer wordmark ripples.
     const wordmarkUrl = '/footer-wordmark.png';

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Conditions from '../components/Conditions';
 
 export const metadata: Metadata = {
   title: "Complete Healthcare | Physiotherapy & Rehabilitation in Kathmandu",
@@ -64,90 +65,7 @@ export default function Page() {
             </p>
           </div>
         </section>
-        <section className="BlockServices" data-layout-theme="light">
-          <div className="BlockServices_path" aria-hidden="true">
-            <svg className="BlockServices_svg" preserveAspectRatio="none">
-              <path className="BlockServices_svgPath" d="" />
-            </svg>
-            <div className="BlockServices_glow">
-              <div className="BlockServices_glow-wrapper">
-                <div></div>
-              </div>
-            </div>
-          </div>
-          <div className="BlockServices_wrapper">
-            <article className="BlockServices_item">
-              <div className="BlockServices_item-wrapper">
-                <h2 className="BlockServices_text BlockServices_text-title">
-                  An elemental ethos
-                </h2>
-                <div className="BlockServices_text BlockServices_text-description">
-                  <p>
-                    Below the city streets, time flows differently. At Atera, find a new pace - one in harmony with the daily arc of the sun, gentle ripples at the shoreline and the slow lengthening of shadows.
-                  </p>
-                  <p>
-                    Discover a complete array of wellbeing experiences, from relaxing Hammam and Finnish saunas to invigorating vitality and cold plunge pools.
-                  </p>
-                </div>
-                <a className="ButtonPrimary BlockServices_button" href="/physiotherapy/">
-                  <div className="ButtonPrimary_wrapper">
-                    <div className="ButtonPrimary_label">
-                      <span>
-                        Discover the bathhouse
-                      </span>
-                    </div>
-                    <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                  </div>
-                </a>
-              </div>
-            </article>
-            <article className="BlockServices_item">
-              <div className="BlockServices_item-wrapper">
-                <h2 className="BlockServices_text BlockServices_text-title">
-                  Treatments and bathing journeys
-                </h2>
-                <div className="BlockServices_text BlockServices_text-description">
-                  <p>
-                    Atera’s bathing journeys and signature rituals are powered by Elemis and Comfort Zone, balancing science-backed formulations with integrity. Choose a tailored bathing experience, facial, body treatment or massage from our exclusive spa menu. It’s time for a brighter you.
-                  </p>
-                </div>
-                <a className="ButtonPrimary BlockServices_button" href="/treatments/">
-                  <div className="ButtonPrimary_wrapper">
-                    <div className="ButtonPrimary_label">
-                      <span>
-                        Our treatments
-                      </span>
-                    </div>
-                    <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                  </div>
-                </a>
-              </div>
-            </article>
-            <article className="BlockServices_item">
-              <div className="BlockServices_item-wrapper">
-                <h2 className="BlockServices_text BlockServices_text-title">
-                  Fitness
-                </h2>
-                <div className="BlockServices_text BlockServices_text-description">
-                  <p>
-                    Precision diagnostics from Technogym’s state-of-the-art gym equipment will help you create an individual fitness programme and track your progress. Challenge yourself with expert-led classes or find time to realign in Glasgow’s latest reformer Pilates studio.
-                  </p>
-                </div>
-                <a className="ButtonPrimary BlockServices_button" href="/home_treatement/">
-                  <div className="ButtonPrimary_wrapper">
-                    <div className="ButtonPrimary_label">
-                      <span>
-                        Learn more
-                      </span>
-                    </div>
-                    <div className="ButtonPrimary_border" aria-hidden="true"></div>
-                  </div>
-                </a>
-              </div>
-            </article>
-            <div className="BlockServices_item" aria-hidden="true"></div>
-          </div>
-        </section>
+        <Conditions />
         <section className="BlockDualCards" data-layout-theme="dark" data-background="--color-black">
           <div className="TextCenter TextCenter-dark">
             <div className="TextCenter_wrapper TextCenter_wrapper-large TextCenter_wrapper-spacing-small">
