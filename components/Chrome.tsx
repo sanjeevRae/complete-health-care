@@ -49,6 +49,7 @@ export default async function ChromeTop() {
             </ul>
           </div>
         </div>
+        {/* yo part */}
         <div className="Menu" id="menu" aria-labelledby="button-menu" aria-hidden="true" data-lenis-prevent="">
           <div className="Menu_background" aria-hidden="true"></div>
           <div className="Menu_wrapper">
